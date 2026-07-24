@@ -1,0 +1,1774 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 14.74,
+      "speaker": "PERSON_B",
+      "text": "Then let's do a quick run-through of the final presentation and wrap it up neatly.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "그러면 마지막 발표 맞춰보기 한번 하고 깔끔히 끝냅시다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 17.74,
+      "end": 37.96,
+      "speaker": "PERSON_D",
+      "text": "And quickly, since we timed it, talking about GA in the GA test pilot study seems to take a bit too long, so let's skip it for now and see how it goes this time—just focus on whether the flow feels natural.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "그리고 빠르게 얘기하면, 시간을 재보니까  GA 테스트 파일럿 스터디에서 GA 얘기를 하는 게 시간이 좀 너무 드는 것 같아서  그걸 일단 생략을 해보고  해볼게 이번에  그래서 그냥 흐름 자연스러운지  봐주면 될 것 같아",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 37.96,
+      "end": 43.73,
+      "speaker": "PERSON_B",
+      "text": "We won't share slides separately;",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 슬라이드 공유는 따로 안하고?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 43.73,
+      "end": 49.16,
+      "speaker": "PERSON_B",
+      "text": "we'll go through them together?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "같이 보면서 할 거지?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 49.94,
+      "end": 50.52,
+      "speaker": "PERSON_A",
+      "text": "That seems like the way to go.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그래야 될 것 같은데",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 50.52,
+      "end": 51.56,
+      "speaker": "PERSON_D",
+      "text": "That should work.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그래도 될 것 같아요",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 51.56,
+      "end": 63.08,
+      "speaker": "PERSON_B",
+      "text": "Once the first presenter is ready, we'll start right away—I'll time it.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면 첫 번째 주자 준비되면  바로 시작  시간을 내가 잴게",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 63.08,
+      "end": 65.08,
+      "speaker": "PERSON_D",
+      "text": "Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 응",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 72.08,
+      "end": 76.08,
+      "speaker": "PERSON_A",
+      "text": "When I say \"I'll start,\" you'll activate the timer?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "내가 시작이라고 말하면 타이머 할 거야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 77.08,
+      "end": 79.08,
+      "speaker": "PERSON_B",
+      "text": "No, I'll handle the timer.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "어 타이머 내가 할게",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 81.08,
+      "end": 84.08,
+      "speaker": "PERSON_A",
+      "text": "Since you're handling the timer, I'll start when you do.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "네가 타이머 할 거니까 네가 시작하면 내가 시작할게",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 84.08,
+      "end": 91.65,
+      "speaker": "PERSON_B",
+      "text": "OK, are you ready?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 오케이  준비 됐어?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 91.65,
+      "end": 96.7,
+      "speaker": "PERSON_B",
+      "text": "Let's start.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "  시작",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 118.08,
+      "end": 118.15,
+      "speaker": "PERSON_A",
+      "text": "Good afternoon.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "Good afternoon.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 118.15,
+      "end": 118.43,
+      "speaker": "PERSON_A",
+      "text": "We are Group 3, and today we’re presenting our project: SHIFT.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " We are Group 3, and today we’re presenting our project: SHIFT.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 118.43,
+      "end": 118.93,
+      "speaker": "PERSON_A",
+      "text": "Testing is an expensive task, and Search-Based Software Testing (SBST) is a major focus in reducing this cost.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "   Testing is an expensive task, and Search-Based Software Testing (SBST) is a major focus in reducing this cost.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 118.93,
+      "end": 119.35,
+      "speaker": "PERSON_A",
+      "text": "While existing Hill Climbing (HC) works well, it collapses on complicated fitness landscapes.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " While existing Hill Climbing (HC) works well, it collapses on complicated fitness landscapes.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 119.35,
+      "end": 119.76,
+      "speaker": "PERSON_A",
+      "text": "Simply put, standard HC easily gets stuck in local minima, a phenomenon we call stagnation.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": " Simply put, standard HC easily gets stuck in local minima, a phenomenon we call stagnation.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 119.76,
+      "end": 120.25,
+      "speaker": "PERSON_A",
+      "text": "Other methods can help, but our key idea was fundamentally different: Reshaping the fitness landscape itself.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "   Other methods can help, but our key idea was fundamentally different: Reshaping the fitness landscape itself.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 120.25,
+      "end": 120.79,
+      "speaker": "PERSON_A",
+      "text": "We've found some literatures that already tried to it and it works well but it lost the semantics of original landscape.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "    We've found some literatures that already tried to it and it works well but it lost the semantics of original landscape.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 120.79,
+      "end": 121.01,
+      "speaker": "PERSON_A",
+      "text": "The other literature strengthen our idea as well.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " The other literature strengthen our idea as well.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 121.01,
+      "end": 121.22,
+      "speaker": "PERSON_A",
+      "text": "At this point, someone can say, \"Why reshape?\"",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "  At this point, someone can say, \"Why reshape?\"",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 121.22,
+      "end": 121.92,
+      "speaker": "PERSON_A",
+      "text": "We think HC is powerful locally, but when it gets trapped in a basin, we typically rely on random restarts, which sadly lose all memory of the past effort.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " We think HC is powerful locally, but when it gets trapped in a basin, we typically rely on random restarts, which sadly lose all memory of the past effort.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 121.92,
+      "end": 122.14,
+      "speaker": "PERSON_A",
+      "text": "We wanted to keep the memory without restarting.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " We wanted to keep the memory without restarting.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 122.14,
+      "end": 122.58,
+      "speaker": "PERSON_A",
+      "text": "This led us to SHIFT: the Sigmoid-based Hill Climbing Invertible Fitness Landscape Transformation.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "   This led us to SHIFT: the Sigmoid-based Hill Climbing Invertible Fitness Landscape Transformation.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 122.58,
+      "end": 123.08,
+      "speaker": "PERSON_A",
+      "text": "SHIFT uses a sigmoid function to compress regressive regions while preserving the original problem semantics.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": "  SHIFT uses a sigmoid function to compress regressive regions while preserving the original problem semantics.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 123.08,
+      "end": 123.78,
+      "speaker": "PERSON_A",
+      "text": "This effectively allows HC to take bigger steps in the transformed space, enabling it to escape stagnation and ultimately reach difficult-to-cover branches.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " This effectively allows HC to take bigger steps in the transformed space, enabling it to escape stagnation and ultimately reach difficult-to-cover branches.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 123.78,
+      "end": 124.44,
+      "speaker": "PERSON_A",
+      "text": "To clarify: SHIFT is the transformation mechanism itself, and HC-SHIFT is the integration of SHIFT on top of the standard Hill Climbing algorithm.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": " To clarify: SHIFT is the transformation mechanism itself, and HC-SHIFT is the integration of SHIFT on top of the standard Hill Climbing algorithm.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 124.44,
+      "end": 125.08,
+      "speaker": "PERSON_A",
+      "text": "Our goal is to demonstrate that HC-SHIFT is a more robust and effective search technique than simple HC or a standard Genetic Algorithm (GA).",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Our goal is to demonstrate that HC-SHIFT is a more robust and effective search technique than simple HC or a standard Genetic Algorithm (GA).",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "Let me introduce the methodology-when to compress.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "Let me introduce the methodology-when to compress.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "HC-SHIFT compresses only when stuck.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " HC-SHIFT compresses only when stuck.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "The workflow: Normal hill climbing detects no improvement, meaning we're stuck.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "  The workflow: Normal hill climbing detects no improvement, meaning we're stuck.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "We trigger basin detection along each dimension.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " We trigger basin detection along each dimension.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "If a basin is found, we compress it and continue climbing in compressed space.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " If a basin is found, we compress it and continue climbing in compressed space.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "To find basin boundaries, we scan left and right from the stuck point.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " To find basin boundaries, we scan left and right from the stuck point.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "We follow three rules: Rule 1 - if fitness equals the local fitness, keep walking and record this point.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " We follow three rules: Rule 1 - if fitness equals the local fitness, keep walking and record this point.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "Rule 2 - if fitness is worse, keep searching but don't record anything.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Rule 2 - if fitness is worse, keep searching but don't record anything.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "Rule 3 - if fitness is better, stop immediately!",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Rule 3 - if fitness is better, stop immediately!",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "We found the basin exit.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " We found the basin exit.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "The priority is: Use Rule 3 exit point if found, otherwise use the farthest equal-fitness point from Rule 1.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  The priority is: Use Rule 3 exit point if found, otherwise use the farthest  equal-fitness point from Rule 1.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "If only Rule 2 exists, there's no basin.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " If only Rule 2 exists, there's no basin.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "We also have a search limit to avoid endless searching.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " We also have a search limit to avoid endless searching.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "When a basin is detected, we use a sigmoid function to compress it.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " When a basin is detected, we use a sigmoid function to compress it.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "A long plateau in X-space becomes a short interval in Z-space.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": " A long plateau in X-space becomes a short interval in Z-space.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "This makes it easy to jump across the plateau.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " This makes it easy to jump across the plateau.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "The mapping is invertible, so no information is lost.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " The mapping is invertible, so no information is lost.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "Forward goes from X to Z, and inverse goes from Z back to X.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": " Forward goes from X to Z, and inverse goes from Z back to X.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "After compression, hill climbing works in Z-space instead of X-space.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " After compression, hill climbing works in Z-space instead of X-space.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "To select neighbors, we pick a neighbor in Z-space by moving plus or minus 1, then use inverse mapping to convert back to X-space, and evaluate fitness there.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " To select neighbors, we pick a neighbor in Z-space by moving plus or minus 1, then use inverse mapping to convert back to X-space, and evaluate fitness there.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "We consider two types of neighbors: Axis-aligned neighbors, which move in just one dimension, and diagonal neighbors, which move in two dimensions at once.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  We consider two types of neighbors: Axis-aligned neighbors, which move in just one dimension, and diagonal neighbors, which move in two dimensions at once.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "Diagonal neighbors help us escape from plateaus faster!",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " Diagonal neighbors help us escape from plateaus faster!",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "As shown in this figure, 39 points in X-space from minus 20 to 18 are compressed into just 0.91 interval in Z-space.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "  As shown in this figure, 39 points in X-space from minus 20 to 18 are compressed into just 0.91 interval in Z-space.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "Moving plus or minus 1 in Z-space means jumping across the entire 39-point in X-space!",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Moving plus or minus 1 in Z-space means jumping across  the entire 39-point in X-space!",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "When stuck, HC-SHIFT uses three smart strategies.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " When stuck, HC-SHIFT uses three smart strategies.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "First, guided restart.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  First, guided restart.",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "We restart from basin boundaries, not random points.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " We restart from basin boundaries, not random points.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "All basins are stored and reused in future trials.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " All basins are stored and reused in future trials.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "We learn from previous attempts.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " We learn from previous attempts.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "Second, deactivate useless dimensions that never improve fitness.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  Second, deactivate useless dimensions that never improve fitness.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "Focus only on useful dimensions.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " Focus only on useful dimensions.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "Third, if no basin is found, stop immediately and move to the next trial.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  Third, if no basin is found, stop immediately and move to the next trial.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 277.26,
+      "end": 277.26,
+      "speaker": "PERSON_C",
+      "text": "No time wasted.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " No time wasted.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 441.62,
+      "end": 442.78,
+      "speaker": "PERSON_D",
+      "text": "Now that we’ve implemented SHIFT, let me share the experiment results and analysis.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "Now that we’ve implemented SHIFT, let me share the experiment results and analysis.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 442.78,
+      "end": 444.38,
+      "speaker": "PERSON_D",
+      "text": "Before running benchmarks on real test programs, we first conducted a pilot study on synthetic fitness landscapes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Before running benchmarks on real test programs, we first conducted a pilot study on synthetic fitness landscapes.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 444.38,
+      "end": 446.17,
+      "speaker": "PERSON_D",
+      "text": "The goal was to see how effective and efficient SHIFT is when the search space becomes challenging, across different dimensions.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " The goal was to see how effective and efficient SHIFT is when the search space becomes challenging, across different dimensions.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 446.17,
+      "end": 447.37,
+      "speaker": "PERSON_D",
+      "text": "We also visualized the compression process to understand how SHIFT behaves internally.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " We also visualized the compression process to understand how SHIFT behaves internally.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 447.37,
+      "end": 449.38,
+      "speaker": "PERSON_D",
+      "text": "In total, we tested eight synthetic fitness functions—Needle-in-the-Haystack, Plateau, Rugged, and a Combined landscape—each in both 1D and 2D.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " In total, we tested eight synthetic fitness functions—Needle-in-the-Haystack, Plateau, Rugged, and a Combined landscape—each in both 1D and 2D.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 449.38,
+      "end": 449.99,
+      "speaker": "PERSON_D",
+      "text": "First, here is the overall pass/fail result.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " First, here is the overall pass/fail result.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 449.99,
+      "end": 450.44,
+      "speaker": "PERSON_D",
+      "text": "On 1D, every algorithm succeeds.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " On 1D, every algorithm succeeds.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 450.44,
+      "end": 451.8,
+      "speaker": "PERSON_D",
+      "text": "But on 2D Needle, Rugged, and Combined, GA consistently fails to converge within the time budget.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " But on 2D Needle, Rugged, and Combined, GA consistently fails to converge within the time budget.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 451.8,
+      "end": 452.39,
+      "speaker": "PERSON_D",
+      "text": "In contrast, both HC and HC-SHIFT succeed.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " In contrast, both HC and HC-SHIFT succeed.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 452.39,
+      "end": 453.93,
+      "speaker": "PERSON_D",
+      "text": "From now on, we compare SHIFT against HC, which also solves all cases and works as a straightforward baseline.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " From now on, we compare SHIFT against HC, which also solves all cases and works as a straightforward baseline.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 453.93,
+      "end": 454.79,
+      "speaker": "PERSON_D",
+      "text": "Let me explain the trial counts and NFEs shown in the results.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " Let me explain the trial counts and NFEs shown in the results.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 454.79,
+      "end": 456.19,
+      "speaker": "PERSON_D",
+      "text": "A “trial” here means: the algorithm gets stuck in a local minimum, terminates quickly, and restarts.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": " A “trial” here means: the algorithm gets stuck in a local minimum, terminates quickly, and restarts.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 456.19,
+      "end": 457.64,
+      "speaker": "PERSON_D",
+      "text": "HC restarts from scratch each time, while SHIFT remembers compression information from previous trials.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": " HC restarts from scratch each time, while SHIFT remembers compression information from previous trials.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 457.64,
+      "end": 458.53,
+      "speaker": "PERSON_D",
+      "text": "For trial count: In 1D, SHIFT always finishes in a single trial.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " For trial count: In 1D, SHIFT always finishes in a single trial.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 458.53,
+      "end": 459.05,
+      "speaker": "PERSON_D",
+      "text": "HC, however, restarts multiple times.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " HC, however, restarts multiple times.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 459.05,
+      "end": 460.83,
+      "speaker": "PERSON_D",
+      "text": "In 2D, as dimensionality increases, HC’s trial count grows dramatically—showing that it fails to explore the space efficiently.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " In 2D, as dimensionality increases, HC’s trial count grows dramatically—showing that it fails to explore the space efficiently.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 460.83,
+      "end": 463.02,
+      "speaker": "PERSON_D",
+      "text": "SHIFT, meanwhile, still finishes in one trial on Needle and Plateau, and although Rugged and Combined are more challenging, SHIFT remains far more efficient.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " SHIFT, meanwhile, still finishes in one trial on Needle and Plateau, and although Rugged and Combined are more challenging, SHIFT remains far more efficient.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 463.02,
+      "end": 464.48,
+      "speaker": "PERSON_D",
+      "text": "For NFE: SHIFT uses significantly fewer fitness evaluations, and this gap widens as dimension increases.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " For NFE: SHIFT uses significantly fewer fitness evaluations, and this gap widens as dimension increases.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 464.48,
+      "end": 466.2,
+      "speaker": "PERSON_D",
+      "text": "This directly shows that as the landscape becomes more complex, HC-SHIFT becomes increasingly more effective than basic HC.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " This directly shows that as the landscape becomes more complex, HC-SHIFT becomes increasingly more effective than basic HC.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 466.2,
+      "end": 467.15,
+      "speaker": "PERSON_D",
+      "text": "Now let me move to the visualizations of three representative cases.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " Now let me move to the visualizations of three representative cases.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 467.15,
+      "end": 467.97,
+      "speaker": "PERSON_D",
+      "text": "First, the easy 1D landscapes—Needle, Plateau, and Rugged.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " First, the easy 1D landscapes—Needle, Plateau, and Rugged.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 467.97,
+      "end": 469.6,
+      "speaker": "PERSON_D",
+      "text": "In the trace, we can clearly see how SHIFT compresses the landscape and reaches the global optimum in a single trial.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": " In the trace, we can clearly see how SHIFT compresses the landscape and reaches the global optimum in a single trial.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 469.6,
+      "end": 471.26,
+      "speaker": "PERSON_D",
+      "text": "HC, on the other hand, explores broad regions of the landscape that are ultimately irrelevant to reaching the optimum.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " HC, on the other hand, explores broad regions of the landscape that are ultimately irrelevant to reaching the optimum.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 471.26,
+      "end": 471.63,
+      "speaker": "PERSON_D",
+      "text": "Second, the simple 2D case.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " Second, the simple 2D case.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 471.63,
+      "end": 472.43,
+      "speaker": "PERSON_D",
+      "text": "HC wanders chaotically because it has no directional cue.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " HC wanders chaotically because it has no directional cue.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 472.43,
+      "end": 473.55,
+      "speaker": "PERSON_D",
+      "text": "SHIFT, however, moves directly into the correct basin and converge in one trial.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " SHIFT, however, moves directly into the correct basin and converge in one trial.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 473.55,
+      "end": 474.22,
+      "speaker": "PERSON_D",
+      "text": "Finally, the high-dimensional rugged landscapes.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " Finally, the high-dimensional rugged landscapes.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 474.22,
+      "end": 475.18,
+      "speaker": "PERSON_D",
+      "text": "These are difficult for both algorithms and require multiple trials.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " These are difficult for both algorithms and require multiple trials.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 475.18,
+      "end": 477.32,
+      "speaker": "PERSON_D",
+      "text": "But even here, SHIFT’s compression pattern is visible: it systematically flattens each dimension, which produces a characteristic grid-like search trace.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " But even here, SHIFT’s compression pattern is visible: it systematically flattens each dimension, which produces a characteristic grid-like search trace.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 477.32,
+      "end": 478.62,
+      "speaker": "PERSON_D",
+      "text": "This alternating axis-aligned movement is exactly how SHIFT reduces the landscape complexity.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": " This alternating axis-aligned movement is exactly how SHIFT reduces the landscape complexity.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 624.86,
+      "end": 626.08,
+      "speaker": "PERSON_C",
+      "text": "Our benchmarks include 38 Python programs with 343 true-false branches.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "Our benchmarks include 38 Python programs with 343 true-false branches.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 626.08,
+      "end": 627.41,
+      "speaker": "PERSON_C",
+      "text": "This includes one unreachable branch, which reflects realistic code scenarios.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " This includes one unreachable branch, which reflects realistic code scenarios.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 627.41,
+      "end": 629.42,
+      "speaker": "PERSON_C",
+      "text": "The benchmarks are categorized as Plateau, Rugged, Needle-in-a-haystack, Mixed or Complex, and general control flows.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " The benchmarks are categorized as Plateau, Rugged, Needle-in-a-haystack, Mixed or Complex, and general control flows.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 629.42,
+      "end": 631.25,
+      "speaker": "PERSON_C",
+      "text": "These benchmarks capture difficult SBST cases and real-world problems like counting the number of divisors.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " These benchmarks capture difficult SBST cases and real-world problems like counting the number of divisors.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 631.25,
+      "end": 632.33,
+      "speaker": "PERSON_C",
+      "text": "Experiment 1 asks: Is random search enough for branch coverage?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Experiment 1 asks: Is random search enough for branch coverage?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 632.33,
+      "end": 633.55,
+      "speaker": "PERSON_C",
+      "text": "We compared HC-SHIFT, HC, and GA with 20-second time budget per branch.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "  We compared HC-SHIFT, HC, and GA with 20-second time budget per branch.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 633.55,
+      "end": 635.17,
+      "speaker": "PERSON_C",
+      "text": "Results: HC-SHIFT achieves the highest coverage, 95.84 percent biased and 93.92 percent random.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "  Results: HC-SHIFT achieves the highest coverage, 95.84 percent biased and 93.92 percent random.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 635.17,
+      "end": 635.7,
+      "speaker": "PERSON_C",
+      "text": "HC-SHIFT also finishes fastest.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " HC-SHIFT also finishes fastest.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 635.7,
+      "end": 637.02,
+      "speaker": "PERSON_C",
+      "text": "Biased means 80 percent Gaussian around code constants, random means uniform.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": "  Biased means 80 percent Gaussian around code constants, random means uniform.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 637.02,
+      "end": 637.56,
+      "speaker": "PERSON_C",
+      "text": "Is more random restarts enough?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Is more random restarts enough?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 637.56,
+      "end": 637.85,
+      "speaker": "PERSON_C",
+      "text": "The answer is NO.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " The answer is NO.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 637.85,
+      "end": 638.99,
+      "speaker": "PERSON_C",
+      "text": "HC and GA try hundreds of thousands of trials but fail on plateaus.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "  HC and GA try hundreds of thousands of trials but fail on plateaus.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 638.99,
+      "end": 639.71,
+      "speaker": "PERSON_C",
+      "text": "HC-SHIFT succeeds with only 2 to 8 trials.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " HC-SHIFT succeeds with only 2 to 8 trials.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 639.71,
+      "end": 640.11,
+      "speaker": "PERSON_C",
+      "text": "Why does HC-SHIFT work?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "  Why does HC-SHIFT work?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 640.11,
+      "end": 640.66,
+      "speaker": "PERSON_C",
+      "text": "Basin detection finds structure.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " Basin detection finds structure.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 640.66,
+      "end": 641.36,
+      "speaker": "PERSON_C",
+      "text": "Compression makes plateaus easy to cross.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " Compression makes plateaus easy to cross.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 641.36,
+      "end": 641.91,
+      "speaker": "PERSON_C",
+      "text": "Guided restarts explore smarter.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " Guided restarts explore smarter.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 641.91,
+      "end": 642.63,
+      "speaker": "PERSON_C",
+      "text": "Accumulated knowledge helps future trials.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": " Accumulated knowledge helps future trials.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 642.63,
+      "end": 643.74,
+      "speaker": "PERSON_C",
+      "text": "As a result, HC-SHIFT achieves better coverage with fewer trials.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  As a result, HC-SHIFT achieves better coverage with fewer trials.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 718.9,
+      "end": 719.03,
+      "speaker": "PERSON_B",
+      "text": "Now, I would like to present experiment result demonstrating the performance of our proposed algorithm.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "Now, I would like to present experiment result demonstrating the performance of our proposed algorithm.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 719.03,
+      "end": 719.08,
+      "speaker": "PERSON_B",
+      "text": "First, let’s look at the Plateau cases.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "First, let’s look at the Plateau cases.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 719.08,
+      "end": 719.19,
+      "speaker": "PERSON_B",
+      "text": "We utilized a benchmark that requires matching a specific timestamp down to the second.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "We utilized a benchmark that requires matching a specific timestamp down to the second.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 719.19,
+      "end": 719.31,
+      "speaker": "PERSON_B",
+      "text": "By adjusting the cycle length—represented by A—we controlled the width of the fitness plateau.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "By adjusting the cycle length—represented by A—we controlled the width of the fitness plateau.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 719.31,
+      "end": 719.34,
+      "speaker": "PERSON_B",
+      "text": "The result is as shown.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "The result is as shown.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 719.34,
+      "end": 719.52,
+      "speaker": "PERSON_B",
+      "text": "Standard Hill Climbing and GA failed to cover the nested true-true branches because they rely on gradients, which is absent in flat regions.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "Standard Hill Climbing and GA failed to cover the nested true-true branches because they rely on gradients, which is absent in flat regions.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 719.52,
+      "end": 719.67,
+      "speaker": "PERSON_B",
+      "text": "However, HC-SHIFT achieved 100% coverage across all lengths, confirming its strength to compress plateau regions.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "However, HC-SHIFT achieved 100% coverage across all lengths, confirming its strength to compress plateau regions.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 719.67,
+      "end": 719.72,
+      "speaker": "PERSON_B",
+      "text": "Next, we analyzed the Rugged landscape.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "Next, we analyzed the Rugged landscape.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 719.72,
+      "end": 719.83,
+      "speaker": "PERSON_B",
+      "text": "Here, we applied sinusoidal noise to the variable, creating multiple peaks and valleys.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "Here, we applied sinusoidal noise to the variable, creating multiple peaks and valleys.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 719.83,
+      "end": 719.92,
+      "speaker": "PERSON_B",
+      "text": "We controlled the ruggedness by varying the period of the sine wave.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "We controlled the ruggedness by varying the period of the sine wave.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 719.92,
+      "end": 720.06,
+      "speaker": "PERSON_B",
+      "text": "To truly test the escape capability, we increased the time limit from 20 to 300 seconds for this experiment.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "To truly test the escape capability, we increased the time limit from 20 to 300 seconds for this experiment.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 720.06,
+      "end": 720.1,
+      "speaker": "PERSON_B",
+      "text": "The difference was significant.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "The difference was significant.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 720.1,
+      "end": 720.24,
+      "speaker": "PERSON_B",
+      "text": "Both Standard HC and GA remained trapped in the local optimum, failing to reach 100% coverage for full time limit.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "Both Standard HC and GA remained trapped in the local optimum, failing to reach 100% coverage for full time limit.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 720.24,
+      "end": 720.35,
+      "speaker": "PERSON_B",
+      "text": "In contrast, HC-SHIFT successfully achieved 100% coverage in approximately 30 seconds.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "In contrast, HC-SHIFT successfully achieved 100% coverage in approximately 30 seconds.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 720.35,
+      "end": 720.46,
+      "speaker": "PERSON_B",
+      "text": "While these results prove the power of HC-SHIFT, we must ask: Is there any trade-off?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "While these results prove the power of HC-SHIFT, we must ask: Is there any trade-off?",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 720.46,
+      "end": 720.49,
+      "speaker": "PERSON_B",
+      "text": "The answer is yes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "The answer is yes.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 720.49,
+      "end": 720.55,
+      "speaker": "PERSON_B",
+      "text": "Compression requires significant computational cost.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "Compression requires significant computational cost.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 720.55,
+      "end": 720.73,
+      "speaker": "PERSON_B",
+      "text": "If the function contains many \"irrelevant variables\" that do not affect the target branch, attempting to compress them wastes a lot of time.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "If the function contains many \"irrelevant variables\" that do not affect the target branch, attempting to compress them wastes a lot of time.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 720.73,
+      "end": 720.86,
+      "speaker": "PERSON_B",
+      "text": "This brings us to the necessity of the active_dim (Active Dimension) strategy we introduced earlier.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "This brings us to the necessity of the active_dim (Active Dimension) strategy we introduced earlier.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 720.86,
+      "end": 720.92,
+      "speaker": "PERSON_B",
+      "text": "And it is challenged by our third experiment.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "And it is challenged by our third experiment.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 720.92,
+      "end": 721.07,
+      "speaker": "PERSON_B",
+      "text": "We took a simple test case that is easily solved by all algorithms and added dummy variables—ranging from 1 to 200.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "We took a simple test case that is easily solved by all algorithms and added dummy variables—ranging from 1 to 200.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 721.07,
+      "end": 721.13,
+      "speaker": "PERSON_B",
+      "text": "The result shows that HC-SHIFT remained robust.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "The result shows that HC-SHIFT remained robust.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 721.13,
+      "end": 721.22,
+      "speaker": "PERSON_B",
+      "text": "It maintained 100% coverage even when 100 dummy variables were added.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "It maintained 100% coverage even when 100 dummy variables were added.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 721.22,
+      "end": 721.4,
+      "speaker": "PERSON_B",
+      "text": "This proves that the active_dim logic is successful, ensuring that our compression mechanism remains efficient even in high-dimensional spaces.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "This proves that the active_dim logic is successful, ensuring that our compression mechanism remains efficient even in high-dimensional spaces.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 899.08,
+      "end": 899.34,
+      "speaker": "PERSON_D",
+      "text": "The final experiment is the seed-dependency test.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "The final experiment is the seed-dependency test.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 899.34,
+      "end": 899.77,
+      "speaker": "PERSON_D",
+      "text": "We wanted to evaluate how consistent each method is when the random seed changes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " We wanted to evaluate how consistent each method is when the random seed changes.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 899.77,
+      "end": 900.4,
+      "speaker": "PERSON_D",
+      "text": "Using seeds 41 to 50, we measured the mean, standard deviation, and coefficient of variation for total time and coverage.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Using seeds 41 to 50, we measured the mean, standard deviation, and coefficient of variation for total time and coverage.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 900.4,
+      "end": 900.89,
+      "speaker": "PERSON_D",
+      "text": "SHIFT achieves the fastest average execution time and the highest coverage among all methods.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " SHIFT achieves the fastest average execution time and the highest coverage among all methods.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 900.89,
+      "end": 901.33,
+      "speaker": "PERSON_D",
+      "text": "Its time variance is larger than HC’s, but both speed and coverage is much higher.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " Its time variance is larger than HC’s, but both speed and coverage is much higher.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 901.33,
+      "end": 901.67,
+      "speaker": "PERSON_D",
+      "text": "HC is stable, but that comes with consistently lower performance.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " HC is stable, but that comes with consistently lower performance.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 901.67,
+      "end": 902.18,
+      "speaker": "PERSON_D",
+      "text": "GA performs worst in both speed and coverage, and its high variance shows strong seed dependency.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " GA performs worst in both speed and coverage, and its high variance shows strong seed dependency.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 962.82,
+      "end": 962.96,
+      "speaker": "PERSON_A",
+      "text": "Before concluding, let's discuss our model's limitations and future directions.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "Before concluding, let's discuss our model's limitations and future directions.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 962.96,
+      "end": 963.06,
+      "speaker": "PERSON_A",
+      "text": "Currently, our model only handles integer variables.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "  Currently, our model only handles integer variables.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 963.06,
+      "end": 963.2,
+      "speaker": "PERSON_A",
+      "text": "Future works could extend this to float variables for continuous compression.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " Future works could extend this to float variables for continuous compression.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 963.2,
+      "end": 963.48,
+      "speaker": "PERSON_A",
+      "text": "We can also improve the model to dynamically adjust the compression length by predicting the fitness landscape using symbolic analysis of the target program.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " We can also improve the model to dynamically adjust the compression length by predicting the fitness landscape using symbolic analysis of the target program.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 963.48,
+      "end": 963.87,
+      "speaker": "PERSON_A",
+      "text": "Furthermore, the SHIFT concept could be applied beyond SBST, specifically to fields like Machine Learning and Deep Learning hyperparameter tuning, which also features complicated and discrete search landscapes.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " Furthermore, the SHIFT concept could be applied beyond SBST, specifically to fields like Machine Learning and Deep Learning hyperparameter tuning, which also features complicated and discrete search landscapes.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 963.87,
+      "end": 964.05,
+      "speaker": "PERSON_A",
+      "text": "In conclusion, our approach successfully improved Hill Climbing by reshaping the fitness landscape.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "  In conclusion, our approach successfully improved Hill Climbing by reshaping the fitness landscape.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 964.05,
+      "end": 964.22,
+      "speaker": "PERSON_A",
+      "text": "Our HC-SHIFT model demonstrated higher coverage and faster convergence compared to baselines.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Our HC-SHIFT model demonstrated higher coverage and faster convergence compared to baselines.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 964.22,
+      "end": 964.35,
+      "speaker": "PERSON_A",
+      "text": "Specifically, it excels in regions with plateaus and patterned ruggedness.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " Specifically, it excels in regions with plateaus and patterned ruggedness.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 964.35,
+      "end": 964.54,
+      "speaker": "PERSON_A",
+      "text": "However, it still struggles to escape fully random rugged landscapes—a critical area for future research.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " However, it still struggles to escape fully random rugged landscapes—a critical area for future research.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 964.54,
+      "end": 964.61,
+      "speaker": "PERSON_A",
+      "text": "This is the end of our presentation.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "  This is the end of our presentation.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 964.61,
+      "end": 964.66,
+      "speaker": "PERSON_A",
+      "text": "Thank you for your attention.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " Thank you for your attention.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1050.56,
+      "end": 1056.75,
+      "speaker": "PERSON_C",
+      "text": "But I think it should be called adaptive max compression length.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "근데 그 limitation에서 adaptive max compression length라고 해야 할 것 같아요.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1056.75,
+      "end": 1068.44,
+      "speaker": "PERSON_C",
+      "text": "The compression length is already automatically adjusted within the maximum value, so it's called max compression length.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 지금도 compression length는 그러니까 최대값 이내에서 자동으로 조절되는 거여서 max compression length라고.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1071.26,
+      "end": 1077.18,
+      "speaker": "PERSON_D",
+      "text": "But here, it's a bit of a noun...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "근데 여기 약간 이게 명사로..",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1077.18,
+      "end": 1080.94,
+      "speaker": "PERSON_D",
+      "text": "Let me explain first.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 먼저 얘기해",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1080.94,
+      "end": 1091.68,
+      "speaker": "PERSON_B",
+      "text": "I was just asking—when talking about adaptive compression, aren't we referring to adjusting that max length?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 나는 그냥 질문이었는데  Adaptive compression에서 말하는 거는  그 맥스 랭스를 조절하겠다는 말 아니야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1092.64,
+      "end": 1107.92,
+      "speaker": "PERSON_C",
+      "text": "But that's correct, and since the max isn't specified, it currently looks like compression is done at a fixed length, so I thought it might be better to call it adaptive max compression length.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "근데 그게 맞는데  맥스를 적지 않으니까  지금은 아예 고정된 length로 컴프레션 한 느낌으로 보이니까 adaptive max compression length라고 하는 게 좋지 않을까 라는 생각을 했어",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1107.92,
+      "end": 1112.52,
+      "speaker": "PERSON_B",
+      "text": "But you already explained in the methodology that it's dynamically adjusted.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "근데 앞에서 동적으로 조절하는 건 이미 너가 methodology에서 설명했잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1112.52,
+      "end": 1117.47,
+      "speaker": "PERSON_C",
+      "text": "No, but even so, isn't it better to include it rather than leave it out?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "아니 근데 그렇다고 해도 안 넣는 것보단 낫잖아 그냥 넣어도 괜찮지 않을까?  ",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1117.47,
+      "end": 1122.76,
+      "speaker": "PERSON_C",
+      "text": "Just adding it should be fine—saying max compression length makes it clearer.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "max compression length라고 하면 좀 더 확실하게",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1130.1,
+      "end": 1130.98,
+      "speaker": "PERSON_B",
+      "text": "Really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "그래?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1130.98,
+      "end": 1136.48,
+      "speaker": "PERSON_B",
+      "text": "I don't think it would be bad to include it.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 난 넣어도 나쁘지 않을 것 같아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1136.48,
+      "end": 1140.33,
+      "speaker": "PERSON_D",
+      "text": "But maybe we could add a brief, concise sentence to explain it more smoothly.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "근데 약간 줄글로 간단하게 설명 한 줄씩 추가해도 될 것 같아.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1140.33,
+      "end": 1144.24,
+      "speaker": "PERSON_D",
+      "text": "Right now it just looks too stiff, like a list of nouns—might be hard to read.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 지금 약간 그냥 명사로 딱딱딱 써 있으니까  좀 안 읽힐 것 같아서",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1144.24,
+      "end": 1159.43,
+      "speaker": "PERSON_B",
+      "text": "Yeah, I was thinking the same thing while watching—making our performance look flashy and elaborate up front, but then the limitation is like, \"Well, we have this here.\"",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "맞아 약간 나도 보면서 같은 생각했는데  앞에서 약간 우리 퍼포먼스 자랑하는 거는 막 장황하게 화려하게 만들어놓고, 리미테이션은 뭐 이거 있어요~",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1159.43,
+      "end": 1168.42,
+      "speaker": "PERSON_B",
+      "text": "Oh right, our presentation just now was 15 minutes and 48 seconds, and I kept track of the segments.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "아 맞아 우리 발표 방금 연습한 거는 15분 48초 나왔는데  내가 구간 기록을 했단 말이야 근데?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1168.42,
+      "end": 1178.31,
+      "speaker": "PERSON_B",
+      "text": "But actually, I think I was supposed to spend around 3 minutes and 30 seconds, but I ended up using 4 minutes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "근데 사실 내가 좀 시간을 3분 30초인가 쓰기로 했던 것 같은데  4분 써가지고",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1178.31,
+      "end": 1183.34,
+      "speaker": "PERSON_B",
+      "text": "If I just cut it down a little, it should pass smoothly.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "4분 써가지고 내가 좀만 줄이면 사실 무난하게 통과할 것 같아요",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1183.34,
+      "end": 1188.92,
+      "speaker": "PERSON_D",
+      "text": "It didn’t feel that drawn out.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "그렇게 늘어진다는 느낌은 아니었어",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 1188.92,
+      "end": 1194.18,
+      "speaker": "PERSON_B",
+      "text": "Just make my part a bit more compact and shorten the script a little.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 나만 좀 컴팩트하게 대본 조금만 줄이고",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1196.7,
+      "end": 1209.24,
+      "speaker": "PERSON_D",
+      "text": "Before saying \"Thank you for your attention,\" maybe add a closing line like \"This is the end of our presentation\" or something similar—just a brief closing remark to wrap it up nicely...",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "마지막에 Thank you for your attention 하기 전에 뭐 this is the end of our presentation이라던지 마무리 멘트 한 문장 정도 하고 끝내면 어떨까? 약간 관심 줘서 감사하다 이러고 끝나니까..",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1209.24,
+      "end": 1210.86,
+      "speaker": "PERSON_D",
+      "text": "Hmm, is it over already?",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 어? 끝난건가?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1210.86,
+      "end": 1218.62,
+      "speaker": "PERSON_B",
+      "text": "Yeah, I thought it was over already, but then \"Thank you for your attention\" came out of nowhere.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "맞아, 끝난 건가 하고 했는데, 관심 고맙고~ 이래서 좀 뜬금없었어",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 1218.62,
+      "end": 1222.58,
+      "speaker": "PERSON_A",
+      "text": "Oh, thank you for your attention~",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": "어 관심 고맙고~",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1222.58,
+      "end": 1235.72,
+      "speaker": "PERSON_B",
+      "text": "Just one sentence like “Thanks for your hard work” would be fine.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 이제 수고하고  이런 거 한 문장만 해도 괜찮을 듯.",
+      "qwen_utterance_type": "Structuring"
+    }
+  ]
+}

@@ -1,0 +1,5922 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 2,
+      "speaker": "PERSON_A",
+      "text": " Oh no.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2,
+      "end": 8.72,
+      "speaker": "PERSON_B",
+      "text": "So yeah, I made the docs for our meeting log.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 8.72,
+      "end": 22.0,
+      "speaker": "PERSON_B",
+      "text": "I just copy and paste the professor's materials about the recommendations for the topics.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 22,
+      "end": 35.57,
+      "speaker": "PERSON_A",
+      "text": "The syllabus also has more information about whether it should be an empirical study.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 35.57,
+      "end": 41.0,
+      "speaker": "PERSON_A",
+      "text": "We should all decide that as well.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 41,
+      "end": 43,
+      "speaker": "PERSON_B",
+      "text": " The other tab there is...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 43,
+      "end": 45,
+      "speaker": "PERSON_A",
+      "text": " Oh, okay sorry.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 45,
+      "end": 48,
+      "speaker": "PERSON_C",
+      "text": " Wow, perfect.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 48,
+      "end": 49,
+      "speaker": "PERSON_B",
+      "text": " Thank you, thank you.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 49,
+      "end": 51,
+      "speaker": "PERSON_B",
+      "text": " I just copy and paste.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 56,
+      "end": 59,
+      "speaker": "PERSON_B",
+      "text": " But I don't have any idea about this.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 60,
+      "end": 64.18,
+      "speaker": "PERSON_B",
+      "text": "I don' know when is the project proposal?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 64.18,
+      "end": 65.0,
+      "speaker": "PERSON_B",
+      "text": "Midterm?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 65,
+      "end": 66,
+      "speaker": "PERSON_A",
+      "text": " Yeah, midterm week.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 67,
+      "end": 69,
+      "speaker": "PERSON_B",
+      "text": " What is the midterm for our...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 71,
+      "end": 77,
+      "speaker": "PERSON_A",
+      "text": " There was a tentative date in the calendar in the syllabus file.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 77,
+      "end": 82.84,
+      "speaker": "PERSON_B",
+      "text": " Or they're like official midterm period in University.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 83.04,
+      "end": 83.62,
+      "speaker": "PERSON_D",
+      "text": " From 20 to 24?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 83.62,
+      "end": 86.78,
+      "speaker": "PERSON_A",
+      "text": "Yeah, it's the 8th week.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 86.78,
+      "end": 95.08,
+      "speaker": "PERSON_A",
+      "text": "And then the syllabus, they say week 8, 21 and 23rd of October.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 98.62,
+      "end": 100.52,
+      "speaker": "PERSON_D",
+      "text": " Doesn't mean you have to go to class.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 105.52,
+      "end": 106.87,
+      "speaker": "PERSON_A",
+      "text": "I think we have to go to class.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 106.87,
+      "end": 108.52,
+      "speaker": "PERSON_A",
+      "text": "We don't know because there are exams.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 108.52,
+      "end": 110.52,
+      "speaker": "PERSON_D",
+      "text": " Exams might overlap.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 110.52,
+      "end": 115.52,
+      "speaker": "PERSON_B",
+      "text": "Do you have course that has midterm exam?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 115.52,
+      "end": 116.52,
+      "speaker": "PERSON_D",
+      "text": "Yeah.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 116.52,
+      "end": 119.52,
+      "speaker": "PERSON_D",
+      "text": "I am undergrad.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 119.52,
+      "end": 121.52,
+      "speaker": "PERSON_A",
+      "text": " She's taking calculus.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 121.52,
+      "end": 123.52,
+      "speaker": "PERSON_C",
+      "text": " You're taking calculus?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 123.52,
+      "end": 124.52,
+      "speaker": "PERSON_D",
+      "text": " Yeah.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 126.52,
+      "end": 129.52,
+      "speaker": "PERSON_B",
+      "text": " Wow!",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 131.52,
+      "end": 133.52,
+      "speaker": "PERSON_C",
+      "text": " How is it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 135.52,
+      "end": 137.52,
+      "speaker": "PERSON_B",
+      "text": " Don't ask about that.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 138,
+      "end": 139,
+      "speaker": "PERSON_A",
+      "text": "Your exam is on Friday?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 139.62,
+      "end": 143.52,
+      "speaker": "PERSON_D",
+      "text": "No, no, it's on Tuesday. So that's why I think it's the same time as us.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 145.52,
+      "end": 156.62,
+      "speaker": "PERSON_B",
+      "text": "Do you prefer to finish our preparation for the present earlier? to prepare your exam or something.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 156.96,
+      "end": 157.59,
+      "speaker": "PERSON_B",
+      "text": "Doesn't matter?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 157.59,
+      "end": 158.06,
+      "speaker": "PERSON_B",
+      "text": "Okay, okay.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 160.06,
+      "end": 164.06,
+      "speaker": "PERSON_D",
+      "text": "I mean, I always prefer like to finish projects earlier.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 164.22,
+      "end": 165.34,
+      "speaker": "PERSON_D",
+      "text": " But I mean it doesn't matter.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 166.98,
+      "end": 169.36,
+      "speaker": "PERSON_A",
+      "text": " We have one week after Tuesday.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 169.78,
+      "end": 170.28,
+      "speaker": "PERSON_D",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 170.52,
+      "end": 171.49,
+      "speaker": "PERSON_B",
+      "text": "Really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 171.49,
+      "end": 174.12,
+      "speaker": "PERSON_B",
+      "text": "Oh, right. So fast.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 175.12,
+      "end": 175.76,
+      "speaker": "PERSON_A",
+      "text": " Yeah, right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 175.76,
+      "end": 176.12,
+      "speaker": "PERSON_B",
+      "text": " Hmm.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 180.28,
+      "end": 180.92,
+      "speaker": "PERSON_A",
+      "text": " Okay.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 184.52,
+      "end": 195,
+      "speaker": "PERSON_C",
+      "text": " So I guess that means like we have four weeks until midterm presentation.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 195,
+      "end": 200.75,
+      "speaker": "PERSON_A",
+      "text": "Did any of the topics here interest you guys?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 200.75,
+      "end": 210.08,
+      "speaker": "PERSON_A",
+      "text": "We should decide if we should take something from here or find something.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 210.08,
+      "end": 271.08,
+      "speaker": "PERSON_C",
+      "text": "I actually had one idea, which was to have a... I see that Lab-A has recent interest in social agents. So I thought that maybe we can somehow align our topic to it. And in that background, I came up with an idea about gossiping between agents. So the basic outline is like this. There's a town of multi-agents, individual agents working on them. And there's one agent that has a secret. The purpose of the research is to see how the secret propagates throughout the agents and whether there's security vulnerability in terms of agency communications It was like one idea.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 271.08,
+      "end": 276.08,
+      "speaker": "PERSON_B",
+      "text": " So security, vulnerability...",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 276.08,
+      "end": 300.08,
+      "speaker": "PERSON_C",
+      "text": "Yeah so like you know, if we have a system that consists of multi-agents maybe it could be an online community or even some You can think of an online forum where there are moderators, there's multiple moderating agents.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 300.08,
+      "end": 322,
+      "speaker": "PERSON_C",
+      "text": "In such a situation, let's say Agent A knows a secret about a user, one, and is supposed to keep it as a secret, but somehow if the other agent or person has a motive to get those secrets, can a person like warn agents oh my god yeah",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 322,
+      "end": 355.31,
+      "speaker": "PERSON_D",
+      "text": "so something that i can say because it was our project about the agents last time is that like for now the way that we used agent was to evaluate something else we weren't necessarily evaluating the agents because they're not good yeah so I'm worried that in this case because we are trying to evaluate and use the agents as the main purpose they're not going to act like we want them to act.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 355.31,
+      "end": 359.56,
+      "speaker": "PERSON_D",
+      "text": "They're gonna do like completely different things.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 360.44,
+      "end": 377.4,
+      "speaker": "PERSON_A",
+      "text": "Also, I'm also worried about the fact that we need to do like the user study is a major part of this so I think it has to be something that relates a lot to users more than like agent simulation.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 378.12,
+      "end": 406,
+      "speaker": "PERSON_D",
+      "text": "So maybe like your point is interesting, like what I thought was you might observe whether the information is going to be shared to private conversation or it's going to be shared to comments or it's going to be shared through posts then that was your idea understand where what's the flow of the information by which mean",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 406,
+      "end": 420.84,
+      "speaker": "PERSON_C",
+      "text": "yeah so um yeah um so basic concept itself is to just see like how i guess how a security bridge bridge can occur in an agentic system.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 421.84,
+      "end": 428.32,
+      "speaker": "PERSON_C",
+      "text": "And I definitely agree with you that we need to have a strong focus on the user study as well.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 431.32,
+      "end": 451.04,
+      "speaker": "PERSON_C",
+      "text": "In terms of that, I think we can adapt this idea of concept to sort of a user-centered way such as that the user has a secret and it wants to keep it as a secret but in terms of the situation how it can got leaked by other AI agents or something.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 451.04,
+      "end": 454.73,
+      "speaker": "PERSON_C",
+      "text": "But yeah, it's just an idea as well so...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 454.73,
+      "end": 461.04,
+      "speaker": "PERSON_C",
+      "text": "It's an interesting idea as I say, gossiping between agents is like...",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 461.04,
+      "end": 469.04,
+      "speaker": "PERSON_A",
+      "text": " Actually I read a paper recently about simulating rumors spreading in social networks using MLM.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 472,
+      "end": 475,
+      "speaker": "PERSON_D",
+      "text": " How do they do it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 475,
+      "end": 475.97,
+      "speaker": "PERSON_A",
+      "text": "I don't remember.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 475.97,
+      "end": 477.0,
+      "speaker": "PERSON_A",
+      "text": "It's been a while.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 477,
+      "end": 479,
+      "speaker": "PERSON_D",
+      "text": "Can you give a link?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 480,
+      "end": 522.04,
+      "speaker": "PERSON_A",
+      "text": "Yeah, Professor shared it in the Platform-A as well.  It was about, they were simulating actual... Oh okay, sharing the doc. This one. It's about, they were using like real social network phenomena. In our project as far as I remember we were creating random relations between users but here they use social science principles to create real networks. So that was the part that I remember, not the simulation part, I remember the network part of this one.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 529.04,
+      "end": 539.04,
+      "speaker": "PERSON_C",
+      "text": "It kind of corresponds to what Quinn said, in terms of they are not evaluating agents but they are actually using agents to simulate some social phenomena.",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking & Connecting"
+    },
+    {
+      "start": 544,
+      "end": 557.68,
+      "speaker": "PERSON_D",
+      "text": "If we have to use users, I thought the only thing that they could do is they would be the one having the secret and they have to write the secret. And then they see how it spreads.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 557.68,
+      "end": 560.68,
+      "speaker": "PERSON_B",
+      "text": "User has a secret? Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 560.68,
+      "end": 563.72,
+      "speaker": "PERSON_D",
+      "text": " That's the only way you could input the user.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 563.72,
+      "end": 570.84,
+      "speaker": "PERSON_A",
+      "text": " I feel like the part that the user plays has to be more significant than just inputting.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 570.84,
+      "end": 579.43,
+      "speaker": "PERSON_B",
+      "text": "Or I think we can use simulation as a warning of privacy concerns.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 579.43,
+      "end": 592.06,
+      "speaker": "PERSON_B",
+      "text": "Like users sometimes leak their personal information in the online communities without awareness.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 592.06,
+      "end": 601.95,
+      "speaker": "PERSON_B",
+      "text": "they might not know if it's the personal information or general information.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 601.95,
+      "end": 613.54,
+      "speaker": "PERSON_B",
+      "text": "We might use the simulation to show how your information is spreading to the communities.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 613.54,
+      "end": 619.57,
+      "speaker": "PERSON_A",
+      "text": "For example, it could be like the simulation platform that we create.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 619.57,
+      "end": 626.56,
+      "speaker": "PERSON_A",
+      "text": "It could be used as a platform to teach users about different security features.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 626.56,
+      "end": 636.96,
+      "speaker": "PERSON_B",
+      "text": " But I also worried that setting is not natural to use the online community in wild settings.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 649,
+      "end": 652,
+      "speaker": "PERSON_B",
+      "text": " What is online support group?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 659,
+      "end": 685.48,
+      "speaker": "PERSON_A",
+      "text": "It's like, do you remember Parker's paper? Like when there were people, for example in the case of her paper it was about deep fake  assault victims and support groups are when you form a group for like a cause that supports victims of that person.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 713,
+      "end": 726,
+      "speaker": "PERSON_B",
+      "text": "Are there some challenges that you encounter when you use the online communities or...  research?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 727,
+      "end": 733,
+      "speaker": "PERSON_A",
+      "text": "How about from the creators perspective",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 734,
+      "end": 799,
+      "speaker": "PERSON_D",
+      "text": "so the thing is like recently  there's been a lot of censorship of comments but the thing is the platform automatically removes them without me knowing what the content was about but i'm not sure whether that's positive or negative just because uh when i post something when i comment or when i leave some comments i notice that even though my comments were nothing bad they just get removed and i'm like i do receive notifications saying this is against the community guidelines but I feel like there's some misunderstanding just because like like I think I made an example in the lab last time that happened that I wrote noraebang in letters like not hangul I wrote NORAEBANG and it was flagged.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 800,
+      "end": 800.69,
+      "speaker": "PERSON_B",
+      "text": "oh really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 800.69,
+      "end": 800.97,
+      "speaker": "PERSON_B",
+      "text": "why?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 800.97,
+      "end": 802.0,
+      "speaker": "PERSON_B",
+      "text": "you don't know?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 802.44,
+      "end": 803.55,
+      "speaker": "PERSON_D",
+      "text": "I don't know.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 803.55,
+      "end": 812.44,
+      "speaker": "PERSON_D",
+      "text": "I thought that maybe because there is a 'bang,' but I guess it's something like, 'Let's go to noraebang.'",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 812.44,
+      "end": 814.41,
+      "speaker": "PERSON_D",
+      "text": "Then I was like why?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 814.41,
+      "end": 819.44,
+      "speaker": "PERSON_D",
+      "text": "It was flagged as against the community guidelines.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 819.44,
+      "end": 856.2,
+      "speaker": "PERSON_D",
+      "text": "So I feel like there are this... so most of the times I see that when like live streaming some like what I see from the streamer perspective is some comments just get hidden and it's written this comment was was deleted by or something so I don't know So, also like the user doesn't know that their comment was deleted only from streamer's site.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 856.2,
+      "end": 872.08,
+      "speaker": "PERSON_D",
+      "text": "So for them it shows that the comment was posted and most of the time I say whoever sent this message it was deleted so I have no idea what he wrote.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 872.08,
+      "end": 879.08,
+      "speaker": "PERSON_A",
+      "text": " It could be about the perceptions of algorithmic filtering and shadow banning.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 906,
+      "end": 945.58,
+      "speaker": "PERSON_D",
+      "text": "I don't know how it could be related to privacy, but usually like my main topic that I want to continue research on is feed shaping. So the idea that whatever influences what I see on my feed and if there is any way that I can influence the content that I'm watching. And I also talked about like, what if there is a way to temporal shape the feed according to the time of the day? So that was like...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 946.28,
+      "end": 952.58,
+      "speaker": "PERSON_D",
+      "text": "But I'm not sure if there's any correlation with... Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 953,
+      "end": 962.79,
+      "speaker": "PERSON_D",
+      "text": "I know that many people might have different identities online so I'm not sure whether you have ever noticed.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 962.79,
+      "end": 1034.0,
+      "speaker": "PERSON_D",
+      "text": "I haven't because most of my, I feel like most of my accounts have the same feed somehow but if on one account I am mostly like following all food related things and another account on the same platform another account I only follow sports related thing would those two feeds be saturated or they'd be like different yeah I don't know for now like this is something that I was looking into but yeah because I just noticed that like I have another account and sometimes I switch but the content I see is exactly the same that I have on their account even though on the new account I follow zero people and it's new account so I feel like somehow there is some foot let me say the footprint of me so even though I created new empty accounts the feed is somehow similar to feed all their profiles",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1034,
+      "end": 1053,
+      "speaker": "PERSON_A",
+      "text": "yeah I remember like one of our projects was about moderation tool database we created a database in a social media platform do you remember? there was like tool that could actually infer identity basically like across platforms also",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1054,
+      "end": 1068,
+      "speaker": "PERSON_D",
+      "text": "yeah it's automatically turned on and it says that a social media platform will use whatever you do on other platforms as well so that it will shape your advertisement they get on a social media platform?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1068,
+      "end": 1084.99,
+      "speaker": "PERSON_A",
+      "text": "So I think like for example if we look at all of the platforms that we are using, all of them are connected to our email account and with that I think they can gather quite a lot of information.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1084.99,
+      "end": 1085.54,
+      "speaker": "PERSON_A",
+      "text": "Like I",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1085.54,
+      "end": 1097.92,
+      "speaker": "PERSON_A",
+      "text": "remember I took a course before it was a book reading club, I read a book before and in that they talked about like there was a way for you to actually like check",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1097.92,
+      "end": 1121.84,
+      "speaker": "PERSON_A",
+      "text": "what what all information Data Center knows about you so from all of your like i forgot how to find it but basically like from all off your searches and everything Data Center has a list of like attributes about you for example for me it had like cats and like things i never even searched on Data Center  I feel like",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1121.84,
+      "end": 1128.7,
+      "speaker": "PERSON_C",
+      "text": "Do you guys know that The Data Center Ads Shows you about your identity",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1128.7,
+      "end": 1132.28,
+      "speaker": "PERSON_C",
+      "text": "There's a website where they show you",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1132.28,
+      "end": 1135.03,
+      "speaker": "PERSON_A",
+      "text": "Yeah yeah I was talking about that one",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1135.03,
+      "end": 1136.48,
+      "speaker": "PERSON_A",
+      "text": "I forgot the website",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1136.48,
+      "end": 1142.08,
+      "speaker": "PERSON_C",
+      "text": "There's like a Data Center website Where they show how they think about you",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1142.08,
+      "end": 1142.58,
+      "speaker": "PERSON_B",
+      "text": " Oh",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1142.58,
+      "end": 1145.68,
+      "speaker": "PERSON_A",
+      "text": " Is it the one with the attributes",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1145.68,
+      "end": 1146.48,
+      "speaker": "PERSON_C",
+      "text": " Yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1146.48,
+      "end": 1150.56,
+      "speaker": "PERSON_A",
+      "text": " I forgot  the website",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1152.48,
+      "end": 1161.2,
+      "speaker": "PERSON_B",
+      "text": "so they collect my all and through my data yeah that's website and interpret it even knew like",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1161.2,
+      "end": 1168.16,
+      "speaker": "PERSON_A",
+      "text": "uh even my age range my occupation possible occupation",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1168.88,
+      "end": 1181.6,
+      "speaker": "PERSON_D",
+      "text": "could for sure be a reason because i remember i logged in with this account to an email account directly and i see exactly the same content as my own",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1191.76,
+      "end": 1199.2,
+      "speaker": "PERSON_C",
+      "text": "so if you go to my ad center and manage privacy there is there's like a gender",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1201.78,
+      "end": 1206.32,
+      "speaker": "PERSON_C",
+      "text": "relationship settings do you think",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1206.32,
+      "end": 1208.5,
+      "speaker": "PERSON_A",
+      "text": "Do you think all of that  stuff is true?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1208.5,
+      "end": 1209.9,
+      "speaker": "PERSON_C",
+      "text": "they're pretty much so good",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1209.9,
+      "end": 1216.44,
+      "speaker": "PERSON_B",
+      "text": "manage privacy?  wait",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1216.44,
+      "end": 1217.8,
+      "speaker": "PERSON_C",
+      "text": " income level",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1217.8,
+      "end": 1221.84,
+      "speaker": "PERSON_B",
+      "text": "how do they know  I'm single  here",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1221.84,
+      "end": 1226.5,
+      "speaker": "PERSON_A",
+      "text": "why it shows me  I'm in a  relationship",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1227.6,
+      "end": 1229.6,
+      "speaker": "PERSON_A",
+      "text": " What?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1229.6,
+      "end": 1233.6,
+      "speaker": "PERSON_A",
+      "text": " She is single and I'm in a relationship.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1233.6,
+      "end": 1235.6,
+      "speaker": "PERSON_A",
+      "text": " That's not true.",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 1235.6,
+      "end": 1237.6,
+      "speaker": "PERSON_B",
+      "text": " Parenting, no parents.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1240.6,
+      "end": 1242.6,
+      "speaker": "PERSON_B",
+      "text": " House ownership renters.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1251.6,
+      "end": 1253.6,
+      "speaker": "PERSON_B",
+      "text": " Are you going to correct them?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1253.6,
+      "end": 1255.6,
+      "speaker": "PERSON_A",
+      "text": " Yeah maybe.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1257.6,
+      "end": 1272.6,
+      "speaker": "PERSON_A",
+      "text": "Oh, like household income, education industry.  Like when I searched it as part of that book club they had even more details about you.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1272.6,
+      "end": 1276.6,
+      "speaker": "PERSON_C",
+      "text": " I think they thought it was kind of creepy so they just...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1276.6,
+      "end": 1278.6,
+      "speaker": "PERSON_A",
+      "text": " Ahhhh",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1278.6,
+      "end": 1281.82,
+      "speaker": "PERSON_C",
+      "text": "They just edited out the details.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1281.82,
+      "end": 1291.16,
+      "speaker": "PERSON_C",
+      "text": "Yeah but I think those sort of, it's not like your personal details but more of a preference.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1291.16,
+      "end": 1295.48,
+      "speaker": "PERSON_C",
+      "text": "A preference on how you think, how you buy.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1295.48,
+      "end": 1349.98,
+      "speaker": "PERSON_A",
+      "text": "Yeah but in that book club that I mentioned I heard where it can become a privacy invasion because like apparently like a girl became a girl she was living with her parents she became pregnant by like her boyfriend or something like that and she was keeping that information a secret from her parents but apparently like through some algorithm and the things that she was like searching the platform found out that she was pregnant and they sent to her home like targeted ads about like pregnancy products and it was like it created a lot of disturbance in her house so at that point it becomes like  privacy invasion.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1352.28,
+      "end": 1354.53,
+      "speaker": "PERSON_C",
+      "text": "I agree with you totally.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 1354.53,
+      "end": 1358.39,
+      "speaker": "PERSON_C",
+      "text": "I think it's a new sort of type of privacy.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 1358.39,
+      "end": 1362.98,
+      "speaker": "PERSON_C",
+      "text": "And I think that's an interesting topic to address.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 1362.98,
+      "end": 1366.98,
+      "speaker": "PERSON_B",
+      "text": "Digital footprint, privacy.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 1371.48,
+      "end": 1386.32,
+      "speaker": "PERSON_B",
+      "text": "But I'm curious like if the Data Center mentioned this kind of activity or these kind of collection in their privacy",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1389.44,
+      "end": 1390.52,
+      "speaker": "PERSON_A",
+      "text": " Like trying to send a message yeah agreements",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1390,
+      "end": 1391,
+      "speaker": "PERSON_B",
+      "text": "Confirmation,",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1394.78,
+      "end": 1395.24,
+      "speaker": "PERSON_A",
+      "text": "but I feel like it is people don't pay attention.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 1402.68,
+      "end": 1402.78,
+      "speaker": "PERSON_B",
+      "text": "Yeah, right",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1402.78,
+      "end": 1410.66,
+      "speaker": "PERSON_D",
+      "text": "But also for example when I enter inside accounts like if I log into Data Center Data Center only asks me like  do you authorize to see your email and your name?  And that's it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1414.26,
+      "end": 1417.96,
+      "speaker": "PERSON_D",
+      "text": " I feel like I would have seen it if they say,  we will send data about you.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1417,
+      "end": 1427,
+      "speaker": "PERSON_A",
+      "text": " Maybe it's in fine print underneath also.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1451,
+      "end": 1462.04,
+      "speaker": "PERSON_C",
+      "text": "So Quinn, in case of your situation, how would you define a problem, like one sentence, if you have to describe it?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1462.04,
+      "end": 1466.74,
+      "speaker": "PERSON_C",
+      "text": "What would be an exact problem in your situation?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1466.74,
+      "end": 1470,
+      "speaker": "PERSON_D",
+      "text": " Like the feed issue?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1470,
+      "end": 1471,
+      "speaker": "PERSON_C",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1471,
+      "end": 1473,
+      "speaker": "PERSON_A",
+      "text": " Feed issue.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1482,
+      "end": 1493,
+      "speaker": "PERSON_D",
+      "text": "Like, my identity sticks with me every time I create a social media account.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1493,
+      "end": 1495,
+      "speaker": "PERSON_C",
+      "text": "Even if you don't want to?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1495.16,
+      "end": 1496.16,
+      "speaker": "PERSON_D",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1496.16,
+      "end": 1504.53,
+      "speaker": "PERSON_B",
+      "text": "So it can hinder your diverse social media feeds.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1504.53,
+      "end": 1530.48,
+      "speaker": "PERSON_B",
+      "text": "I think it also can be applied in the ads, because targeting ads or targeting algorithms can make people just think narrower and see the narrower space.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1530.48,
+      "end": 1538.16,
+      "speaker": "PERSON_B",
+      "text": "It all depends on what they have seen before.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1539.16,
+      "end": 1573.76,
+      "speaker": "PERSON_D",
+      "text": "I know sometimes, for example, when you see ads on maybe not a social media platform but some social media, it shows like info and it says why are you seeing this and it explains we'll show you this because you have seen something like this. but not always I guess, I feel like for example a social media platform doesn't do that for me",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1573.76,
+      "end": 1575.76,
+      "speaker": "PERSON_D",
+      "text": " I don't know what else I'm talking about",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1578.56,
+      "end": 1580.56,
+      "speaker": "PERSON_B",
+      "text": " maybe a social media platform?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1580.56,
+      "end": 1582.56,
+      "speaker": "PERSON_A",
+      "text": " yeah I think a social media platform",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1589.56,
+      "end": 1590.7,
+      "speaker": "PERSON_C",
+      "text": "How do you say transfer?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1590.7,
+      "end": 1590.94,
+      "speaker": "PERSON_C",
+      "text": "Proc.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1590.94,
+      "end": 1591.56,
+      "speaker": "PERSON_C",
+      "text": "No, transfer?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1591.56,
+      "end": 1592.56,
+      "speaker": "PERSON_A",
+      "text": " Transfer to.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1592.56,
+      "end": 1594.56,
+      "speaker": "PERSON_A",
+      "text": "I don't know.  Okay.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1594.56,
+      "end": 1596.56,
+      "speaker": "PERSON_B",
+      "text": " No? Transfer?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1596.56,
+      "end": 1598.56,
+      "speaker": "PERSON_C",
+      "text": " Transfer.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1648,
+      "end": 1656.48,
+      "speaker": "PERSON_D",
+      "text": "Today in Lab-B class, one group talked about how the anonymous platform is used.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1656.48,
+      "end": 1659.45,
+      "speaker": "PERSON_D",
+      "text": "The platform, mostly that platform.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1659.45,
+      "end": 1684.88,
+      "speaker": "PERSON_D",
+      "text": "And it made me think like how privacy is handled in such platforms where your identity is hidden and what are the differences in moderation compared to those kind of platforms and platforms in which your identity is shown to your degree but",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1687.44,
+      "end": 1690.48,
+      "speaker": "PERSON_D",
+      "text": "For example, on the anonymous platform you need to verify yourself.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1693.44,
+      "end": 1721,
+      "speaker": "PERSON_D",
+      "text": "but what is that verification used for i'm not sure if that verification is used for something like if something occurs high level is there any way that they can use the verification of the identity you did at the time?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1721,
+      "end": 1727.26,
+      "speaker": "PERSON_B",
+      "text": "I think verification is for the school community.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1727.26,
+      "end": 1733.0,
+      "speaker": "PERSON_B",
+      "text": "So we have to verify our school with the anonymous platform.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1733.52,
+      "end": 1745.02,
+      "speaker": "PERSON_B",
+      "text": " But you said it's going to be utilized for other purposes, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1745.02,
+      "end": 1746.02,
+      "speaker": "PERSON_D",
+      "text": " Like Company-A.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1746.02,
+      "end": 1747.02,
+      "speaker": "PERSON_B",
+      "text": " Yeah, Company-A, right.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1747.02,
+      "end": 1754.63,
+      "speaker": "PERSON_B",
+      "text": "Anyway we have to submit our school certificates or ID card.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1754.63,
+      "end": 1756.02,
+      "speaker": "PERSON_B",
+      "text": "or ID card.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1756.02,
+      "end": 1758.02,
+      "speaker": "PERSON_D",
+      "text": " Yeah, ID card in here.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1763.02,
+      "end": 1773.02,
+      "speaker": "PERSON_D",
+      "text": "Just because the person today in class was saying you often ask for recommendations on the anonymous platform, and I thought that's not the purpose of the platform.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1773.02,
+      "end": 1775.02,
+      "speaker": "PERSON_D",
+      "text": " You do not...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1775.02,
+      "end": 1786.52,
+      "speaker": "PERSON_D",
+      "text": "I feel like anonymous platforms are meant for are not really meant for That kind of advice that the group was trying to ask for, like class advice.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1786.52,
+      "end": 1794.7,
+      "speaker": "PERSON_D",
+      "text": "I feel like it's all about gossiping and sharing stuff that you wouldn't share if your identity was shared as well.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1794.7,
+      "end": 1804.46,
+      "speaker": "PERSON_A",
+      "text": " I think some people just feel shy to say things with their name attached to their name.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1804.46,
+      "end": 1823,
+      "speaker": "PERSON_D",
+      "text": "I've seen a lot of political or gender discussion on the anonymous platform, so I thought maybe those are the kinds of topics they want people to discuss rather than practical topics.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1824,
+      "end": 1837.78,
+      "speaker": "PERSON_A",
+      "text": "On many platforms, including social media platforms, you can hide your identity if you want.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1837.78,
+      "end": 1842.3,
+      "speaker": "PERSON_A",
+      "text": "You don't need to put your information.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1842.3,
+      "end": 1868.14,
+      "speaker": "PERSON_B",
+      "text": "But I think anonymized community is different because it didn't archive my blog. So like every post, everyone cannot go into their profile to see the previous blog. So it can be like the real anonymization I think.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1868.14,
+      "end": 1876.52,
+      "speaker": "PERSON_B",
+      "text": "Like a social media platform or an online forum we can view the like before previous logs.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1876.52,
+      "end": 1880.78,
+      "speaker": "PERSON_D",
+      "text": "On that platform, every time you comment you have a different anonymous identifier.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1880.78,
+      "end": 1887.14,
+      "speaker": "PERSON_D",
+      "text": "It's anonymous one, anonymous two. So I'm not gonna be always the same anonymous person.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1894.64,
+      "end": 1899.64,
+      "speaker": "PERSON_B",
+      "text": "How can we connect this with privacy or security?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1906.52,
+      "end": 1914.52,
+      "speaker": "PERSON_B",
+      "text": "I think it would be also the way to think user study first.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1914.52,
+      "end": 1917.09,
+      "speaker": "PERSON_B",
+      "text": "To find some topics.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1917.09,
+      "end": 1923.52,
+      "speaker": "PERSON_B",
+      "text": "User study, because we have to include user study.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1923.52,
+      "end": 1929.52,
+      "speaker": "PERSON_A",
+      "text": "I'm going to ask to ChatGPT",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1936.52,
+      "end": 1940.52,
+      "speaker": "PERSON_D",
+      "text": " So chatGPT is another security platform",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1942.52,
+      "end": 1947.52,
+      "speaker": "PERSON_B",
+      "text": " You are putting your personal info into this GPT",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1947.52,
+      "end": 1949.52,
+      "speaker": "PERSON_B",
+      "text": " You're taking this course",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1949.52,
+      "end": 1952.52,
+      "speaker": "PERSON_A",
+      "text": " But they have like turn on temporary",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1954.52,
+      "end": 1955.52,
+      "speaker": "PERSON_B",
+      "text": " Are they real?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1955.52,
+      "end": 1959.41,
+      "speaker": "PERSON_D",
+      "text": "I feel like temporary means that it will not affect your own profile",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1959.41,
+      "end": 1961.52,
+      "speaker": "PERSON_D",
+      "text": "Not that the info will not go to them",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1961.52,
+      "end": 1967.28,
+      "speaker": "PERSON_A",
+      "text": " yeah but there's also the the thing where they're not saying don't use my data",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1969.2,
+      "end": 1972.32,
+      "speaker": "PERSON_D",
+      "text": " but you don't trust them right but i'm not sure whether",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1972.88,
+      "end": 1978,
+      "speaker": "PERSON_D",
+      "text": " not used for training means that they do not get the data they get the idea anyway right",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1979,
+      "end": 1979.42,
+      "speaker": "PERSON_A",
+      "text": "That's right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1979.42,
+      "end": 1980.0,
+      "speaker": "PERSON_A",
+      "text": "Yeah, that's right",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1980,
+      "end": 1990.42,
+      "speaker": "PERSON_B",
+      "text": "They actually analyzed log interaction data like last week I think?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1990.42,
+      "end": 1994.0,
+      "speaker": "PERSON_B",
+      "text": "Like the large analysis",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1994,
+      "end": 1999,
+      "speaker": "PERSON_C",
+      "text": " Yeah, I saw like a Jordan's name there",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2000,
+      "end": 2001,
+      "speaker": "PERSON_A",
+      "text": " There?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2001,
+      "end": 2003,
+      "speaker": "PERSON_B",
+      "text": " A Jordan's advisor thing",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2004,
+      "end": 2005,
+      "speaker": "PERSON_A",
+      "text": " What?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2005,
+      "end": 2008,
+      "speaker": "PERSON_C",
+      "text": " How's it feel about the PI?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2008,
+      "end": 2010,
+      "speaker": "PERSON_D",
+      "text": " Number one user.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2012,
+      "end": 2015,
+      "speaker": "PERSON_A",
+      "text": " Yeah, actually true.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2017,
+      "end": 2022,
+      "speaker": "PERSON_D",
+      "text": "Actually what I wonder was that that reach of",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2022,
+      "end": 2029,
+      "speaker": "PERSON_D",
+      "text": "the links of ChatGPT that when you share a link with someone else your link goes on Data Center and you can search it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2029,
+      "end": 2030,
+      "speaker": "PERSON_A",
+      "text": " What? Really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2037.74,
+      "end": 2039.52,
+      "speaker": "PERSON_D",
+      "text": " So when you click share, basically that chat is going to be posted online.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2041,
+      "end": 2041.92,
+      "speaker": "PERSON_A",
+      "text": " Is it still that way?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2043.48,
+      "end": 2044,
+      "speaker": "PERSON_D",
+      "text": " No, no, they removed it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2048.92,
+      "end": 2050.12,
+      "speaker": "PERSON_D",
+      "text": " But I remember I probably spent hours looking at the comments.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2051.88,
+      "end": 2052.64,
+      "speaker": "PERSON_A",
+      "text": " Yeah, she sent it to me.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2055.74,
+      "end": 2055.88,
+      "speaker": "PERSON_D",
+      "text": " When I would find some interesting chats, I would send them.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2057.86,
+      "end": 2059.98,
+      "speaker": "PERSON_A",
+      "text": " It was like, look at what this person is doing.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2057.86,
+      "end": 2062.05,
+      "speaker": "PERSON_B",
+      "text": "Oh, but they have warning sign here.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2062.05,
+      "end": 2072.86,
+      "speaker": "PERSON_B",
+      "text": "When you click the share button, there is you should check your personal info before sharing.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2072.86,
+      "end": 2077.86,
+      "speaker": "PERSON_A",
+      "text": "Mm-hmm. I'm good. Mm-hm.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2077.86,
+      "end": 2078.86,
+      "speaker": "PERSON_A",
+      "text": " Interesting.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2087.86,
+      "end": 2092.86,
+      "speaker": "PERSON_D",
+      "text": " Maybe another thing is the use of LLM moderation.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2092.86,
+      "end": 2093.86,
+      "speaker": "PERSON_B",
+      "text": " Mm-huh.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2093.86,
+      "end": 2098.65,
+      "speaker": "PERSON_D",
+      "text": "But, uh, I'm not sure how exactly to connect it.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 2098.65,
+      "end": 2142.34,
+      "speaker": "PERSON_D",
+      "text": "but basically whether your information is gonna be used like by the other levels or if there's somehow some ways of the identification of your data when moderation goes through but if there is the identification on yourself then you lose most of the nuances of moderation because you must know my culture and the other person's culture and background to understand how to moderate because otherwise you lose the context of the moderation.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 2142.34,
+      "end": 2157.1,
+      "speaker": "PERSON_D",
+      "text": "I'm not sure whether, how it works right now with platforms but maybe this could be addressed in servers where moderation is local or decentralized.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 2157.1,
+      "end": 2177.42,
+      "speaker": "PERSON_C",
+      "text": "So it's related to your previous research on, as a team doing like a, for effective moderation we need to have context in between to actually analyze, precisely analyze the tone of language.",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2177.42,
+      "end": 2253.01,
+      "speaker": "PERSON_D",
+      "text": "Oh, I mean it was not our research but in our research we say that most of the automated tools miss the context of for example sub-communities because most of the communities have specific rules like for example you say that this community is about Muslim people and if there is some Christian person that may somehow a not in their culture offensive but maybe for a Muslim person an offensive comment the LLM cannot really catch them but it's the server rules that need to catch that so yeah what we said in our paper is that the automated tools are currently used which are mostly LLM based they don't catch the context and nuances of communities but I don't know to which extent are currently communities using automated tools that are not only like flagging specific words.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2253.01,
+      "end": 2258.94,
+      "speaker": "PERSON_D",
+      "text": "I don't know if there are bots that use LMs to moderate them.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2258,
+      "end": 2269,
+      "speaker": "PERSON_A",
+      "text": " You talked about the in context way of describing it.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2273.94,
+      "end": 2275.94,
+      "speaker": "PERSON_C",
+      "text": " Why don't you?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2278.44,
+      "end": 2280.94,
+      "speaker": "PERSON_A",
+      "text": " Oh, good.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2285.18,
+      "end": 2291.78,
+      "speaker": "PERSON_C",
+      "text": " Okay, what I was saying is that even if they don't do it at the moment, I think we can assume that they are going to do in-context moderation in the future.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2291.78,
+      "end": 2297.66,
+      "speaker": "PERSON_C",
+      "text": "And in that situation, whether users feel like security, in terms of security,",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2297.66,
+      "end": 2302.66,
+      "speaker": "PERSON_C",
+      "text": " vulnerable to being exposed to such a amount of sleep on some day.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2305.94,
+      "end": 2325.64,
+      "speaker": "PERSON_C",
+      "text": "I mean, if I think like my DM is read by some LLM, what I want to do is like, I don't like it.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 2325.64,
+      "end": 2331.64,
+      "speaker": "PERSON_D",
+      "text": " For example, like in DMs, does any moderation happen?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2331.64,
+      "end": 2333.81,
+      "speaker": "PERSON_A",
+      "text": "I'm not sure.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2333.81,
+      "end": 2339.64,
+      "speaker": "PERSON_A",
+      "text": "Yeah, it says end-to-end encrypted.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2339.64,
+      "end": 2346.64,
+      "speaker": "PERSON_D",
+      "text": " I mean, for example, that's a messaging app or Company-B Talk, but I'm not sure about a social media platform...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2346.64,
+      "end": 2349.64,
+      "speaker": "PERSON_C",
+      "text": " I mean you really slept with them.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2349.64,
+      "end": 2353.64,
+      "speaker": "PERSON_D",
+      "text": " Moderation doesn't happen.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2353.64,
+      "end": 2357.64,
+      "speaker": "PERSON_A",
+      "text": " Yeah, I think that was one of the biggest problems of a messaging platform.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2357.64,
+      "end": 2358.64,
+      "speaker": "PERSON_B",
+      "text": "Really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2358.64,
+      "end": 2360.64,
+      "speaker": "PERSON_B",
+      "text": "They moderate?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2360.64,
+      "end": 2361.64,
+      "speaker": "PERSON_A",
+      "text": "They don't.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2361.64,
+      "end": 2369.64,
+      "speaker": "PERSON_A",
+      "text": "That's how there was a lot of... Even Korea had a big problem with groups on a messaging platform.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2372.64,
+      "end": 2386.64,
+      "speaker": "PERSON_D",
+      "text": "I think actually we tried with a messaging platform to see if the moderation rules would apply because there were some tools saying, I don't want high level of profanity inside my DMs.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2389.64,
+      "end": 2391.83,
+      "speaker": "PERSON_A",
+      "text": "So we sent profanity to each other.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2391.83,
+      "end": 2393.01,
+      "speaker": "PERSON_A",
+      "text": "And it didn't work.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2393.01,
+      "end": 2393.64,
+      "speaker": "PERSON_A",
+      "text": "It didn't.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2393.64,
+      "end": 2399.08,
+      "speaker": "PERSON_D",
+      "text": "So we were wondering like, do these moderation tools affect one-to-one chats?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2399.08,
+      "end": 2405.64,
+      "speaker": "PERSON_D",
+      "text": "For example on a social media platform they affect if you don't follow each other or if you did not accept.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2405.64,
+      "end": 2411.64,
+      "speaker": "PERSON_D",
+      "text": "But it seems like once you accept or once you follow each then you can send whatever.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2416.64,
+      "end": 2428.64,
+      "speaker": "PERSON_B",
+      "text": " Does your GPT say something right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2428.64,
+      "end": 2437.69,
+      "speaker": "PERSON_A",
+      "text": "Yeah, actually I think it talks about the algorithmic inference of private attributes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2437.69,
+      "end": 2440.64,
+      "speaker": "PERSON_A",
+      "text": "It's something we discussed.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2440.64,
+      "end": 2448.7,
+      "speaker": "PERSON_A",
+      "text": "And also, I found this interesting perception of surveillance versus safety.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 2448.7,
+      "end": 2461.64,
+      "speaker": "PERSON_A",
+      "text": "So for example in case of moderation tools it can be treated as protection but it can also be seen as invasion of privacy.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 2461.64,
+      "end": 2465.64,
+      "speaker": "PERSON_A",
+      "text": " Nothing we discussed earlier.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2465.64,
+      "end": 2469.16,
+      "speaker": "PERSON_A",
+      "text": " nothing maybe you can try Claude",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2476.12,
+      "end": 2478.92,
+      "speaker": "PERSON_B",
+      "text": " so what is our goal for this project?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2480.76,
+      "end": 2486.52,
+      "speaker": "PERSON_C",
+      "text": " I mean like in a given situation you can think of a different type of modern",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2486.52,
+      "end": 2491.62,
+      "speaker": "PERSON_C",
+      "text": "My first one is like, oh you said this.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 2491.62,
+      "end": 2492.92,
+      "speaker": "PERSON_C",
+      "text": "I got you.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 2492.92,
+      "end": 2494.36,
+      "speaker": "PERSON_C",
+      "text": "You're bad.",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 2494.36,
+      "end": 2499.61,
+      "speaker": "PERSON_C",
+      "text": "Second time agent's like, Oh I noticed blah blah blah.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2499.61,
+      "end": 2503.6,
+      "speaker": "PERSON_C",
+      "text": "Could you say something more appropriate?",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2503.6,
+      "end": 2511.88,
+      "speaker": "PERSON_C",
+      "text": "See how the user feels vulnerable in terms of moderation.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 2511.88,
+      "end": 2522.2,
+      "speaker": "PERSON_C",
+      "text": "how they feel that their personal messages or communications are exposed",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 2522.2,
+      "end": 2530.2,
+      "speaker": "PERSON_C",
+      "text": " Can an agent's attitude influence people's feeling of community or security?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2530.2,
+      "end": 2532.2,
+      "speaker": "PERSON_C",
+      "text": " Could be a resource for sure",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2536.2,
+      "end": 2538.6,
+      "speaker": "PERSON_D",
+      "text": "I feel like there was a people",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2538.6,
+      "end": 2540.2,
+      "speaker": "PERSON_D",
+      "text": "There was me exactly",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 2542.2,
+      "end": 2550.8,
+      "speaker": "PERSON_D",
+      "text": "Initially I worked on a project with Riley about understanding the motive of perpetrators.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2550.8,
+      "end": 2568.2,
+      "speaker": "PERSON_D",
+      "text": "And then if you tell the motive, of why people do that, then you give this, the motive to agents and then agents reply to the user in a way like yours according to that so it varies.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2568.2,
+      "end": 2572.38,
+      "speaker": "PERSON_D",
+      "text": "varies and I remember there was like",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2572.38,
+      "end": 2580.54,
+      "speaker": "PERSON_D",
+      "text": "yeah I don't know what exactly is in the paper but there was this paper saying",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2581.48,
+      "end": 2601.64,
+      "speaker": "PERSON_D",
+      "text": "you can decide whether your agent is gonna be extremely strict and reply and see the reaction from the user and then according to the agent that was chosen then the possibility that the user would redo the same thing again was different.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 2603.36,
+      "end": 2607.96,
+      "speaker": "PERSON_C",
+      "text": " I guess that makes my research question at least valid.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2607.96,
+      "end": 2614.96,
+      "speaker": "PERSON_A",
+      "text": "Even the rumor one. That means we have a chance to get into a workshop.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2624.94,
+      "end": 2671.18,
+      "speaker": "PERSON_D",
+      "text": "I was called like this rehearsal simulating conflict to teach conflict resolution and the idea was like they were saying something and then they would use either a power type of agent or effect power, effect type of agent and reply and see like the reply from the user side what how would change and so they would use the one that would give the best reply in continuing so for example you see if they would use power agents then the user would react even more like worst and then they would adjust to the type of agent like this is the fact agent interest agent proposal agent so that the best the final outcome was the most satisfied user.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 2672.58,
+      "end": 2676.34,
+      "speaker": "PERSON_C",
+      "text": "Yeah I see the papers from the professor and another professor so",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2676.34,
+      "end": 2678.82,
+      "speaker": "PERSON_A",
+      "text": " I'm happy.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2680.02,
+      "end": 2683.86,
+      "speaker": "PERSON_C",
+      "text": " Yeah but yeah I see a point.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2818.18,
+      "end": 2823.86,
+      "speaker": "PERSON_B",
+      "text": "Claude doesn't say anything.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2822,
+      "end": 2851,
+      "speaker": "PERSON_C",
+      "text": " I just have a random idea.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2851.86,
+      "end": 2862.89,
+      "speaker": "PERSON_C",
+      "text": "There was like a recent, I usually read through like an online forum stable diffusion channel and stuff where people share their images.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2862.89,
+      "end": 2876.66,
+      "speaker": "PERSON_C",
+      "text": "One people had an interesting experience where they prompted a model to generate a photo of certain person and the person showed his face in the generated images.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2876.66,
+      "end": 2888.8,
+      "speaker": "PERSON_C",
+      "text": "so he was quite surprised that she think of like that so you prompt a girl with the flower and the system shows you your image with the flower",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2888.8,
+      "end": 2891.3,
+      "speaker": "PERSON_C",
+      "text": " that's scary right?",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2891.3,
+      "end": 2893.1,
+      "speaker": "PERSON_D",
+      "text": " but of course the person",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2893.1,
+      "end": 2897.54,
+      "speaker": "PERSON_C",
+      "text": " yeah mistakenly like included in the image in the prompt or something",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2897.54,
+      "end": 2907.62,
+      "speaker": "PERSON_D",
+      "text": " I thought what if the person used all their chats to remember the...",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2907.62,
+      "end": 2911.09,
+      "speaker": "PERSON_C",
+      "text": "But that was his initial assumption.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2911.09,
+      "end": 2913.02,
+      "speaker": "PERSON_C",
+      "text": "So he was surprised,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2913.02,
+      "end": 2914.5,
+      "speaker": "PERSON_C",
+      "text": "does Model represent me?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2914.5,
+      "end": 2916.7,
+      "speaker": "PERSON_C",
+      "text": " There was no question.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2916.7,
+      "end": 2920.82,
+      "speaker": "PERSON_C",
+      "text": "Even though it's happening, I think this is really interesting.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2920.82,
+      "end": 2921.94,
+      "speaker": "PERSON_B",
+      "text": " Now I want to try.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2924.94,
+      "end": 2926.74,
+      "speaker": "PERSON_C",
+      "text": " It's like a visual identity I would say.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2927.54,
+      "end": 2933.54,
+      "speaker": "PERSON_B",
+      "text": " That is more creepy than just like my personal attributes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2935.54,
+      "end": 2939.71,
+      "speaker": "PERSON_D",
+      "text": "I think it could be a current topic because I don't know if you've seen,",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2939.71,
+      "end": 2943.54,
+      "speaker": "PERSON_D",
+      "text": "there's a trend where they make instant photos with two people.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2943.54,
+      "end": 2945.54,
+      "speaker": "PERSON_B",
+      "text": " I've never seen that.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2947.54,
+      "end": 2949.54,
+      "speaker": "PERSON_C",
+      "text": "pictures of two people and stuff?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2949.54,
+      "end": 2962.82,
+      "speaker": "PERSON_D",
+      "text": "yeah like there's this trend where you put a celebrity and yourself or like two celebrities together and they create this similar vibe",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2962.82,
+      "end": 2966.58,
+      "speaker": "PERSON_A",
+      "text": "or like model model so",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2966.58,
+      "end": 2968.58,
+      "speaker": "PERSON_A",
+      "text": "a gemini?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2968.58,
+      "end": 2978.68,
+      "speaker": "PERSON_D",
+      "text": "yeah and like I had my feed full of this kind of video and you really cannot see the difference between",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2978.68,
+      "end": 2980.68,
+      "speaker": "PERSON_B",
+      "text": " like this right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2980.68,
+      "end": 2982.68,
+      "speaker": "PERSON_D",
+      "text": " slightly",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2982.68,
+      "end": 2988.68,
+      "speaker": "PERSON_A",
+      "text": " but here it feels more clear that it's part of that",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2988.68,
+      "end": 2990.68,
+      "speaker": "PERSON_D",
+      "text": " like you cannot really understand",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2990.68,
+      "end": 2992.68,
+      "speaker": "PERSON_B",
+      "text": " oh really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 2992.68,
+      "end": 2994.68,
+      "speaker": "PERSON_B",
+      "text": " so one is AI",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2994.68,
+      "end": 3000.68,
+      "speaker": "PERSON_D",
+      "text": "it was a trend everyone was creating these they're still doing it",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3000.68,
+      "end": 3004.68,
+      "speaker": "PERSON_D",
+      "text": "it's quite recent but the thing is they are extremely good",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3004.68,
+      "end": 3030.78,
+      "speaker": "PERSON_D",
+      "text": "and yeah so like they were doing with like a celebrity and like they even kept sharing like the prompt and yeah like is the style but the thing is like they're using as I said like celebrity pictures and",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3031.12,
+      "end": 3065.24,
+      "speaker": "PERSON_D",
+      "text": "because I think in Asia especially it's a thing that when you go to maybe a fan meeting or spend a lot of money, you can get an instant photo with the idol. I don't know why they only give you an instant photo rather than the digital image, but for idols in Korea they give you this picture. It all started because a girl kept posting these instant photos, and people said there was no way she could have spent that much, and then they figured out that",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3065.24,
+      "end": 3079.96,
+      "speaker": "PERSON_D",
+      "text": " It was Gemini that by using the prompt and now the prompt is everywhere. And I was wondering if now without putting the picture, you asked Gemini about making an image then if they would put your face.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3083,
+      "end": 3086.49,
+      "speaker": "PERSON_A",
+      "text": "This reminds me of something I've been seeing on a social media platform.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3086.49,
+      "end": 3095.96,
+      "speaker": "PERSON_A",
+      "text": "There are a lot of people recently who... You know there were trends like making yourself in a particular animation style and things like that.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3095.96,
+      "end": 3111.18,
+      "speaker": "PERSON_A",
+      "text": "But there are a lof of people who didn't want to do that because they don't wanna share their faces with the model. and there were a lot of people arguing about like using ai to do this and not using ai",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3111.18,
+      "end": 3120.42,
+      "speaker": "PERSON_A",
+      "text": "to do  this and then as uh like so someone was arguing against doing that and in opposition to that",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3120.42,
+      "end": 3161.72,
+      "speaker": "PERSON_A",
+      "text": "person the person who was arguing with them when like went to their profile got their like profile picture downloaded it and put it in the model and then created one and then put it as a comment so i think recently i think some governments have also been talking about like having people's pictures their faces as their personal like possession like personal property  something like that because problems like this happen  That could also be an interesting thing.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3161.72,
+      "end": 3193.48,
+      "speaker": "PERSON_B",
+      "text": "I think there is lack of some information or awareness or learning about these kinds of data like visual picture or image. And there are lots of service or commercial tool that use these photo data to generate the image.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3193.48,
+      "end": 3204.48,
+      "speaker": "PERSON_B",
+      "text": "So... Quite interesting.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 3207.48,
+      "end": 3210.48,
+      "speaker": "PERSON_C",
+      "text": " It kinda naturally connects to the problem of deepfakes and stuff.",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3210.48,
+      "end": 3211.48,
+      "speaker": "PERSON_B",
+      "text": " Yeah, deepfakes.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3211.48,
+      "end": 3217.53,
+      "speaker": "PERSON_C",
+      "text": "But in this case it's sort of a self-made defect.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3217.53,
+      "end": 3218.15,
+      "speaker": "PERSON_C",
+      "text": "Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 3218.15,
+      "end": 3221.48,
+      "speaker": "PERSON_C",
+      "text": "Yeah, without any malice.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 3230.1,
+      "end": 3234.56,
+      "speaker": "PERSON_D",
+      "text": "But yeah, not malicious but like some people went to the extreme.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3234.56,
+      "end": 3245.48,
+      "speaker": "PERSON_D",
+      "text": "Like, I even see people asking, 'Can you make it look like we kiss each other?' or something, and then they post those pictures online, and that's too much.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3245.48,
+      "end": 3255.08,
+      "speaker": "PERSON_D",
+      "text": "But I'm not even sure whether there's any way that the famous person can actually sue you. If they can sue for this kind of thing.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3260.08,
+      "end": 3271.68,
+      "speaker": "PERSON_D",
+      "text": " That's also interesting because when an animation studio's style started trending,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3271.68,
+      "end": 3294.2,
+      "speaker": "PERSON_D",
+      "text": "the chat GP sometimes was telling I cannot do that because of copyrights or I cannot copy the style but then if I put someone famous like some picture but if you write down like the name it says you cannot do them but if people",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3294.2,
+      "end": 3297.11,
+      "speaker": "PERSON_A",
+      "text": "the picture then it's okay.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3297.11,
+      "end": 3311.96,
+      "speaker": "PERSON_A",
+      "text": "Like mimicking the style. Instead of naming that animation style, people described it with related words.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3320.84,
+      "end": 3322.44,
+      "speaker": "PERSON_A",
+      "text": " I think visual identity.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 3324.2,
+      "end": 3343.74,
+      "speaker": "PERSON_B",
+      "text": "yeah but if we are going to choose this topic like how can we measure what like i think it might be interesting to measure some awareness",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 3345,
+      "end": 3349,
+      "speaker": "PERSON_A",
+      "text": "let's look at the good time to look at",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3354.2,
+      "end": 3378.2,
+      "speaker": "PERSON_D",
+      "text": " Interface is the easiest one.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3378.2,
+      "end": 3384.2,
+      "speaker": "PERSON_A",
+      "text": " What is conceptual design exploration?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3384.2,
+      "end": 3395.2,
+      "speaker": "PERSON_D",
+      "text": " Like you do a design study where at the end I guess you give design ideas but you don't actually build the prototype.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3395.2,
+      "end": 3398.2,
+      "speaker": "PERSON_A",
+      "text": " Isn't that easier than interior explorer?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3398.2,
+      "end": 3405.1,
+      "speaker": "PERSON_D",
+      "text": "But it means you need to do so many qualitative studies.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3405.1,
+      "end": 3409.16,
+      "speaker": "PERSON_D",
+      "text": "It almost is like a review paper.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3409.16,
+      "end": 3434.16,
+      "speaker": "PERSON_B",
+      "text": "Or it might mean we can design three options for each intervention for privacy and compare these three with the baseline for ours for exploration, lots of diverse options",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3437.16,
+      "end": 3440.16,
+      "speaker": "PERSON_A",
+      "text": " yes",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3447.16,
+      "end": 3460.16,
+      "speaker": "PERSON_B",
+      "text": " interface interface for privacy",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3460.16,
+      "end": 3467.16,
+      "speaker": "PERSON_A",
+      "text": " Then I feel like it has to be some feature or something like that.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3490.16,
+      "end": 3500.32,
+      "speaker": "PERSON_D",
+      "text": " I feel like there are already studies on this, but I remember a lot of people that I saw",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3500.32,
+      "end": 3503.32,
+      "speaker": "PERSON_D",
+      "text": "CHI where this...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 3503.32,
+      "end": 3515.86,
+      "speaker": "PERSON_D",
+      "text": "I don't remember the title, but the researchers looked into what user did with social media for like a week.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3515.86,
+      "end": 3526.9,
+      "speaker": "PERSON_D",
+      "text": "like they were constantly seeing what user were doing on their phone and then they would ask them do you regret spending time on this app?",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3526.9,
+      "end": 3532.78,
+      "speaker": "PERSON_D",
+      "text": "so whether like you check and then you say",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 3532.78,
+      "end": 3569.48,
+      "speaker": "PERSON_D",
+      "text": "you share this and this, did you realize, do you regret like I feel like many people do not realize how many identifiable information they share on social media or like many things that they might say live streams or video that could identify them but yeah so like the idea of this paper was like we track how much like how much they use each app and then  at the end of the day we gave like a form I think it was asking like do you",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 3569.48,
+      "end": 3583.48,
+      "speaker": "PERSON_D",
+      "text": "Do you regret spending so much time on this app? Why did you use so much of your time?  I don't know whether people would think that it's more awareness.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3583.48,
+      "end": 3595.48,
+      "speaker": "PERSON_B",
+      "text": " Awareness and emotion, like if you regret or if you're okay.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3599.48,
+      "end": 3610.95,
+      "speaker": "PERSON_A",
+      "text": "How about we choose a project type and then maybe we can brainstorm from that project.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3610.95,
+      "end": 3613.48,
+      "speaker": "PERSON_A",
+      "text": "It would be easier.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3613.48,
+      "end": 3615.48,
+      "speaker": "PERSON_B",
+      "text": " Yeah, maybe.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3615.48,
+      "end": 3621.48,
+      "speaker": "PERSON_D",
+      "text": " Also like, are we planning on publishing it?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3621.48,
+      "end": 3624.48,
+      "speaker": "PERSON_B",
+      "text": " Public poster or something.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3624.48,
+      "end": 3632.48,
+      "speaker": "PERSON_D",
+      "text": " like our decision on the type might also influence whether we want to.",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3632.48,
+      "end": 3634.48,
+      "speaker": "PERSON_B",
+      "text": " Right, right, right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3644.48,
+      "end": 3656.48,
+      "speaker": "PERSON_B",
+      "text": "You see it might be good to target the poster but...",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3656.48,
+      "end": 3665.48,
+      "speaker": "PERSON_B",
+      "text": "We haven't decided the topic yet, so...",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3674.48,
+      "end": 3674.77,
+      "speaker": "PERSON_B",
+      "text": "How about the project types?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3674.77,
+      "end": 3675.05,
+      "speaker": "PERSON_B",
+      "text": "Do you prefer prototyping?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3675.05,
+      "end": 3675.48,
+      "speaker": "PERSON_B",
+      "text": "The interface prototyping or field study?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3674.48,
+      "end": 3677.8,
+      "speaker": "PERSON_B",
+      "text": "I think field study could be really, really hard.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 3677.8,
+      "end": 3683.8,
+      "speaker": "PERSON_B",
+      "text": "And design exploration, I'm not sure what it is.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3683.8,
+      "end": 3685.8,
+      "speaker": "PERSON_A",
+      "text": " I think interface.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3685.8,
+      "end": 3690.8,
+      "speaker": "PERSON_B",
+      "text": "Yeah. Might be the most concrete one.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3690.8,
+      "end": 3703.3,
+      "speaker": "PERSON_D",
+      "text": " Like when you think about user study for the sake of the class, it feels like she actually  wants people to use the system.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3704.48,
+      "end": 3705.48,
+      "speaker": "PERSON_A",
+      "text": " Interface.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3705.48,
+      "end": 3706.48,
+      "speaker": "PERSON_B",
+      "text": " So interface?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 3706.48,
+      "end": 3707.07,
+      "speaker": "PERSON_A",
+      "text": "Interface?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3707.07,
+      "end": 3708.48,
+      "speaker": "PERSON_A",
+      "text": "Yeah, I mean both, yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3708.48,
+      "end": 3709.48,
+      "speaker": "PERSON_B",
+      "text": " Interface and what did you ask?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3724.48,
+      "end": 3725.48,
+      "speaker": "PERSON_C",
+      "text": "I asked suggest the research topic that align with recent research trend",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 3731.48,
+      "end": 3745.04,
+      "speaker": "PERSON_B",
+      "text": "I was asking that and it said digital gentrification marginalized communities too hard and",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3745.04,
+      "end": 3758.18,
+      "speaker": "PERSON_B",
+      "text": " authenticity trap like how being claude is so like how can i say this like it's literature",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3759.58,
+      "end": 3762.7,
+      "speaker": "PERSON_B",
+      "text": " like so they put a lot of",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 3762.7,
+      "end": 3763.9,
+      "speaker": "PERSON_B",
+      "text": "analogy  like",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 3763.9,
+      "end": 3770.38,
+      "speaker": "PERSON_A",
+      "text": " okay",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3770.38,
+      "end": 3778.48,
+      "speaker": "PERSON_D",
+      "text": "an idea that might combine also a couple of things that we said but I'm not sure whether it's absolutely doable or",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 3778.48,
+      "end": 3780.54,
+      "speaker": "PERSON_D",
+      "text": " but it says time",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 3780.54,
+      "end": 3831.4,
+      "speaker": "PERSON_D",
+      "text": "shifted feed for privacy in the sense that you are about post something and once you post you are made aware of how it might look like in 24 hours so whether the late visibility would reduce the risk of oversharing or toxic so whether like for example you said there are some agents that might simulate the way that the post is gonna be shared it's gonna look like in 24 hours like maybe some comments or something so you use these time shift to make the user aware of some data they might reach something that you were not expecting",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 3831.4,
+      "end": 3838.0,
+      "speaker": "PERSON_D",
+      "text": "So, would delaying visibility of posts reduce the risk of oversharing?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 3839,
+      "end": 3845,
+      "speaker": "PERSON_A",
+      "text": "Would LLM's leave-over be positive in response?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3845.82,
+      "end": 3848.82,
+      "speaker": "PERSON_D",
+      "text": " What do you mean by that?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3848.82,
+      "end": 3859.82,
+      "speaker": "PERSON_A",
+      "text": "If you're thinking about comments, like we are trying to generate comments to show them how it looks.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3859.82,
+      "end": 3862.43,
+      "speaker": "PERSON_D",
+      "text": "It could not be necessarily comments,",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3862.43,
+      "end": 3869.82,
+      "speaker": "PERSON_D",
+      "text": "it would also be like you see the share, sometimes when you can see how many people have shared your post",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3869.82,
+      "end": 3873.82,
+      "speaker": "PERSON_D",
+      "text": "or like",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 3873.82,
+      "end": 3883.82,
+      "speaker": "PERSON_D",
+      "text": "yeah, it could be unexpected ways that people are replying to your comments, like maybe you say",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3883.82,
+      "end": 3889.82,
+      "speaker": "PERSON_D",
+      "text": "went to this theme park or like I saw this movie today and the agent comments",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3889.82,
+      "end": 3906.52,
+      "speaker": "PERSON_D",
+      "text": "oh I saw you here maybe like saying oh actually someone like commented oh I saw you but I didn't  want them to watch",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3913.82,
+      "end": 3929.82,
+      "speaker": "PERSON_C",
+      "text": "I think it's interesting. I mean, you can see that you have a GPT that shows you what kind of information can be inferred from your image at least sometimes. It increases the awareness.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3929.82,
+      "end": 3933.82,
+      "speaker": "PERSON_D",
+      "text": " Oh yeah. Like if you post an image then",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3933.82,
+      "end": 3937.82,
+      "speaker": "PERSON_D",
+      "text": " it could detect info from your image.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3937.82,
+      "end": 3941.82,
+      "speaker": "PERSON_C",
+      "text": " It's like doing creepy stuff instead.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 3941.82,
+      "end": 3943.82,
+      "speaker": "PERSON_B",
+      "text": " Before.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3943.82,
+      "end": 3945.82,
+      "speaker": "PERSON_C",
+      "text": " Yeah, before people do it.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 3947.82,
+      "end": 3949.82,
+      "speaker": "PERSON_D",
+      "text": " Not like feedback.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4001.82,
+      "end": 4029.36,
+      "speaker": "PERSON_A",
+      "text": "the recording has been going on for so long I forgot about it",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4029.36,
+      "end": 4029.88,
+      "speaker": "PERSON_B",
+      "text": " oh really",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4029.88,
+      "end": 4034.88,
+      "speaker": "PERSON_B",
+      "text": "wow we recorded one hour.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4034.88,
+      "end": 4043.88,
+      "speaker": "PERSON_B",
+      "text": " Claude also said a similar idea with Quinn, privacy lens.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4043.88,
+      "end": 4044.88,
+      "speaker": "PERSON_D",
+      "text": "ChatGPT",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4044.88,
+      "end": 4045.88,
+      "speaker": "PERSON_B",
+      "text": " Yeah, right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4045.88,
+      "end": 4047.15,
+      "speaker": "PERSON_B",
+      "text": "ChatGPT",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4047.15,
+      "end": 4049.52,
+      "speaker": "PERSON_B",
+      "text": "They clicked.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4049.52,
+      "end": 4051.88,
+      "speaker": "PERSON_B",
+      "text": "They clicked.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4051.88,
+      "end": 4059.88,
+      "speaker": "PERSON_B",
+      "text": "So it said like we can compare the awareness evolving, evolution.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4071.88,
+      "end": 4111.72,
+      "speaker": "PERSON_B",
+      "text": "Oh there is also digital footprint visualization. Visualize the footprints and doing some inference based on the footprint information. Yeah, because I think I found my activity tab here to see my old digital footprint here, activity like search for search for viewed image from like this like log everything but it's very",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4111.72,
+      "end": 4128.28,
+      "speaker": "PERSON_B",
+      "text": "hard to look at these things very linear and there's just filtered by this only this so yeah visualization can be one option",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4130,
+      "end": 4138,
+      "speaker": "PERSON_C",
+      "text": "So it's like a visualization of the personal history.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4130.62,
+      "end": 4156.34,
+      "speaker": "PERSON_B",
+      "text": "Yeah and further inference from that kind of footprint. Maybe I don't know but maybe LLM can infer the ads based on this digital footprint and",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4156.34,
+      "end": 4159.97,
+      "speaker": "PERSON_B",
+      "text": "Are you okay with this targeting ads?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4159.97,
+      "end": 4167.33,
+      "speaker": "PERSON_B",
+      "text": "Or do you want some exploration or do you want to keep these ads like that?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4167.33,
+      "end": 4169.0,
+      "speaker": "PERSON_B",
+      "text": "But I'm not sure.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4216.34,
+      "end": 4225.34,
+      "speaker": "PERSON_D",
+      "text": " Is it common to use background check platforms for companies in Korea?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4225.34,
+      "end": 4226.68,
+      "speaker": "PERSON_B",
+      "text": "Background check?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 4226.68,
+      "end": 4228.34,
+      "speaker": "PERSON_B",
+      "text": "Like reference check?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4228.34,
+      "end": 4229.12,
+      "speaker": "PERSON_D",
+      "text": "No, no.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 4229.12,
+      "end": 4232.34,
+      "speaker": "PERSON_D",
+      "text": "Like digital footprint check.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4232.34,
+      "end": 4238.64,
+      "speaker": "PERSON_B",
+      "text": "Ah, I think for just company is not that common.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4238.64,
+      "end": 4240.34,
+      "speaker": "PERSON_B",
+      "text": "Is it common?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4240.34,
+      "end": 4243.34,
+      "speaker": "PERSON_D",
+      "text": " I don't know.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4243.34,
+      "end": 4254.82,
+      "speaker": "PERSON_B",
+      "text": " But like some government organization or yeah they check, I heard they check very strictly.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4254.82,
+      "end": 4262.46,
+      "speaker": "PERSON_D",
+      "text": "I see. Because I know in USA they take it seriously.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4262.46,
+      "end": 4263.46,
+      "speaker": "PERSON_D",
+      "text": " Many of them.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4263.46,
+      "end": 4266.72,
+      "speaker": "PERSON_D",
+      "text": " I think I've heard this story.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4266.72,
+      "end": 4285.4,
+      "speaker": "PERSON_D",
+      "text": "a girl posted like a picture of a pizza on a social media platform and said some funny comments about  the pizza. And then like the company that she was applying for, she received an email",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4285.4,
+      "end": 4291.84,
+      "speaker": "PERSON_D",
+      "text": "saying like we cannot hire you anymore because of somethings that you have written on social media",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4291.84,
+      "end": 4313.64,
+      "speaker": "PERSON_D",
+      "text": "and then the person asked me I see what we what things I made and because like she said wait let me see second time because this story went viral",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4313.64,
+      "end": 4317.26,
+      "speaker": "PERSON_B",
+      "text": "get canceled because of pizza",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4330.76,
+      "end": 4333.76,
+      "speaker": "PERSON_D",
+      "text": " I think it was this poster",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4333.76,
+      "end": 4339.84,
+      "speaker": "PERSON_A",
+      "text": " and she was fired",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4339.84,
+      "end": 4363.98,
+      "speaker": "PERSON_D",
+      "text": "because someone found this it was made in 2019 like oh like four years ago at the time of and the company said we cannot like it was automatic like you know those this kind of checks and the companies that you were flagged",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4363.98,
+      "end": 4369.52,
+      "speaker": "PERSON_D",
+      "text": "so we're not gonna hire you anymore and this girl was like making this video saying okay",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4369.52,
+      "end": 4376.72,
+      "speaker": "PERSON_D",
+      "text": "let's review all the tweets that they flagged me and she was like this is one and this is two",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4376.72,
+      "end": 4406.58,
+      "speaker": "PERSON_D",
+      "text": "and like they were just like i don't know and i thought that's crazy if they can check to this level yeah wow but like is it ethical if there's a tool saying hey pay attention to this comment to this video about pussy because maybe your mind not gonna be higher because of this post",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 4406.58,
+      "end": 4407.54,
+      "speaker": "PERSON_A",
+      "text": " hmmm",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4407.54,
+      "end": 4414.14,
+      "speaker": "PERSON_B",
+      "text": " we're learning about before learning beforehand",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4426.38,
+      "end": 4443.88,
+      "speaker": "PERSON_D",
+      "text": "There are some warnings related to moderation saying, okay pay attention this content is probably going to be removed.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4443.88,
+      "end": 4454.18,
+      "speaker": "PERSON_D",
+      "text": "So do you still want to post it or like I remember,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4454.18,
+      "end": 4467.86,
+      "speaker": "PERSON_D",
+      "text": "I think it's a video platform that says if flag saying this news article or this news was not verified or like the news news paper is not a well-known newspaper do you still want to post it they still",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4467.86,
+      "end": 4478.1,
+      "speaker": "PERSON_D",
+      "text": "want to share but I think there isn't anything about a you're putting too much information on you are you sure you want to",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4480.8,
+      "end": 4506.96,
+      "speaker": "PERSON_B",
+      "text": "I think moderation tool is also good. And as you said, LLM based moderation tool can be... It's not that common in context moderation tool. So we can maybe develop that.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 4575.56,
+      "end": 4621.48,
+      "speaker": "PERSON_B",
+      "text": "I think we got pretty many challenges or topics that is interesting but We don't have yet the concrete interface idea, right?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 4659.16,
+      "end": 4674.16,
+      "speaker": "PERSON_B",
+      "text": "ChatGPT? Or we can use Gemini.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4674.16,
+      "end": 4686.16,
+      "speaker": "PERSON_D",
+      "text": " Should we share more ideas or just elaborate on them?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4686.16,
+      "end": 4692.62,
+      "speaker": "PERSON_B",
+      "text": "I think we should decide one.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4692.62,
+      "end": 4699.71,
+      "speaker": "PERSON_B",
+      "text": "Or is it too early to decide one thing?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4699.71,
+      "end": 4709.53,
+      "speaker": "PERSON_B",
+      "text": "Like if we decide three options and elaborate it more.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 4709.53,
+      "end": 4718.62,
+      "speaker": "PERSON_B",
+      "text": "Or just decide one thing and elaborate that topic.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4718.62,
+      "end": 4724.26,
+      "speaker": "PERSON_B",
+      "text": "Like LLM based moderation tool.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 4724.26,
+      "end": 4732.16,
+      "speaker": "PERSON_B",
+      "text": "I'm not sure what is the best option.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 4732.16,
+      "end": 4739.46,
+      "speaker": "PERSON_A",
+      "text": " I'm no sure there are a lot of LLMS based moderation tools.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4739,
+      "end": 4744,
+      "speaker": "PERSON_B",
+      "text": "But like we can make some new monitor tools,",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4744,
+      "end": 4749,
+      "speaker": "PERSON_A",
+      "text": "so like thinking about making a moderation tool?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4750.46,
+      "end": 4757.46,
+      "speaker": "PERSON_B",
+      "text": " Yeah. Or moderation feature, just simple.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4759,
+      "end": 4762,
+      "speaker": "PERSON_D",
+      "text": "It could be like a messaging platform bot",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4762,
+      "end": 4763,
+      "speaker": "PERSON_B",
+      "text": "or Platform-A bot.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4765.32,
+      "end": 4766.5,
+      "speaker": "PERSON_D",
+      "text": "but I don't know.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 4766.5,
+      "end": 4777.82,
+      "speaker": "PERSON_D",
+      "text": "I think if you want to use actual platform, that we don't make the platform, but actual platform then only those that have available APIs or we can only use those.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4783.56,
+      "end": 4789.57,
+      "speaker": "PERSON_D",
+      "text": "Still do we have to think about the user study?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 4789.57,
+      "end": 4795.83,
+      "speaker": "PERSON_D",
+      "text": "I don't feel like we can test with our customers.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 4795.83,
+      "end": 4801.46,
+      "speaker": "PERSON_D",
+      "text": "I'm not sure how to test with the customers.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 4804.46,
+      "end": 4809.46,
+      "speaker": "PERSON_A",
+      "text": " I think taking anything and adding user perceptions of...",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4811.46,
+      "end": 4812.46,
+      "speaker": "PERSON_C",
+      "text": " User perceptions?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4812.46,
+      "end": 4816.46,
+      "speaker": "PERSON_B",
+      "text": "Right, right. Of this one, I guess.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4820.46,
+      "end": 4832.46,
+      "speaker": "PERSON_B",
+      "text": "Or we can do some self-censorship, like perception of self- censorship while using the online community or online platform.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4833.64,
+      "end": 4839.52,
+      "speaker": "PERSON_B",
+      "text": "Yeah we don't have to do a community thing right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4839.52,
+      "end": 4857.52,
+      "speaker": "PERSON_B",
+      "text": "If user study matters I think community can be hard to do some user study in a small scale or we can simulate this community and check the perception.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4857.52,
+      "end": 4878.74,
+      "speaker": "PERSON_D",
+      "text": "Like self-censorship is also somehow connected to when we were saying like you are about to post something and you're made aware, are you sure that you want to post this might happen in the future?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4878.74,
+      "end": 4883.37,
+      "speaker": "PERSON_D",
+      "text": "That could also be self-censorship somehow.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4883.37,
+      "end": 4885.42,
+      "speaker": "PERSON_D",
+      "text": "It could be tested.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4885.42,
+      "end": 4894.9,
+      "speaker": "PERSON_B",
+      "text": " At least it can do some one on one user study just checking the perception.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4898.98,
+      "end": 4903.36,
+      "speaker": "PERSON_C",
+      "text": "How about like visual self-censorship methods?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4903.36,
+      "end": 4912.49,
+      "speaker": "PERSON_C",
+      "text": "So when you see social media reels or similar content, people have face filters on while they're dancing.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4912.49,
+      "end": 4918.95,
+      "speaker": "PERSON_C",
+      "text": "They want to hide their faces while they want to upload their sound.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4918.95,
+      "end": 4927.61,
+      "speaker": "PERSON_C",
+      "text": "So we test a method that sort of preserves their identity in terms of their characteristics",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4927.61,
+      "end": 4935.98,
+      "speaker": "PERSON_C",
+      "text": "It's how they identify themselves while hiding their actual personality, facial details.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 4935.98,
+      "end": 4939.98,
+      "speaker": "PERSON_C",
+      "text": " For example, one person would prefer mosaics,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4939.98,
+      "end": 4944.98,
+      "speaker": "PERSON_C",
+      "text": " or the others would prefer a horse face.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4944.98,
+      "end": 4949.98,
+      "speaker": "PERSON_C",
+      "text": " We see how people prefer different messages.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4951.98,
+      "end": 4956.98,
+      "speaker": "PERSON_A",
+      "text": " Preserving identity even while anonymized?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4956.98,
+      "end": 4966.42,
+      "speaker": "PERSON_C",
+      "text": "Yeah, like when they go to social media, how they want to preserve, how they would like to censor their images.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 4966.42,
+      "end": 4970.82,
+      "speaker": "PERSON_C",
+      "text": " Not just simply using those X for different lessons.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4970.82,
+      "end": 4977.58,
+      "speaker": "PERSON_C",
+      "text": " Maybe you can change your background to like under this ocean or whatever.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4986.98,
+      "end": 4990.96,
+      "speaker": "PERSON_A",
+      "text": "I think there's also like, what do you call it? VTubers?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4990.96,
+      "end": 4991.96,
+      "speaker": "PERSON_B",
+      "text": " Ah, the virtual...",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 4991.96,
+      "end": 5001.96,
+      "speaker": "PERSON_B",
+      "text": "Yeah. I think the virtual YouTuber can be one case to preserve their identity.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5001.96,
+      "end": 5002.96,
+      "speaker": "PERSON_C",
+      "text": " Casey's.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5002.96,
+      "end": 5003.96,
+      "speaker": "PERSON_B",
+      "text": " Oh, Casey?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5003.96,
+      "end": 5005.38,
+      "speaker": "PERSON_A",
+      "text": "Casey is virtual?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5005.38,
+      "end": 5005.96,
+      "speaker": "PERSON_A",
+      "text": "Really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5005.96,
+      "end": 5006.96,
+      "speaker": "PERSON_C",
+      "text": " Casey expertise.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5016.96,
+      "end": 5023.92,
+      "speaker": "PERSON_B",
+      "text": "I will mark this timestamp and send to Casey.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5023.92,
+      "end": 5028.1,
+      "speaker": "PERSON_B",
+      "text": "Please check this timestam.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5028.1,
+      "end": 5029.96,
+      "speaker": "PERSON_B",
+      "text": "We can edit.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 5034.96,
+      "end": 5036.96,
+      "speaker": "PERSON_C",
+      "text": " I should be more aware of it.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 5038.96,
+      "end": 5041.96,
+      "speaker": "PERSON_D",
+      "text": " That's why you need some awareness on camera.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5043.96,
+      "end": 5050.78,
+      "speaker": "PERSON_A",
+      "text": "  How is this information going to look 24 hours from now?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5052.18,
+      "end": 5053.33,
+      "speaker": "PERSON_B",
+      "text": "Like hover here?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 5053.33,
+      "end": 5055.12,
+      "speaker": "PERSON_B",
+      "text": "Always hover around here.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 5057.42,
+      "end": 5065.8,
+      "speaker": "PERSON_D",
+      "text": "In 24 hours, someone is going to come at you and say, You know Casey?",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5067.64,
+      "end": 5069.4,
+      "speaker": "PERSON_A",
+      "text": "Probably Casey himself is going to come back and say",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5069.4,
+      "end": 5070.98,
+      "speaker": "PERSON_A",
+      "text": "What did you?",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5078.96,
+      "end": 5086.96,
+      "speaker": "PERSON_A",
+      "text": " But yeah, in general I think that idea is also impressive.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5087.96,
+      "end": 5103,
+      "speaker": "PERSON_B",
+      "text": "I think it's common to hide themselves in the online communities or online platform preference can be different",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5103,
+      "end": 5105,
+      "speaker": "PERSON_D",
+      "text": "I never thought people would have a preference",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 5105.96,
+      "end": 5110.96,
+      "speaker": "PERSON_B",
+      "text": " just follow the rule for the platform or communities",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5110.96,
+      "end": 5115.96,
+      "speaker": "PERSON_D",
+      "text": " no, I thought more like anything is okay",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5115.96,
+      "end": 5152.99,
+      "speaker": "PERSON_D",
+      "text": "I didn't think that someone might have a have a preference it could be i'm not sure i feel like probably if someone builds their own identity on top of an anonymous person then maybe they have consistency but if only once in a while or like random times then maybe you don't really care about the way you anonymize yourself but but it could be if you constantly anonymize yourself.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 5152.99,
+      "end": 5160.96,
+      "speaker": "PERSON_D",
+      "text": "Like for example, some people, they use always the same emoji to cover their face.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 5163.58,
+      "end": 5166.36,
+      "speaker": "PERSON_C",
+      "text": "I agree with you that there's a trend.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 5166.36,
+      "end": 5174.92,
+      "speaker": "PERSON_C",
+      "text": "People's filter kind of changes across the time and it kinda has like people shared it across many different divisions.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5174.92,
+      "end": 5179.1,
+      "speaker": "PERSON_C",
+      "text": "But I think there could be an influence in factors.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 5179.1,
+      "end": 5191.34,
+      "speaker": "PERSON_C",
+      "text": "Like not that the people prefer SpongeBob over Jimmy and Skyler, anime characters.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5191.34,
+      "end": 5201.78,
+      "speaker": "PERSON_C",
+      "text": "But there are certain factors that makes people want to use this type of anonymization pictures",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5201.78,
+      "end": 5209.6,
+      "speaker": "PERSON_C",
+      "text": "is shared across different types of filters.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 5209.6,
+      "end": 5222.21,
+      "speaker": "PERSON_C",
+      "text": "Versus like there's a filter that nobody uses because it kind of sucks.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 5222.21,
+      "end": 5226.3,
+      "speaker": "PERSON_C",
+      "text": "Like what makes it bad.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 5226.3,
+      "end": 5242.48,
+      "speaker": "PERSON_A",
+      "text": "Like you mentioned, if we are unsure about whether it's useful for users to preserve their identity while hiding their faces, we can also make understanding that as our...",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5242.48,
+      "end": 5243.68,
+      "speaker": "PERSON_D",
+      "text": " Understanding?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5243.68,
+      "end": 5245.68,
+      "speaker": "PERSON_A",
+      "text": " Understanding.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5250.78,
+      "end": 5254.62,
+      "speaker": "PERSON_D",
+      "text": " So it's not about interface prototype anymore?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5254.62,
+      "end": 5256.62,
+      "speaker": "PERSON_A",
+      "text": " Oh, it is interface.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5257.72,
+      "end": 5258.72,
+      "speaker": "PERSON_B",
+      "text": " It is, no?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5258.72,
+      "end": 5259.72,
+      "speaker": "PERSON_D",
+      "text": " Like how?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5261.12,
+      "end": 5263.12,
+      "speaker": "PERSON_C",
+      "text": " Like we were having an interface though.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5264.32,
+      "end": 5264.92,
+      "speaker": "PERSON_A",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5265.32,
+      "end": 5266.32,
+      "speaker": "PERSON_B",
+      "text": " People can choose.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5266.32,
+      "end": 5268.32,
+      "speaker": "PERSON_A",
+      "text": "Choose interface. Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 5269.52,
+      "end": 5270.52,
+      "speaker": "PERSON_C",
+      "text": " Or maybe make their own.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 5270.52,
+      "end": 5271.63,
+      "speaker": "PERSON_D",
+      "text": "It's like a social media platform.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5271.63,
+      "end": 5274.92,
+      "speaker": "PERSON_D",
+      "text": "You can just use a social media platform; it has various filters.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5275.62,
+      "end": 5276.62,
+      "speaker": "PERSON_D",
+      "text": " Just a social media platform.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5279.62,
+      "end": 5281.82,
+      "speaker": "PERSON_B",
+      "text": " A social media platform plus an online community.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5282,
+      "end": 5286,
+      "speaker": "PERSON_A",
+      "text": "But isn't a social media platform more ephemeral?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5286,
+      "end": 5291,
+      "speaker": "PERSON_B",
+      "text": "But like filter wise, it's similar.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5291.66,
+      "end": 5297.32,
+      "speaker": "PERSON_D",
+      "text": " You can choose any vegetable, any animal, there is so many things.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5297.32,
+      "end": 5298.82,
+      "speaker": "PERSON_B",
+      "text": " Or a video-call platform filter.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5298.82,
+      "end": 5300.88,
+      "speaker": "PERSON_A",
+      "text": " a video-call platform filter.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5300.88,
+      "end": 5302.07,
+      "speaker": "PERSON_D",
+      "text": "You can put animal,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5302.07,
+      "end": 5304.2,
+      "speaker": "PERSON_D",
+      "text": "you can also personalize yourself.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5304.2,
+      "end": 5306.2,
+      "speaker": "PERSON_A",
+      "text": " Oh...",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5309.92,
+      "end": 5318.12,
+      "speaker": "PERSON_C",
+      "text": "It's kind of like a simple interface where there's an image generator and when people generate the image, that image kind of follows your face.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5318.12,
+      "end": 5324.44,
+      "speaker": "PERSON_A",
+      "text": " But there is the social media filter and the video-call filter.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5324.44,
+      "end": 5330.52,
+      "speaker": "PERSON_B",
+      "text": "And then there is VTuber, the thing that Casey's",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5334.06,
+      "end": 5339.08,
+      "speaker": "PERSON_C",
+      "text": " no no no I feel like in this",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5339.08,
+      "end": 5341.48,
+      "speaker": "PERSON_A",
+      "text": " like the social media filter",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5341.48,
+      "end": 5344.64,
+      "speaker": "PERSON_A",
+      "text": "is over here and the vtuber is over there",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5344.64,
+      "end": 5352.22,
+      "speaker": "PERSON_A",
+      "text": "I feel that in that scale maybe there is something in the middle and that could be what we are creating",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 5352.22,
+      "end": 5355.12,
+      "speaker": "PERSON_A",
+      "text": "I feel social media platform filters do.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5355.12,
+      "end": 5372.22,
+      "speaker": "PERSON_A",
+      "text": "it feels temporal and not like too identify identifying whereas the 3d VTuber thing is way too",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 5376.58,
+      "end": 5390.78,
+      "speaker": "PERSON_B",
+      "text": "I think if we put VTubers here, mosaics would be totally anonymized.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 5390.78,
+      "end": 5393.94,
+      "speaker": "PERSON_B",
+      "text": "Every time we see Vtuber.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 5398.94,
+      "end": 5402.05,
+      "speaker": "PERSON_D",
+      "text": "I think Vtuber also modified their voice.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5402.05,
+      "end": 5403.94,
+      "speaker": "PERSON_D",
+      "text": "They modified everything.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5404,
+      "end": 5411,
+      "speaker": "PERSON_B",
+      "text": "But they still have some like attributes, like still have some identity.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5411,
+      "end": 5416,
+      "speaker": "PERSON_A",
+      "text": "Yeah the identity they make as a Vtuber it maintains.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5416.7,
+      "end": 5419.98,
+      "speaker": "PERSON_B",
+      "text": " Yeah it maintains",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5423.16,
+      "end": 5428.5,
+      "speaker": "PERSON_B",
+      "text": " Why we are talking about Vtubers right now?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5429,
+      "end": 5435,
+      "speaker": "PERSON_A",
+      "text": "yeah from the identity preserving identity",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5435,
+      "end": 5436,
+      "speaker": "PERSON_B",
+      "text": "right",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5486.5,
+      "end": 5495.22,
+      "speaker": "PERSON_A",
+      "text": "When is the IRB deadline?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5495.22,
+      "end": 5496.22,
+      "speaker": "PERSON_B",
+      "text": " This week.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5496.22,
+      "end": 5497.22,
+      "speaker": "PERSON_A",
+      "text": " This week?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5497.22,
+      "end": 5498.22,
+      "speaker": "PERSON_B",
+      "text": " Friday.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5498.22,
+      "end": 5503.26,
+      "speaker": "PERSON_A",
+      "text": " So we have to, if we are aiming for a poster then...",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 5503.26,
+      "end": 5504.26,
+      "speaker": "PERSON_B",
+      "text": " Yeah right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5504.26,
+      "end": 5510.76,
+      "speaker": "PERSON_D",
+      "text": " But I think there would be no issue in doing it in December, right?",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5510.76,
+      "end": 5511.76,
+      "speaker": "PERSON_B",
+      "text": " In November.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5511.76,
+      "end": 5513.65,
+      "speaker": "PERSON_D",
+      "text": "In November, yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 5513.65,
+      "end": 5519.87,
+      "speaker": "PERSON_D",
+      "text": "If we consider that we can publish it until January 22, 23?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5519.87,
+      "end": 5527.76,
+      "speaker": "PERSON_D",
+      "text": "November could also be doable for poster submission, not necessarily class.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 5535.76,
+      "end": 5545.76,
+      "speaker": "PERSON_C",
+      "text": "Yeah, if we submit in November, as we all know, it takes about a month to receive the decision.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 5545.76,
+      "end": 5551.76,
+      "speaker": "PERSON_C",
+      "text": "So, how are we going to be out by December, mid-December?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 5551.76,
+      "end": 5553.76,
+      "speaker": "PERSON_A",
+      "text": " We can submit in October?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 5553.76,
+      "end": 5556.76,
+      "speaker": "PERSON_C",
+      "text": " No, no, November, yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5557.76,
+      "end": 5563.94,
+      "speaker": "PERSON_B",
+      "text": "Only November cycle will be opened.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5563.94,
+      "end": 5566.76,
+      "speaker": "PERSON_B",
+      "text": "Not every month.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5566.76,
+      "end": 5568.76,
+      "speaker": "PERSON_D",
+      "text": " It just changed.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5568.76,
+      "end": 5569.76,
+      "speaker": "PERSON_B",
+      "text": " Yeah, it changed.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 5569.76,
+      "end": 5569.860000000001,
+      "speaker": "PERSON_A",
+      "text": "Why?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5569.86,
+      "end": 5570.56,
+      "speaker": "PERSON_D",
+      "text": "I don't know.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 5570.56,
+      "end": 5574.76,
+      "speaker": "PERSON_D",
+      "text": "And now there is a website that is all in Korean and I'm trying to figure out.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 5574.76,
+      "end": 5576.76,
+      "speaker": "PERSON_B",
+      "text": " There's no translation in English?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5576.76,
+      "end": 5577.76,
+      "speaker": "PERSON_A",
+      "text": " No.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5577.76,
+      "end": 5578.76,
+      "speaker": "PERSON_C",
+      "text": " This is a big problem.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5578.76,
+      "end": 5579.76,
+      "speaker": "PERSON_B",
+      "text": " Really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5579.76,
+      "end": 5584.76,
+      "speaker": "PERSON_A",
+      "text": " Everything related to resources always not translated.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5584.76,
+      "end": 5588.19,
+      "speaker": "PERSON_D",
+      "text": "Also like undergrads don't receive IRB emails.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5588.19,
+      "end": 5591.47,
+      "speaker": "PERSON_D",
+      "text": "So I had no idea where to get the documents.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5591.47,
+      "end": 5594.45,
+      "speaker": "PERSON_D",
+      "text": "On the IRB portal, there's no documents.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5594.45,
+      "end": 5596.76,
+      "speaker": "PERSON_D",
+      "text": "Or at least I couldn't find it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5596.76,
+      "end": 5600.17,
+      "speaker": "PERSON_D",
+      "text": "Most of the pages says we're still making.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5600.17,
+      "end": 5601.79,
+      "speaker": "PERSON_D",
+      "text": "It says something...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 5601.79,
+      "end": 5605.76,
+      "speaker": "PERSON_D",
+      "text": "Like they don't even need them and download them.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5606.76,
+      "end": 5608.76,
+      "speaker": "PERSON_D",
+      "text": " What does it say?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5611.76,
+      "end": 5612.76,
+      "speaker": "PERSON_A",
+      "text": " So yeah, there's no translation so...",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5665.86,
+      "end": 5687.54,
+      "speaker": "PERSON_C",
+      "text": "really random idea in terms of interface is like a self-corrupting image so you can set a specific area of the image that will corrupt in given time frame so that for example if you post on a social media platform an image and you select a specific image and set a timer in there",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5687.54,
+      "end": 5688.42,
+      "speaker": "PERSON_C",
+      "text": " Timer.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5688.74,
+      "end": 5689.3,
+      "speaker": "PERSON_B",
+      "text": " A timer.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5689.58,
+      "end": 5692.74,
+      "speaker": "PERSON_C",
+      "text": " So in seven days, that part of the image changes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5695.54,
+      "end": 5695.87,
+      "speaker": "PERSON_A",
+      "text": "Why?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5695.87,
+      "end": 5697.94,
+      "speaker": "PERSON_A",
+      "text": "It has to be a bookstore.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5699.76,
+      "end": 5702.94,
+      "speaker": "PERSON_B",
+      "text": " What happened to the privacy or security?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5703.28,
+      "end": 5704.85,
+      "speaker": "PERSON_A",
+      "text": "We found the interface.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 5704.85,
+      "end": 5706.48,
+      "speaker": "PERSON_A",
+      "text": "Now we think of privacy.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 5708.52,
+      "end": 5724.22,
+      "speaker": "PERSON_B",
+      "text": "It might be the new novel way to display your identity. Or make a safe environment to share.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 5725.48,
+      "end": 5729.54,
+      "speaker": "PERSON_D",
+      "text": " Maybe depending on the relationship that you have.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5729.54,
+      "end": 5730.88,
+      "speaker": "PERSON_C",
+      "text": " Oh, that's cool!",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5732.6,
+      "end": 5738.58,
+      "speaker": "PERSON_D",
+      "text": "When you see different things. Like if it's a follower, then you see the picture.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5738.74,
+      "end": 5742.16,
+      "speaker": "PERSON_D",
+      "text": "But if you're not a follower then you say you don't show this.",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5742.4,
+      "end": 5743.93,
+      "speaker": "PERSON_A",
+      "text": "That's, yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5743.93,
+      "end": 5746.4,
+      "speaker": "PERSON_A",
+      "text": "We found the purpose.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5747.54,
+      "end": 5752.94,
+      "speaker": "PERSON_C",
+      "text": " Some don't have a boyfriend, and some people they don't see boyfriend.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5752.94,
+      "end": 5759.14,
+      "speaker": "PERSON_B",
+      "text": " Not only feed contents we can modify the image or...",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5759.14,
+      "end": 5778.74,
+      "speaker": "PERSON_D",
+      "text": "There are many like celebrities or like famous people that hide their husband or their children but maybe like for their strict family members they don´t necessarily want so it can change according to the relationship that you have.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 5780.74,
+      "end": 5782.74,
+      "speaker": "PERSON_C",
+      "text": " Great idea.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5786.74,
+      "end": 5789.74,
+      "speaker": "PERSON_A",
+      "text": " This could also be a visual identity.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 5791.74,
+      "end": 5793.74,
+      "speaker": "PERSON_C",
+      "text": " Is there like a preserving technique?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5796.74,
+      "end": 5799.88,
+      "speaker": "PERSON_D",
+      "text": "How would you trans...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5799.88,
+      "end": 5806.6,
+      "speaker": "PERSON_D",
+      "text": "You have the tool and you find the researchers.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5806.6,
+      "end": 5808.74,
+      "speaker": "PERSON_D",
+      "text": "There is, yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5823.74,
+      "end": 5825.74,
+      "speaker": "PERSON_A",
+      "text": "In group chatting people.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5825.74,
+      "end": 5826.74,
+      "speaker": "PERSON_C",
+      "text": "In group chat?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5826.74,
+      "end": 5827.74,
+      "speaker": "PERSON_A",
+      "text": "chatGPT",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5830.96,
+      "end": 5832.96,
+      "speaker": "PERSON_C",
+      "text": " Thank you.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5832.96,
+      "end": 5836,
+      "speaker": "PERSON_D",
+      "text": " The best ideas are the ones that come up in your brain.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5836,
+      "end": 5838,
+      "speaker": "PERSON_A",
+      "text": "Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5857.74,
+      "end": 5875.26,
+      "speaker": "PERSON_B",
+      "text": " Maybe we can compare this method to like current...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 5875.26,
+      "end": 5876.68,
+      "speaker": "PERSON_A",
+      "text": " Like close friends?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 5876.68,
+      "end": 5883.26,
+      "speaker": "PERSON_B",
+      "text": "Yeah, just filtering the whole feed, the whole contents.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5883.26,
+      "end": 5885.96,
+      "speaker": "PERSON_B",
+      "text": "Not the image specific.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5943.96,
+      "end": 5953.96,
+      "speaker": "PERSON_C",
+      "text": " You can just explore what type of content they feel to you.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 5953.96,
+      "end": 5975.28,
+      "speaker": "PERSON_B",
+      "text": "Yeah, what kind of... Visual privacy.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6095.3,
+      "end": 6096.56,
+      "speaker": "PERSON_C",
+      "text": " Ah, ah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6097.26,
+      "end": 6099.1,
+      "speaker": "PERSON_C",
+      "text": "Casey just sent me a message.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6099.88,
+      "end": 6100.28,
+      "speaker": "PERSON_B",
+      "text": " Oh.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6102.12,
+      "end": 6103.28,
+      "speaker": "PERSON_B",
+      "text": "Casey's hearing it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6104.42,
+      "end": 6106.06,
+      "speaker": "PERSON_A",
+      "text": " Oh, no privacy.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6106.68,
+      "end": 6107.76,
+      "speaker": "PERSON_B",
+      "text": " No privacy here.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6108.26,
+      "end": 6108.46,
+      "speaker": "PERSON_C",
+      "text": " Ah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6140.96,
+      "end": 6144.72,
+      "speaker": "PERSON_D",
+      "text": "I saw a paper, I think it was shared.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6144.72,
+      "end": 6162.29,
+      "speaker": "PERSON_D",
+      "text": "It's a famous paper where they take like research ideas from ChatGPT and they give it to researchers and say this is the research idea, research question you make the paper.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 6162.29,
+      "end": 6168.48,
+      "speaker": "PERSON_D",
+      "text": "And then the same papers were done as well by and compare it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6168.48,
+      "end": 6180.97,
+      "speaker": "PERSON_D",
+      "text": "And the difference, like then actual researcher would evaluate all the papers not necessarily knowing which one was an end.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6180.97,
+      "end": 6184.22,
+      "speaker": "PERSON_D",
+      "text": "The difference wasn't that much.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6184.22,
+      "end": 6190.22,
+      "speaker": "PERSON_A",
+      "text": " Can they substitute researchers as well?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 6190.22,
+      "end": 6196.22,
+      "speaker": "PERSON_D",
+      "text": " Maybe just the quality of writing is not that good but overall the research questions",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6196.22,
+      "end": 6205.05,
+      "speaker": "PERSON_B",
+      "text": "Yeah, there is a CHI paper that LLM supported research question system.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6205.05,
+      "end": 6210.02,
+      "speaker": "PERSON_B",
+      "text": "Making research question with LLMSystem.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6210.02,
+      "end": 6226.97,
+      "speaker": "PERSON_D",
+      "text": "I think I shared the paper in our Platform-A because I was curious how much they paid these people to ask researchers to write a paper.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6226.97,
+      "end": 6228.98,
+      "speaker": "PERSON_D",
+      "text": "It takes so much",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6228.98,
+      "end": 6237.48,
+      "speaker": "PERSON_D",
+      "text": "and by calculating from what they wrote, I think they spent around $180,000 just to pay participants.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6239.44,
+      "end": 6241.5,
+      "speaker": "PERSON_A",
+      "text": "He should have participated in that one.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6241.5,
+      "end": 6242.28,
+      "speaker": "PERSON_A",
+      "text": " Not this.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6246,
+      "end": 6247,
+      "speaker": "PERSON_B",
+      "text": " Too little.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6253.54,
+      "end": 6257.74,
+      "speaker": "PERSON_D",
+      "text": "oh yeah like execution outcome of LLM generated versus human research ideas",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6257.74,
+      "end": 6259.64,
+      "speaker": "PERSON_D",
+      "text": " and yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6259.64,
+      "end": 6260.84,
+      "speaker": "PERSON_D",
+      "text": " professor said that",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6260.84,
+      "end": 6271.5,
+      "speaker": "PERSON_D",
+      "text": "they knew the person that made the paper and it was crazy that they spent so much money on the research just to pay participants",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6277,
+      "end": 6307.54,
+      "speaker": "PERSON_D",
+      "text": "do you want the questions from the user perspective or like from the tool perspective?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6307.54,
+      "end": 6310.54,
+      "speaker": "PERSON_A",
+      "text": " I think from the user perspective.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6310.54,
+      "end": 6315.54,
+      "speaker": "PERSON_D",
+      "text": " So you phrase it in a way that you say how do users feel...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 6315.54,
+      "end": 6328.54,
+      "speaker": "PERSON_B",
+      "text": "I think that might be intuitive for the presentation, for coursework presentation because...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 6328.54,
+      "end": 6331.54,
+      "speaker": "PERSON_D",
+      "text": " understanding the user perspective.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6333.54,
+      "end": 6352.54,
+      "speaker": "PERSON_B",
+      "text": "Also, it might be better to identify challenges, such as users feeling burdened when filtering their posts on a social media platform or content in communities.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6358.54,
+      "end": 6380.54,
+      "speaker": "PERSON_C",
+      "text": "I think GPT generates some nice questions",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 6380.54,
+      "end": 6407.54,
+      "speaker": "PERSON_D",
+      "text": " It's interesting about the skin tone or like those kind of adding to family information.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 6407.54,
+      "end": 6410.58,
+      "speaker": "PERSON_B",
+      "text": "GPT-Q",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    }
+  ]
+}

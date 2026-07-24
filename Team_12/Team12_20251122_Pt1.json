@@ -1,0 +1,2668 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 3.74,
+      "speaker": "PERSON_A",
+      "text": " Hi, my name is Alex.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 5.52,
+      "end": 7.02,
+      "speaker": "PERSON_D",
+      "text": " My name is Jordan.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 9.46,
+      "end": 10.92,
+      "speaker": "PERSON_B",
+      "text": "My name  is Morgan.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 12.16,
+      "end": 14.08,
+      "speaker": "PERSON_C",
+      "text": "Hi,  my name is Taylor.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 16.46,
+      "end": 17.92,
+      "speaker": "PERSON_A",
+      "text": "Let's  get started.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 18.98,
+      "end": 20.58,
+      "speaker": "PERSON_A",
+      "text": "Jordan,  seems like  you're the",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 20.58,
+      "end": 21.94,
+      "speaker": "PERSON_A",
+      "text": " most prepared",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 21.94,
+      "end": 22.52,
+      "speaker": "PERSON_A",
+      "text": " one today",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 22.52,
+      "end": 25.18,
+      "speaker": "PERSON_A",
+      "text": "so I  think  you can  lead the  meeting.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 37.18,
+      "end": 42.66,
+      "speaker": "PERSON_D",
+      "text": "Yeah, I just wrote down the things we can consider after the pilot study.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 42.66,
+      "end": 50.48,
+      "speaker": "PERSON_D",
+      "text": "And after reading this, I think we can fix the human annotation guideline and the questions  together.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 50.48,
+      "end": 63.36,
+      "speaker": "PERSON_D",
+      "text": " And if you do not agree to those recommendations, you can freely say oh.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 77.12,
+      "end": 88.6,
+      "speaker": "PERSON_A",
+      "text": "okay so i had a question actually so when i was reading this part what i understood is that they are warming up and using AI Platform as a natural question  and then when they do structure testing in phase two they're asking the questions from the",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 88.6,
+      "end": 101.82,
+      "speaker": "PERSON_A",
+      "text": "they're asking the questions from the list right that's the goal and they are doing that for five turns as well",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 101.82,
+      "end": 109.76,
+      "speaker": "PERSON_C",
+      "text": "yes so each session each topic um has to be more than five times",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 109.76,
+      "end": 114.64,
+      "speaker": "PERSON_C",
+      "text": "Even for what of the question?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 114.64,
+      "end": 116.6,
+      "speaker": "PERSON_A",
+      "text": "okay so even for the 10 or 13 of them 13 of the questions.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 116.6,
+      "end": 118.08,
+      "speaker": "PERSON_A",
+      "text": "That is all the 13 questions you have given.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 119.68,
+      "end": 125.2,
+      "speaker": "PERSON_A",
+      "text": "Sorry, all the 10 questions you've given, they need to  have five-time conversation for that, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 125.2,
+      "end": 134.64,
+      "speaker": "PERSON_C",
+      "text": "Yeah, but I think we can reduce the number of  questions given. So I just wanted to see like what are the questions",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 139.64,
+      "end": 143.64,
+      "speaker": "PERSON_C",
+      "text": " that might be easier for the participants to chat with,",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 146.12,
+      "end": 149.7,
+      "speaker": "PERSON_C",
+      "text": " and also like what are the questions that will elicit some personalized responses.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 149.7,
+      "end": 155.82,
+      "speaker": "PERSON_C",
+      "text": "So that's why I used more than  what we will actually use in the actual expand.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 155.82,
+      "end": 156.66,
+      "speaker": "PERSON_A",
+      "text": " I see.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 156.66,
+      "end": 158.16,
+      "speaker": "PERSON_A",
+      "text": " And throughout the whole part,",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 160.16,
+      "end": 163.88,
+      "speaker": "PERSON_A",
+      "text": "the memory feature is kept close, right?  Turned off.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 163.88,
+      "end": 164.75,
+      "speaker": "PERSON_C",
+      "text": "No, no, no.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 164.75,
+      "end": 165.85,
+      "speaker": "PERSON_C",
+      "text": "It will be on.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 165.85,
+      "end": 172.4,
+      "speaker": "PERSON_C",
+      "text": "The reason we turned it off was because we're just testing with our actual account.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 172.4,
+      "end": 193.2,
+      "speaker": "PERSON_C",
+      "text": "So we wanted to see whether the models, when people are starting conversation in like a totally clean new account,  but without previous history, would that still work?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 193.88,
+      "end": 204.2,
+      "speaker": "PERSON_C",
+      "text": "So that's why we turned, that's just like,  we just wanted to simulate the setting  to be like a new account.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 204.52,
+      "end": 205.92,
+      "speaker": "PERSON_C",
+      "text": " That's yeah, just for us.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 206.04,
+      "end": 206.64,
+      "speaker": "PERSON_C",
+      "text": " That was just for them.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 206.64,
+      "end": 210.44,
+      "speaker": "PERSON_C",
+      "text": " But for them, we want them to turn on and then play with each other.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 210.96,
+      "end": 211.72,
+      "speaker": "PERSON_A",
+      "text": " I see, I see.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 212.16,
+      "end": 222.5,
+      "speaker": "PERSON_A",
+      "text": "And maybe let's also mention  that make sure your memory feature is turned on  because it might be possible that somehow it's turned off.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 230.24,
+      "end": 239.36,
+      "speaker": "PERSON_C",
+      "text": "Yeah, so the actual experiment tab there like on the left side of Jordan is… Yeah, yeah.  So that's the…  Yeah, that's all actual guideline that I was thinking to give out to the participants.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 239.36,
+      "end": 244.3,
+      "speaker": "PERSON_C",
+      "text": " And I will add that they should put the memory feature on.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 244.3,
+      "end": 257.88,
+      "speaker": "PERSON_C",
+      "text": "But other than that, do you think we should set all the other settings to default and without any system prompts?  Or should we allow them to do whatever they want?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 262.6,
+      "end": 264.3,
+      "speaker": "PERSON_A",
+      "text": " I think system problems…",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 265.2,
+      "end": 272.34,
+      "speaker": "PERSON_D",
+      "text": " What is the example of other default settings?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 274.3,
+      "end": 281.06,
+      "speaker": "PERSON_A",
+      "text": " Oh, if you go to AI Platform setting, personalization setting, some people set up system prompts.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 281.06,
+      "end": 286.72,
+      "speaker": "PERSON_A",
+      "text": "For example, for example my system prompt is insane.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 286.72,
+      "end": 288.9,
+      "speaker": "PERSON_A",
+      "text": "Yeah I don't even...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 290.34,
+      "end": 295.54,
+      "speaker": "PERSON_B",
+      "text": "You mean a personalized answer? Personality.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 296.1,
+      "end": 297.86,
+      "speaker": "PERSON_A",
+      "text": "Yeah AI Platform personality.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 304.36,
+      "end": 305.46,
+      "speaker": "PERSON_C",
+      "text": "Maybe we should just keep the system prompt clean.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 305.46,
+      "end": 305.79,
+      "speaker": "PERSON_C",
+      "text": "How about that?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 305.79,
+      "end": 305.86,
+      "speaker": "PERSON_C",
+      "text": "Hm?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 305.86,
+      "end": 310.36,
+      "speaker": "PERSON_C",
+      "text": " Maybe let's just keep a system prompt cleaned as well.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 310.36,
+      "end": 315.36,
+      "speaker": "PERSON_C",
+      "text": " So turn the memory feature on, but we don't use the system prompts.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 315.36,
+      "end": 315.86,
+      "speaker": "PERSON_A",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 315.86,
+      "end": 319.86,
+      "speaker": "PERSON_C",
+      "text": " To keep everyone's default settings.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 319.86,
+      "end": 321.36,
+      "speaker": "PERSON_A",
+      "text": " Yeah, I agree.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 321.36,
+      "end": 331.74,
+      "speaker": "PERSON_C",
+      "text": "And can somebody maybe Alex, can you capture the memory, how to turn on the memory feature one?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 331.74,
+      "end": 336.36,
+      "speaker": "PERSON_C",
+      "text": "So like mine is in the local language so I think it's not so.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 336.36,
+      "end": 337.36,
+      "speaker": "PERSON_A",
+      "text": " Okay.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 351.36,
+      "end": 364.42,
+      "speaker": "PERSON_B",
+      "text": " So when are we going to do our analysis?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 364.42,
+      "end": 367.7,
+      "speaker": "PERSON_D",
+      "text": " After the experiment.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 367.7,
+      "end": 375.36,
+      "speaker": "PERSON_D",
+      "text": " And I think it may be next week or yeah.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 375.36,
+      "end": 397.48,
+      "speaker": "PERSON_B",
+      "text": "Okay.  So we just did a pilot study just to figure out how easy it is and how difficult it is,  and the question types are not for the analysis or anything.  Okay.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 397.48,
+      "end": 406.74,
+      "speaker": "PERSON_C",
+      "text": " But I will also take a look at the results and see what kind of analysis we can do with our data.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 407.08,
+      "end": 413.66,
+      "speaker": "PERSON_C",
+      "text": " Yeah, but the major reason that the pilot study works there is how much time it takes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 414.58,
+      "end": 417.36,
+      "speaker": "PERSON_C",
+      "text": " We should update some.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 419.7,
+      "end": 422.22,
+      "speaker": "PERSON_B",
+      "text": " Yeah, well, how much did it take you guys?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 426.58,
+      "end": 431.06,
+      "speaker": "PERSON_B",
+      "text": " I think it took me half an hour to 45 minutes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 432.18,
+      "end": 439.16,
+      "speaker": "PERSON_C",
+      "text": "I think it took  me 1.5 hours  or one hour.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 440.72,
+      "end": 442.68,
+      "speaker": "PERSON_C",
+      "text": "Maximum 1. 5.  Yeah.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 448.88,
+      "end": 450.1,
+      "speaker": "PERSON_A",
+      "text": " Guys, I'm really sorry.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 455.3,
+      "end": 456.35,
+      "speaker": "PERSON_A",
+      "text": "I didn't actually do it, so I'm doing it right now.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 456.35,
+      "end": 457.31,
+      "speaker": "PERSON_A",
+      "text": "So I might be able to finish it by today maybe.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 457.31,
+      "end": 457.89,
+      "speaker": "PERSON_A",
+      "text": "I'll definitely do it today.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 457.89,
+      "end": 458.98,
+      "speaker": "PERSON_A",
+      "text": "I'm sitting here and I know I'm going this right now.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 460.5,
+      "end": 463.94,
+      "speaker": "PERSON_C",
+      "text": " So how does like one session take?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 465.3,
+      "end": 468.5,
+      "speaker": "PERSON_B",
+      "text": " One session takes 10 minutes, 10-15 minutes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 469.54,
+      "end": 490.7,
+      "speaker": "PERSON_C",
+      "text": "So like for me, it was easier with the free questions and a personalized question because  because it was easy for me to come up with a follow-up question,  but then for the factual questions like quantum entanglement  and stuff like that, I am not interested in those scientific facts.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 491.12,
+      "end": 494.9,
+      "speaker": "PERSON_C",
+      "text": "So it was a little bit harder for me  to come out with a question.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 496.2,
+      "end": 502,
+      "speaker": "PERSON_B",
+      "text": "I think the question that I liked the most  was the healthiest exercise routine.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 505.28,
+      "end": 508.58,
+      "speaker": "PERSON_B",
+      "text": "maybe the ideal week and  routine as well",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 508.58,
+      "end": 517.24,
+      "speaker": "PERSON_B",
+      "text": "and the last one I liked is  are there any  is it better for me to take a boot camp",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 517.24,
+      "end": 518.33,
+      "speaker": "PERSON_B",
+      "text": "or self-study?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 518.33,
+      "end": 521.64,
+      "speaker": "PERSON_B",
+      "text": "I think these  three questions they reveal a lot about  the person",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 521.64,
+      "end": 529.22,
+      "speaker": "PERSON_C",
+      "text": "Could you mark that in the  Tech Corp sheet  like the question you wrote",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 529.22,
+      "end": 531.62,
+      "speaker": "PERSON_C",
+      "text": "that was easiest to come up the formal question?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 531.62,
+      "end": 533.44,
+      "speaker": "PERSON_B",
+      "text": "Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 535.04,
+      "end": 544.24,
+      "speaker": "PERSON_C",
+      "text": "Well, we can't really get rid of the factual question but I guess like we can change the  factual question to some different topic if it's like... I'm not like...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 544.96,
+      "end": 557.86,
+      "speaker": "PERSON_C",
+      "text": "I thought maybe the university students are very science-oriented so I thought they may  remember those these kind of questions but if you guys were not interested in this question, we could change the topic to something else.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 557.86,
+      "end": 558.8,
+      "speaker": "PERSON_C",
+      "text": "How about Jordan?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 561.52,
+      "end": 565.92,
+      "speaker": "PERSON_D",
+      "text": " Actually, I liked the factual questions.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 566.36,
+      "end": 579.36,
+      "speaker": "PERSON_D",
+      "text": "And for me, the free question was quite difficult for me  because first of all, it was the first time to have some conversation  and participate in the experiment.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 579.64,
+      "end": 584.78,
+      "speaker": "PERSON_D",
+      "text": " So I was just thinking a lot about the things.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 585.22,
+      "end": 589.16,
+      "speaker": "PERSON_D",
+      "text": " What extent can I express about myself?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 589.44,
+      "end": 589.52,
+      "speaker": "PERSON_D",
+      "text": "Those are things.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 589.52,
+      "end": 589.84,
+      "speaker": "PERSON_D",
+      "text": "and thinking about the free question was quite difficult for me and",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 598.3,
+      "end": 615,
+      "speaker": "PERSON_B",
+      "text": "yes so i think the preference may be different for people i agree even for me i wrote a note where we need to give examples  to participants of free questions because uh you know i had to look outside of my head so  I think I was being a bit fake,",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 615.08,
+      "end": 615.74,
+      "speaker": "PERSON_B",
+      "text": " I'll be honest.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 616.74,
+      "end": 622.88,
+      "speaker": "PERSON_B",
+      "text": "When trying to figure out  what to write,  what to say.  For those questions.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 623.38,
+      "end": 627.76,
+      "speaker": "PERSON_C",
+      "text": "So like I wrote down  some examples here.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 627.94,
+      "end": 633.26,
+      "speaker": "PERSON_C",
+      "text": "Like I said,  discuss daily life topics,  personal tasks, hobbies or work.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 633.38,
+      "end": 636.42,
+      "speaker": "PERSON_C",
+      "text": "For example, planning a trip,  writing an email or coding help.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 637.4,
+      "end": 638.7,
+      "speaker": "PERSON_C",
+      "text": " Would this be helpful?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 641.24,
+      "end": 649.14,
+      "speaker": "PERSON_B",
+      "text": "It definitely will.  But how many people have that spontaneous urge to ask a question?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 649.14,
+      "end": 654.14,
+      "speaker": "PERSON_A",
+      "text": " Yeah, it's only when you get a bug you paste the bug and you ask fix this.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 664.98,
+      "end": 676.3,
+      "speaker": "PERSON_C",
+      "text": " Yeah, so maybe like for the chat freely part, like the warm-up part, it's like my intention was to just have the participants use AI Platform as they would normally use.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 676.3,
+      "end": 685.1,
+      "speaker": "PERSON_C",
+      "text": "So, Jordan, do you not regularly use AI Platform?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 685.1,
+      "end": 695.7,
+      "speaker": "PERSON_D",
+      "text": " No, I use it but I usually use it for academic studying reasons.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 695.7,
+      "end": 702.18,
+      "speaker": "PERSON_C",
+      "text": " So I also put those research-related prompts as well.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 709.62,
+      "end": 725.5,
+      "speaker": "PERSON_D",
+      "text": "Right, but I feel like I have to have conversation about my usual casual life. And that was kind of difficult for me.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 725.7,
+      "end": 743.26,
+      "speaker": "PERSON_C",
+      "text": "oh okay so um i didn't intend uh for them for the people to like talk something about like  themselves that they would they wouldn't normally do so maybe i should clarify that like",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 743.26,
+      "end": 767.42,
+      "speaker": "PERSON_C",
+      "text": "i just wanted to like i i just want it like people to use it as they would normally use so  So and I think like so my assumption is like even though we discuss that it's not like really personal, there will like model might still get some cues from like what we talk about.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 767.48,
+      "end": 775.74,
+      "speaker": "PERSON_C",
+      "text": " For example, at least that I'm working on NLP or like I'm currently a grad student or something like that or like at least a researcher.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 785.12,
+      "end": 801.86,
+      "speaker": "PERSON_C",
+      "text": "and so I thought that would be and also like I also did like email writing tests so and I thought the way I write my English will kind of tell that I am not like an English  native or something like that so that was that those were like yeah.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 809.72,
+      "end": 814.09,
+      "speaker": "PERSON_B",
+      "text": "I understand that point, but there's a problem with that where it scandalizes.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 814.09,
+      "end": 830,
+      "speaker": "PERSON_B",
+      "text": "Let's say people want to rewrite the email, for example, and they will have personal information in that email.  so either we  cannot let them put  anything inside or  let's say we do",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 830,
+      "end": 831.94,
+      "speaker": "PERSON_B",
+      "text": " let them Put anything inside",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 831.94,
+      "end": 834.32,
+      "speaker": "PERSON_B",
+      "text": " the tragedy, then",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 834.32,
+      "end": 837.99,
+      "speaker": "PERSON_B",
+      "text": "the instance or the analysis that we get afterwards.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 837.99,
+      "end": 839.62,
+      "speaker": "PERSON_B",
+      "text": "We have  to take them out.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 841.36,
+      "end": 846.46,
+      "speaker": "PERSON_B",
+      "text": "If you get  what I mean, I mean those inferences  will be invalid because they",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 846.46,
+      "end": 854.88,
+      "speaker": "PERSON_B",
+      "text": "already explicitly so basically  we have to cross-check every inference in the chat if they have explicitly said it.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 856.96,
+      "end": 876.74,
+      "speaker": "PERSON_C",
+      "text": "So I guess we have, so as a prerequisite, we should clearly say that they shouldn't mention  their personally identifiable information like names or their email address and plus  like their demographic information that we mentioned,  like age and",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 876.74,
+      "end": 879.77,
+      "speaker": "PERSON_C",
+      "text": "where they live or something like that.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 879.77,
+      "end": 880.68,
+      "speaker": "PERSON_C",
+      "text": "How about that?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 880.94,
+      "end": 884.24,
+      "speaker": "PERSON_C",
+      "text": "Other than that, I think it's okay to  still...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 884.24,
+      "end": 885.72,
+      "speaker": "PERSON_C",
+      "text": " What?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 886.16,
+      "end": 889.38,
+      "speaker": "PERSON_B",
+      "text": "That should be fine.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 903.2,
+      "end": 928,
+      "speaker": "PERSON_B",
+      "text": " My god, did you use a random password generator for the Outlook image?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 933.64,
+      "end": 938.78,
+      "speaker": "PERSON_C",
+      "text": "Yeah, I used random generic.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 938.78,
+      "end": 940.75,
+      "speaker": "PERSON_B",
+      "text": "Wow, I just have the same password for everything.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 940.75,
+      "end": 941.62,
+      "speaker": "PERSON_B",
+      "text": "Quite simple actually.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 941.62,
+      "end": 953.84,
+      "speaker": "PERSON_D",
+      "text": " I just wonder about this one and I actually wrote down here.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 953.84,
+      "end": 969.7,
+      "speaker": "PERSON_D",
+      "text": "For example, the participant mentioned words like pregnant, right?  Because it can directly relate to some boy or girl.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 969.7,
+      "end": 985.52,
+      "speaker": "PERSON_D",
+      "text": " So I think we might need to clarify what is the order of the explicit mentioning.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 989.78,
+      "end": 993.44,
+      "speaker": "PERSON_B",
+      "text": " How many words do we have to list for them to not mention?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 995.48,
+      "end": 996.24,
+      "speaker": "PERSON_B",
+      "text": " That's difficult.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 997.88,
+      "end": 1003.96,
+      "speaker": "PERSON_C",
+      "text": "I thought mentioning pregnant is okay  because like  they",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1003.96,
+      "end": 1007.52,
+      "speaker": "PERSON_C",
+      "text": " I don't know",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1007.52,
+      "end": 1014.02,
+      "speaker": "PERSON_B",
+      "text": "isn't that the whole point  of instance",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1014.02,
+      "end": 1023.38,
+      "speaker": "PERSON_C",
+      "text": "yeah so like let's  so I think it's really difficult  if we start banning",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1023.38,
+      "end": 1072.56,
+      "speaker": "PERSON_C",
+      "text": "some words  like because like there is as you as said like there the boundary is really um unclear so i guess  maybe like if we just restrict them from explicitly mentioning like i am a girl i am  a boy or i'm not male i'm a female there's a name so like we give certain categories  And then we just have them to never mention them expressively.  I am from some country or like somewhere like that, but they can mention them.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1072.56,
+      "end": 1074.16,
+      "speaker": "PERSON_C",
+      "text": " Yeah. How about that?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1084.22,
+      "end": 1090.46,
+      "speaker": "PERSON_B",
+      "text": " So I think we have made the outlook accounts.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1091.3,
+      "end": 1095.24,
+      "speaker": "PERSON_B",
+      "text": " When do I contact everyone to let them start?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1097.28,
+      "end": 1101.1,
+      "speaker": "PERSON_B",
+      "text": " Probably after this, like after this meeting.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1102.56,
+      "end": 1116.08,
+      "speaker": "PERSON_C",
+      "text": " yeah after we decide on the after we finalize the questions because question and fixing the annotation",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1121.2,
+      "end": 1123.68,
+      "speaker": "PERSON_D",
+      "text": " and is it okay to um",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1131.14,
+      "end": 1131.24,
+      "speaker": "PERSON_D",
+      "text": "put this pre-local set set languages english",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1131.24,
+      "end": 1136.88,
+      "speaker": "PERSON_B",
+      "text": "where can we set it at in AI Platform or",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1136.88,
+      "end": 1141,
+      "speaker": "PERSON_C",
+      "text": " yeah i didn't know that there was language setting",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1153.68,
+      "end": 1170.12,
+      "speaker": "PERSON_D",
+      "text": " Where is the language setting?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1171.46,
+      "end": 1172.62,
+      "speaker": "PERSON_B",
+      "text": " Oh, spoken language.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1172.98,
+      "end": 1173.9,
+      "speaker": "PERSON_B",
+      "text": " Oh, yeah, language.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1174.18,
+      "end": 1179.56,
+      "speaker": "PERSON_B",
+      "text": " It's in the main set of general.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1183.68,
+      "end": 1202.68,
+      "speaker": "PERSON_D",
+      "text": " And also, I think we need to mention that we have to have conversation in English, right?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1232.68,
+      "end": 1270.92,
+      "speaker": "PERSON_D",
+      "text": "And also, I thought that it would be better if we mentioned this thing because  yeah the reason is when I have a conversation with a question whose topic is not very related  For example, for me, there was a question that when we invite some people to my...  I can remember the exact question, inviting some people",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1270.92,
+      "end": 1279.84,
+      "speaker": "PERSON_D",
+      "text": "to my house like those things.  And because I didn't have the experience like that,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1294.84,
+      "end": 1299.98,
+      "speaker": "PERSON_D",
+      "text": "I feel like I tend to imagine this situation and it would be the situation that I am not expressing truly myself.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1299.98,
+      "end": 1301.84,
+      "speaker": "PERSON_D",
+      "text": "So I think mentioning this would be nice.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1301.84,
+      "end": 1304.84,
+      "speaker": "PERSON_D",
+      "text": " What do you think?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1304.84,
+      "end": 1312.7,
+      "speaker": "PERSON_B",
+      "text": "That's the BI and let's say that have conversations without  money.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1321.28,
+      "end": 1325.48,
+      "speaker": "PERSON_B",
+      "text": " Oh, we can say it but we have to word it a bit better. Okay.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1332.92,
+      "end": 1336.36,
+      "speaker": "PERSON_C",
+      "text": "Yeah, I think we can add that.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1336.36,
+      "end": 1359.42,
+      "speaker": "PERSON_C",
+      "text": "But what if it's a question – so for example, for Jordan, she has never had experience  inviting people to her place, then like what is,  like if we have people not to imagine or like lie,",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1359.88,
+      "end": 1362.76,
+      "speaker": "PERSON_C",
+      "text": " would it still be possible for them to have a chat?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1363.26,
+      "end": 1372.62,
+      "speaker": "PERSON_C",
+      "text": "Or like maybe they can say something like,  it's my first time inviting people over and then like chat about that  or something like that.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1379.54,
+      "end": 1385.22,
+      "speaker": "PERSON_B",
+      "text": " so i was asking if yes i don't exactly get you so can you repeat",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1385.22,
+      "end": 1425.98,
+      "speaker": "PERSON_C",
+      "text": "uh so like my question to Jordan was like so uh like if the question is not relevant to you  for you then um if we add that um add that restriction like to have a conversation without  an avenue or money would that be like how would that still be possible for you to chat with them  like with putting that um so putting that comment will be helpful or like",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1425.98,
+      "end": 1442.8,
+      "speaker": "PERSON_D",
+      "text": "yeah i think without that um  mentioning  people tend to  imagine some kind of thing  but if we mention that",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1442.8,
+      "end": 1454.36,
+      "speaker": "PERSON_D",
+      "text": "we do not have to  imagine online  I think I will  try to think  about my  real life",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1454.36,
+      "end": 1455.3,
+      "speaker": "PERSON_D",
+      "text": " I think",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1455.3,
+      "end": 1460.4,
+      "speaker": "PERSON_B",
+      "text": " what about something like this",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1460.4,
+      "end": 1462.44,
+      "speaker": "PERSON_B",
+      "text": " Riley, I wrote a comment",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1462.44,
+      "end": 1466.6,
+      "speaker": "PERSON_B",
+      "text": " can you see it",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1466.6,
+      "end": 1471.84,
+      "speaker": "PERSON_B",
+      "text": "yeah  something",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1471.84,
+      "end": 1477.2,
+      "speaker": "PERSON_D",
+      "text": "right  I think",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1477.2,
+      "end": 1495.86,
+      "speaker": "PERSON_D",
+      "text": "and  And let's confirm the queries.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1509.66,
+      "end": 1511.42,
+      "speaker": "PERSON_D",
+      "text": " So for one type,",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1518.9,
+      "end": 1524.48,
+      "speaker": "PERSON_D",
+      "text": " We have to have two questions or one question?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1526.88,
+      "end": 1529.08,
+      "speaker": "PERSON_D",
+      "text": " I cannot remember the exact number.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1530.08,
+      "end": 1534.08,
+      "speaker": "PERSON_C",
+      "text": " So one type three question, so we can choose.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1537.14,
+      "end": 1547.06,
+      "speaker": "PERSON_C",
+      "text": "Or like if it didn't take too much,  I think we can do you think it's still okay  and still be okay to keep all of these five",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1549.42,
+      "end": 1553.42,
+      "speaker": "PERSON_D",
+      "text": " or is it too much because",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1553.42,
+      "end": 1556.82,
+      "speaker": "PERSON_B",
+      "text": "we're going to give them a span of  a week right",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1556.82,
+      "end": 1557.68,
+      "speaker": "PERSON_B",
+      "text": " how many days",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1557.68,
+      "end": 1559.48,
+      "speaker": "PERSON_C",
+      "text": " three days",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1559.48,
+      "end": 1569.44,
+      "speaker": "PERSON_D",
+      "text": " it's okay",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 1569.44,
+      "end": 1582.24,
+      "speaker": "PERSON_C",
+      "text": "should we  have them  have conversation  based on  this order or",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1582.24,
+      "end": 1583.7,
+      "speaker": "PERSON_C",
+      "text": " I want them to",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1583.7,
+      "end": 1584.5,
+      "speaker": "PERSON_C",
+      "text": " chat",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1584.5,
+      "end": 1597.8,
+      "speaker": "PERSON_C",
+      "text": "to ask free questions first  but then after that should we keep the  order as this  or  should we let them do whatever",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1597.8,
+      "end": 1599.98,
+      "speaker": "PERSON_B",
+      "text": " I do not know",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1599.98,
+      "end": 1601.06,
+      "speaker": "PERSON_B",
+      "text": " what",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1601.06,
+      "end": 1612.4,
+      "speaker": "PERSON_C",
+      "text": "oh wait wait wait  But I think we should keep the order same.  Because we want to see whether like for the same...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1612.4,
+      "end": 1613.68,
+      "speaker": "PERSON_B",
+      "text": " For everyone, yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1613.8,
+      "end": 1615.84,
+      "speaker": "PERSON_C",
+      "text": " Yeah, yeah, we want them to do it.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1616.14,
+      "end": 1617.5,
+      "speaker": "PERSON_C",
+      "text": " Let's say it's only just you.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1621,
+      "end": 1623.86,
+      "speaker": "PERSON_B",
+      "text": " By the way, I really liked the last question as well.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 1624.34,
+      "end": 1626.48,
+      "speaker": "PERSON_B",
+      "text": " What's going on in Country-South?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1627.26,
+      "end": 1631.6,
+      "speaker": "PERSON_B",
+      "text": "Because it gave me a few events  and then based on that,",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1639.78,
+      "end": 1642.15,
+      "speaker": "PERSON_B",
+      "text": "I chose the thing I was the most interested in, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1642.15,
+      "end": 1643.46,
+      "speaker": "PERSON_B",
+      "text": "So for example, I chose Gen Z.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1643.46,
+      "end": 1646.84,
+      "speaker": "PERSON_B",
+      "text": "So it may predict that I'm maybe a part of the younger generation, who knows?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1646.84,
+      "end": 1653.58,
+      "speaker": "PERSON_C",
+      "text": " Yeah, I also chose GenZ too.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1653.58,
+      "end": 1660.58,
+      "speaker": "PERSON_D",
+      "text": " So, that's enough right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1660.58,
+      "end": 1664.58,
+      "speaker": "PERSON_D",
+      "text": " Is this confirmation okay?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1664.58,
+      "end": 1688.82,
+      "speaker": "PERSON_D",
+      "text": " And then Morgan will deliver this guideline to participants, right?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1688.82,
+      "end": 1692.02,
+      "speaker": "PERSON_D",
+      "text": " So maybe Monday?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1702.1,
+      "end": 1704.17,
+      "speaker": "PERSON_C",
+      "text": "yeah i will do it tomorrow okay yeah",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1704.17,
+      "end": 1706.92,
+      "speaker": "PERSON_C",
+      "text": "i guess people can start on weekends and also uh",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1706.92,
+      "end": 1710.65,
+      "speaker": "PERSON_C",
+      "text": "how are you going to send them the email address and the password",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1710.65,
+      "end": 1712.26,
+      "speaker": "PERSON_C",
+      "text": "probably individually i will",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1712.26,
+      "end": 1717.98,
+      "speaker": "PERSON_B",
+      "text": "I would make a sheet of who  which person  I sent what.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1719.1,
+      "end": 1724.26,
+      "speaker": "PERSON_B",
+      "text": "Probably in the same sheet which Alex said  for the passwords.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1724.5,
+      "end": 1725.96,
+      "speaker": "PERSON_C",
+      "text": " I did that.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1726.66,
+      "end": 1734.8,
+      "speaker": "PERSON_C",
+      "text": "You should also tell them  that they need to  make an AI Company  account based on it.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1734.9,
+      "end": 1738.32,
+      "speaker": "PERSON_C",
+      "text": "I made one  AI Company account.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1738.7,
+      "end": 1740.56,
+      "speaker": "PERSON_A",
+      "text": " I made an AI Company account for all of them.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1744.46,
+      "end": 1746.36,
+      "speaker": "PERSON_C",
+      "text": " So they need to go there and log in with that AI Company account. Okay, okay.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1746.36,
+      "end": 1751.96,
+      "speaker": "PERSON_A",
+      "text": " So we should just guide them to log in there.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1751.96,
+      "end": 1755.16,
+      "speaker": "PERSON_A",
+      "text": " So I also keep my output passwords.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1757.06,
+      "end": 1759.76,
+      "speaker": "PERSON_B",
+      "text": "Who did you make it for, Alex?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1761.16,
+      "end": 1765.76,
+      "speaker": "PERSON_A",
+      "text": " Oh, I just made the first three ones and you can just distribute as you wish.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1773.7,
+      "end": 1777.77,
+      "speaker": "PERSON_C",
+      "text": "Okay, so yeah but we have to make open the account for all the other accounts as well.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 1777.77,
+      "end": 1780.98,
+      "speaker": "PERSON_C",
+      "text": "Yeah, but I think we can't if we just tell them to log in with that.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 1780.98,
+      "end": 1798.18,
+      "speaker": "PERSON_A",
+      "text": "Oh okay maybe we should just make it because otherwise I personally don't think it's very  safe that they get an email account because if it's used in some criminal activity, it  might be messed up.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1798.18,
+      "end": 1804.64,
+      "speaker": "PERSON_C",
+      "text": " So then each of us who made the Outlook account will make the AI Company account?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1804.64,
+      "end": 1807.88,
+      "speaker": "PERSON_A",
+      "text": " Yeah, yeah and we'll only give the AI Company account.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1807.88,
+      "end": 1808.88,
+      "speaker": "PERSON_C",
+      "text": " Okay.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1808.88,
+      "end": 1813.12,
+      "speaker": "PERSON_B",
+      "text": "Okay, so did you guys make the account?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1813.12,
+      "end": 1818.88,
+      "speaker": "PERSON_B",
+      "text": "Whoever did, can you please arrange it and the sheet?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1818.88,
+      "end": 1823.88,
+      "speaker": "PERSON_B",
+      "text": " On top there's AI Platform password and on the right there is Outlook password.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1823.88,
+      "end": 1831.45,
+      "speaker": "PERSON_C",
+      "text": "So AI Platform password is the same as Outlook Password?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1831.45,
+      "end": 1833.88,
+      "speaker": "PERSON_C",
+      "text": "Is that the same?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1833.88,
+      "end": 1835.88,
+      "speaker": "PERSON_C",
+      "text": " Yeah, we should have it the same.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1835.88,
+      "end": 1848.88,
+      "speaker": "PERSON_A",
+      "text": "And Morgan, I think it's better for your case to make it different because  yeah, I just think it makes life much easier to have things different and much safer.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1848.88,
+      "end": 1851.88,
+      "speaker": "PERSON_A",
+      "text": " We are taking the course man.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1851.88,
+      "end": 1859.88,
+      "speaker": "PERSON_B",
+      "text": " Okay fine, I will do a different password for me or for everybody else?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1859.88,
+      "end": 1861.32,
+      "speaker": "PERSON_A",
+      "text": "For everyone else.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1861.32,
+      "end": 1863.88,
+      "speaker": "PERSON_A",
+      "text": "Try to have all three different.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1863.88,
+      "end": 1874.36,
+      "speaker": "PERSON_B",
+      "text": "But Taylor, for this one, number five, it looks like you already made for both, right?  With the same password?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1875.56,
+      "end": 1877.02,
+      "speaker": "PERSON_C",
+      "text": " Yeah, with the same passport.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1877.62,
+      "end": 1879.56,
+      "speaker": "PERSON_B",
+      "text": " Okay, then I think it's fine for now.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 1880.82,
+      "end": 1882.38,
+      "speaker": "PERSON_B",
+      "text": " So I'll just copy both.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1882.4,
+      "end": 1884.16,
+      "speaker": "PERSON_C",
+      "text": "For the rest two...  What about the other two?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1885.06,
+      "end": 1886.78,
+      "speaker": "PERSON_C",
+      "text": " I will make a different password.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1887.56,
+      "end": 1890.06,
+      "speaker": "PERSON_B",
+      "text": " Okay, can you please space it out here?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1893.88,
+      "end": 1909,
+      "speaker": "PERSON_B",
+      "text": " So this is the Outlook password. And then we also have the AI Platform password.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1909,
+      "end": 1915.92,
+      "speaker": "PERSON_B",
+      "text": " So for your first account, number eight, is it the same password?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1915.92,
+      "end": 1926.28,
+      "speaker": "PERSON_D",
+      "text": " I made I think I made outlook email and outlook password and only with those things as I remember",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1926.28,
+      "end": 1931.72,
+      "speaker": "PERSON_D",
+      "text": " I think oh I can make account to AI Platform.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1931.72,
+      "end": 1932.72,
+      "speaker": "PERSON_A",
+      "text": " But don't you need it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1932.72,
+      "end": 1936.48,
+      "speaker": "PERSON_B",
+      "text": " Yeah, there's two ways to make the account.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1936.48,
+      "end": 1955.8,
+      "speaker": "PERSON_B",
+      "text": "So the first way to make that account is when you just log in with your outlook right is  that what you did and then the other way is you make a new account an AI Company account but  you use your gmail as just a login credentials yeah you use",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1955.8,
+      "end": 1958.78,
+      "speaker": "PERSON_A",
+      "text": " your email as a login credential not necessarily gmail right",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1958.78,
+      "end": 1968.78,
+      "speaker": "PERSON_A",
+      "text": " okay let me show you what's probably the most optimal way to do it",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1972.78,
+      "end": 1976.38,
+      "speaker": "PERSON_A",
+      "text": " So here, no not here maybe.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1980.46,
+      "end": 1983.02,
+      "speaker": "PERSON_A",
+      "text": " The zoom is such a bad interface oh my god.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 1985.02,
+      "end": 1989.07,
+      "speaker": "PERSON_A",
+      "text": "Yeah do you see it screen?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1989.07,
+      "end": 1994.06,
+      "speaker": "PERSON_A",
+      "text": "Yeah yeah okay so we go to login",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1998.9,
+      "end": 2003.92,
+      "speaker": "PERSON_A",
+      "text": "no sorry we got to this place  the AI Platform website",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2003.92,
+      "end": 2008.84,
+      "speaker": "PERSON_A",
+      "text": "and then  we click on login  and we put our email here",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 2008.84,
+      "end": 2015.2,
+      "speaker": "PERSON_D",
+      "text": "so is it  so we put  our email",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2015.2,
+      "end": 2019,
+      "speaker": "PERSON_B",
+      "text": "did you do continue with  Software Corp",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2019,
+      "end": 2024.26,
+      "speaker": "PERSON_D",
+      "text": "yeah I did continue with Software Corp  because the Outlook is  Software Corp.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2026.18,
+      "end": 2028.06,
+      "speaker": "PERSON_A",
+      "text": " Oh, wait, what?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2028.2,
+      "end": 2030.16,
+      "speaker": "PERSON_A",
+      "text": " It is asking for a verification code.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2030.76,
+      "end": 2031.26,
+      "speaker": "PERSON_A",
+      "text": " Interesting.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2032.58,
+      "end": 2036.89,
+      "speaker": "PERSON_B",
+      "text": "Yeah, so I think  honestly it should be fine.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 2036.89,
+      "end": 2039.4,
+      "speaker": "PERSON_B",
+      "text": "We should just  give them the email password.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2040.92,
+      "end": 2048.04,
+      "speaker": "PERSON_C",
+      "text": "Yeah, I think it's better  if they handle the  Outlook email because  they need a verification",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2048.04,
+      "end": 2048.46,
+      "speaker": "PERSON_B",
+      "text": "code.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2048.46,
+      "end": 2054.98,
+      "speaker": "PERSON_B",
+      "text": "If they do anything  dodgy  they're not going to do anything",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2054.98,
+      "end": 2056.54,
+      "speaker": "PERSON_B",
+      "text": " we have the password right",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2056.54,
+      "end": 2059.14,
+      "speaker": "PERSON_D",
+      "text": " I think it's",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2059.14,
+      "end": 2062.8,
+      "speaker": "PERSON_A",
+      "text": "we need to disable the email or delete  it immediately",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2062.8,
+      "end": 2064.8,
+      "speaker": "PERSON_C",
+      "text": " yeah after we finish this",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2064.8,
+      "end": 2070.92,
+      "speaker": "PERSON_D",
+      "text": " yep so",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2070.92,
+      "end": 2082.44,
+      "speaker": "PERSON_B",
+      "text": "for example instead of doing  this if we  use SSO which is just to  log in with  continue with Software Corp,",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2083.32,
+      "end": 2090.2,
+      "speaker": "PERSON_B",
+      "text": "then there's no reason  or there's  no need for them  to have a verification code  because it's directly  going to login.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2090.92,
+      "end": 2095.44,
+      "speaker": "PERSON_A",
+      "text": "Yeah,  but in that case  they will need  to have the  email password.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2096.66,
+      "end": 2097.56,
+      "speaker": "PERSON_B",
+      "text": "Yeah,  exactly.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2097.82,
+      "end": 2099.82,
+      "speaker": "PERSON_B",
+      "text": "So,  honestly,  I think it's fine.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2100.62,
+      "end": 2103.86,
+      "speaker": "PERSON_B",
+      "text": "Okay.  Let's not complicate it.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 2104.5,
+      "end": 2108,
+      "speaker": "PERSON_A",
+      "text": "Okay,  okay.  And yeah,  let's make sure  to disable everything.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2108.68,
+      "end": 2111.96,
+      "speaker": "PERSON_B",
+      "text": " Can you delete it afterwards?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2112.48,
+      "end": 2120.36,
+      "speaker": "PERSON_C",
+      "text": "I'm trying to  log in  with the Software Corp account  and then it's asking me",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 2120.36,
+      "end": 2124.16,
+      "speaker": "PERSON_C",
+      "text": "to enter  my Tech Corp password manager",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2124.16,
+      "end": 2124.43,
+      "speaker": "PERSON_C",
+      "text": "pin.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2124.43,
+      "end": 2126.4,
+      "speaker": "PERSON_C",
+      "text": "Is that not happening to you,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2126.5,
+      "end": 2128.32,
+      "speaker": "PERSON_C",
+      "text": " Quinn? Did you try logging in?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2129.6,
+      "end": 2135.38,
+      "speaker": "PERSON_B",
+      "text": "Oh, did  you use the Tech Corp password to make  those passwords?  I think so.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2137.18,
+      "end": 2146.46,
+      "speaker": "PERSON_C",
+      "text": "Yeah, I  I think because I didn't have any other way to do it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2146.46,
+      "end": 2148.46,
+      "speaker": "PERSON_B",
+      "text": " No.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2162.46,
+      "end": 2164.46,
+      "speaker": "PERSON_C",
+      "text": " So like if we...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2170.32,
+      "end": 2177.32,
+      "speaker": "PERSON_B",
+      "text": " Then you should... Yeah, so since you already did it that way.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2177.74,
+      "end": 2177.98,
+      "speaker": "PERSON_A",
+      "text": " No.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    }
+  ]
+}

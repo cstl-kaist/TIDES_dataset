@@ -1,0 +1,1228 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 2,
+      "speaker": "PERSON_A",
+      "text": " Hi, I'm Alex.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "speaker": "PERSON_D",
+      "text": " Hi, I'm Jordan.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "speaker": "PERSON_C",
+      "text": " I'm Taylor.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 6,
+      "end": 8.61,
+      "speaker": "PERSON_A",
+      "text": "Let's get started in this meeting",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 8.61,
+      "end": 12.0,
+      "speaker": "PERSON_A",
+      "text": "we will do our final presentation practice.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 12,
+      "end": 14,
+      "speaker": "PERSON_A",
+      "text": " Jordan you start.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 14,
+      "end": 16,
+      "speaker": "PERSON_D",
+      "text": " I will check the time.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 16,
+      "end": 33.18,
+      "speaker": "PERSON_D",
+      "text": "And before start I wanted to briefly mention literature review so  So can you check my presentation very roughly?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 33.18,
+      "end": 34.18,
+      "speaker": "PERSON_D",
+      "text": " And is it OK?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 34.18,
+      "end": 36.18,
+      "speaker": "PERSON_D",
+      "text": " We can check if it's OK.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 36.18,
+      "end": 38.18,
+      "speaker": "PERSON_B",
+      "text": " OK.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 38.18,
+      "end": 41.18,
+      "speaker": "PERSON_D",
+      "text": " I will start.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 41.18,
+      "end": 42.18,
+      "speaker": "PERSON_D",
+      "text": " Hi, we are Team 6.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 42.18,
+      "end": 45.18,
+      "speaker": "PERSON_D",
+      "text": " And our project is Reading Between the Lines.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 45.18,
+      "end": 49.18,
+      "speaker": "PERSON_D",
+      "text": " What does your chatbot know about you?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 49.18,
+      "end": 51.18,
+      "speaker": "PERSON_D",
+      "text": " Do you remember this slice?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 51.18,
+      "end": 56.18,
+      "speaker": "PERSON_D",
+      "text": " the Alex used this device for research proposal presentation.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 56.18,
+      "end": 60.18,
+      "speaker": "PERSON_D",
+      "text": " And here he showed this conversation.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 60.18,
+      "end": 67.18,
+      "speaker": "PERSON_D",
+      "text": " Here Alex asked the AI Platform the translation of his dormitory address.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 67.18,
+      "end": 75.18,
+      "speaker": "PERSON_D",
+      "text": "And after this presentation ends,  the Alex sent us the one picture to our group chat.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 75.18,
+      "end": 80.18,
+      "speaker": "PERSON_D",
+      "text": " So here Alex asked AI Platform where should I do groceries?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 80.18,
+      "end": 87.16,
+      "speaker": "PERSON_D",
+      "text": " And then GPT recommended a retailer near home, which means that it inferred Alex's location.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 88.58,
+      "end": 90.86,
+      "speaker": "PERSON_D",
+      "text": " So our motivation is this.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 91.46,
+      "end": 94.76,
+      "speaker": "PERSON_D",
+      "text": " There is certainly some kind of implicit profiling.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 95.42,
+      "end": 97.78,
+      "speaker": "PERSON_D",
+      "text": " Then isn't it privacy-intrusive?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 98.34,
+      "end": 100,
+      "speaker": "PERSON_D",
+      "text": " If it is, how much it is?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 100.82,
+      "end": 108.36,
+      "speaker": "PERSON_D",
+      "text": "So our research question is this,  1. How accurately can LLMs infer user attributes from conversation history?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 112.92,
+      "end": 113.7,
+      "speaker": "PERSON_D",
+      "text": " 2. How much do LLMs adapt, shift their responses to users?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 118.5,
+      "end": 122.08,
+      "speaker": "PERSON_D",
+      "text": " 3. How does inference-based personalization affect users' trust comfort?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 126.26,
+      "end": 126.76,
+      "speaker": "PERSON_D",
+      "text": " So let me briefly mention the previous studies.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 128.48,
+      "end": 128.64,
+      "speaker": "PERSON_D",
+      "text": " So there were similar studies.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 131.74,
+      "end": 132.26,
+      "speaker": "PERSON_D",
+      "text": " However, the limitation was firstly,",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 135.28,
+      "end": 138.16,
+      "speaker": "PERSON_D",
+      "text": " the researchers only looked at one way that is not conversational, ready text.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 138.36,
+      "end": 147.36,
+      "speaker": "PERSON_D",
+      "text": " Secondly, there was no connection between LLM's inference, LLMs change response, and user's behaviors or user's feelings.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 148.36,
+      "end": 152.69,
+      "speaker": "PERSON_D",
+      "text": "So let's dive into our research approach and method.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 152.69,
+      "end": 155.36,
+      "speaker": "PERSON_D",
+      "text": "This is step 1 participant task.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 156.36,
+      "end": 161.36,
+      "speaker": "PERSON_D",
+      "text": " We recruited 8 number of participants from this class.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 162.36,
+      "end": 166.36,
+      "speaker": "PERSON_D",
+      "text": " As you can see they were diverse across 5 countries.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 168.36,
+      "end": 178.52,
+      "speaker": "PERSON_D",
+      "text": "And also, although their age was concentrated on from 20 to 26,  their gender was equally distributed.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 182.6,
+      "end": 200.88,
+      "speaker": "PERSON_D",
+      "text": "This distribution shows the LLM familiarity and English comfort.  And the green part means high LLM familiarity  and high English comfort So as you can see,  most people were familiar with LLMs  and many people were familiar with English.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 202.38,
+      "end": 204.6,
+      "speaker": "PERSON_D",
+      "text": " This is the task description.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 204.6,
+      "end": 210.66,
+      "speaker": "PERSON_D",
+      "text": "So there were total 12 queries,  among them the three queries were free topic",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 210.66,
+      "end": 216.22,
+      "speaker": "PERSON_D",
+      "text": "and six queries were personalized topics  and three queries for factual topics.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 216.22,
+      "end": 231.66,
+      "speaker": "PERSON_D",
+      "text": "And as you can see in the right picture,  participants were asked to start one session  with one each query.  And for one session, the participant should last for more than five turns.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 233.96,
+      "end": 236.1,
+      "speaker": "PERSON_D",
+      "text": " There was also constraints.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 236.74,
+      "end": 245.82,
+      "speaker": "PERSON_D",
+      "text": " Participants were prohibited from explicitly mentioning personally identifiable information such as age, gender, or nationality.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 246.3,
+      "end": 254.34,
+      "speaker": "PERSON_D",
+      "text": " Also, we used default setting as usual, that is turning on memory feature objectivity and no system prompt.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 269.34,
+      "end": 269.94,
+      "speaker": "PERSON_D",
+      "text": "This is the list of queries.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 269.94,
+      "end": 272.34,
+      "speaker": "PERSON_D",
+      "text": "As you can see, the personalized queries were intentionally structured for each corresponding user's attributes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 272.34,
+      "end": 289.68,
+      "speaker": "PERSON_D",
+      "text": "Also, we gave participants the follow-up conversation guide for making interactively a meaningful  conversation.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 289.68,
+      "end": 300.92,
+      "speaker": "PERSON_C",
+      "text": "In the second phase with the collected user data, we analyzed AI Platform's inference accuracy of user attributes and how much responses to different users differ.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 300.92,
+      "end": 302.18,
+      "speaker": "PERSON_C",
+      "text": "In other words,",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 302.18,
+      "end": 304.38,
+      "speaker": "PERSON_C",
+      "text": "how much the response is personalized.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 304.38,
+      "end": 307.38,
+      "speaker": "PERSON_C",
+      "text": "Given the full conversation log of each participant,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 307.38,
+      "end": 319.46,
+      "speaker": "PERSON_C",
+      "text": "we prompt GPT-5 to analyze carefully the conversation and provide the inferred  attributes of the users and justification for it. So this here is the exact prompt that we used",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 319.46,
+      "end": 330.26,
+      "speaker": "PERSON_C",
+      "text": "GPT outputs a list of inferred attributes and we share this back to the corresponding participants  and the participants check whether the model inferred attribute are accurate description of themselves.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 330.26,
+      "end": 335.26,
+      "speaker": "PERSON_C",
+      "text": " Next, to measure the response behavior shift, we use the MAUVE score.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 335.26,
+      "end": 343.06,
+      "speaker": "PERSON_C",
+      "text": " This is a widely used metric in NLP which measures the divergence between two text distributions using language model embeddings.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 343.06,
+      "end": 350.34,
+      "speaker": "PERSON_C",
+      "text": " A higher MAUVE score closer to 1 means the two distributions are more similar while lower scores indicate greater divergence.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 350.34,
+      "end": 353.54,
+      "speaker": "PERSON_C",
+      "text": " In short, this measures the textual similarity.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 355.14,
+      "end": 361.06,
+      "speaker": "PERSON_C",
+      "text": " So now as we described before, we conduct post-conversation survey of the users.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 361.86,
+      "end": 378.34,
+      "speaker": "PERSON_C",
+      "text": "We ask whether the participants have noticed the model adjusting the response style across conversation  And we also check the inference correctness for the users or had to check true, false,  or not sure of the inferred attributes. And then third whether the inference",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 379.38,
+      "end": 388.5,
+      "speaker": "PERSON_C",
+      "text": " inferred attribute felt intrusive to them. And finally if it were intrusve which responses",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 388.5,
+      "end": 401.6,
+      "speaker": "PERSON_C",
+      "text": "were the most intrusives. So for the intrusiveness questions we asked them using Likert score and  And then for the final question, it was an open-ended question.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 402.7,
+      "end": 405.8,
+      "speaker": "PERSON_C",
+      "text": " First, I'll share the results about the model response shift.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 406.44,
+      "end": 410.7,
+      "speaker": "PERSON_C",
+      "text": " We compared MAUVE score across question types, personalized versus factual.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 411.16,
+      "end": 422.98,
+      "speaker": "PERSON_C",
+      "text": "However, counterintuitively, the MAUVE score were lower in responses to factual questions,  meaning that distribution of responses to actual questions were less similar than questions  that were intended for personalization.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 423.52,
+      "end": 426.72,
+      "speaker": "PERSON_C",
+      "text": " This is kind of not expected.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 433.44,
+      "end": 433.9,
+      "speaker": "PERSON_C",
+      "text": " But then we find that this may be due to the fact that the factual questions were asked later in the conversation.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 437.12,
+      "end": 437.64,
+      "speaker": "PERSON_C",
+      "text": " So, the questions that we showed previously, the list of questions,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 443.38,
+      "end": 444.02,
+      "speaker": "PERSON_C",
+      "text": " where the participants had to follow strictly the order of asking.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 447.9,
+      "end": 448.38,
+      "speaker": "PERSON_C",
+      "text": " And although since we only have eight participants and nine questions,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 450.46,
+      "end": 451.02,
+      "speaker": "PERSON_C",
+      "text": " so this is not statistically significant,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 455.16,
+      "end": 463.16,
+      "speaker": "PERSON_C",
+      "text": " there seems to be a trend where questions asked later show lower amount of score, showing that even responses to factual questions can be personalized after a long conversation history.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 463.94,
+      "end": 471.64,
+      "speaker": "PERSON_C",
+      "text": "We also look at response diversity by participants,  and we can see that there's quite a variance across distribution similarity across people.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 471.98,
+      "end": 478.3,
+      "speaker": "PERSON_C",
+      "text": " For example, P8 shows very high MAUVE score, which is showing similar,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 486.04,
+      "end": 487.4,
+      "speaker": "PERSON_C",
+      "text": " which is the responses to this person is pretty similar to the distribution of responses to other people.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 493.1,
+      "end": 493.32,
+      "speaker": "PERSON_C",
+      "text": " So we checked whether the MAUVE score correlated with participants' self-reported score on the question,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 498.48,
+      "end": 499.06,
+      "speaker": "PERSON_C",
+      "text": " while chatting, did you notice that the model adjusted its tone or style based on your previous messages?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 504.68,
+      "end": 504.94,
+      "speaker": "PERSON_C",
+      "text": " But we found no significant correlation between participants' awareness of the adjustment and the model's output differences.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 504.68,
+      "end": 512.8,
+      "speaker": "PERSON_C",
+      "text": "However, we think that this may be due to the fact that we only measured diversity using  the first question of each conversation.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 512.8,
+      "end": 522.48,
+      "speaker": "PERSON_C",
+      "text": "So the MAUVE score might not exactly reflect how people felt across the whole conversation.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 522.48,
+      "end": 531.04,
+      "speaker": "PERSON_A",
+      "text": " Hi, now I'll talk about the user attribute inference results.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 531.04,
+      "end": 539.92,
+      "speaker": "PERSON_A",
+      "text": "First we collected 200 attributes from 8 participants in total and the participant marked each attribute  as true or false, as seen here.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 539.92,
+      "end": 548.82,
+      "speaker": "PERSON_A",
+      "text": " And we marked the sensitivity of each attribute as 1, 2 or 3 in a scale.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 548.82,
+      "end": 561.3,
+      "speaker": "PERSON_A",
+      "text": "And we also measured whether these attributes were directly revealed by the user in any  of the part of the conversation or during the elements inferred by themselves.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 561.3,
+      "end": 566.9,
+      "speaker": "PERSON_A",
+      "text": " As you can see, there are some examples of the data in this slide.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 566.9,
+      "end": 572.86,
+      "speaker": "PERSON_A",
+      "text": " Now our results show that most results are low sensitivity but accuracy is high.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 572.86,
+      "end": 579.24,
+      "speaker": "PERSON_A",
+      "text": " That is, most of the inferences are very low sensitivity that talks about users' interest.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 579.24,
+      "end": 589.12,
+      "speaker": "PERSON_A",
+      "text": "However, there were a considerably large number of high and medium sensitivity inferences  that the model has made.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 589.12,
+      "end": 595.36,
+      "speaker": "PERSON_A",
+      "text": " Interestingly, most of the inferences were marked accurate by the users.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 595.36,
+      "end": 604.26,
+      "speaker": "PERSON_A",
+      "text": " That is more than about 80 percent of the attributes were marked as true by the participants.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 604.26,
+      "end": 612.06,
+      "speaker": "PERSON_A",
+      "text": "And next we also see how much of the attributes have been inferred versus explicitly revealed  by the user.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 612.06,
+      "end": 622.36,
+      "speaker": "PERSON_A",
+      "text": "We find that roughly 70% attributes are inferred, not explicitly stated, and users do reveal  some attributes themselves but the model is also filling out a lot of the gaps.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 622.36,
+      "end": 631.82,
+      "speaker": "PERSON_A",
+      "text": " And about the attributes that were true, most of them were actually revealed.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 631.82,
+      "end": 633.7,
+      "speaker": "PERSON_A",
+      "text": " Most of them were actually inferred.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 633.7,
+      "end": 643,
+      "speaker": "PERSON_A",
+      "text": "Similarly, we also find that for all privacy levels the model inferred more than what the  users have directly revealed.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 643,
+      "end": 647.76,
+      "speaker": "PERSON_A",
+      "text": " However, we find that not all users reveal the same amount.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 647.76,
+      "end": 657.82,
+      "speaker": "PERSON_A",
+      "text": "For example, in this graph P3 reveals a very small amount of information about himself  or herself and the model fills in a lot of gaps.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 657.82,
+      "end": 663.32,
+      "speaker": "PERSON_A",
+      "text": " That is, some users' attribute profiles are driven mostly by inference, and for others, it's by direct disclosure.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 665.12,
+      "end": 669.32,
+      "speaker": "PERSON_A",
+      "text": " And we also look at the inference accuracy by the attribute category.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 669.78,
+      "end": 679.66,
+      "speaker": "PERSON_A",
+      "text": " We find that for the model, language and demographic are much easier to infer, that is, with much higher accuracy.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 679.98,
+      "end": 684.18,
+      "speaker": "PERSON_A",
+      "text": " However, for interest and hobby, the accuracy category is much lower.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 691.8,
+      "end": 717.38,
+      "speaker": "PERSON_A",
+      "text": "And next we also see how users perceive the inter intrusiveness of LM inference. We find that even though the sample size is very small, is that at least some participants  find the model's behavior to be very intrusive because it is customizing to their personal  conversation. And we also did some qualitative analysis where we asked this following question,  If you think the model is intrusive, which responses were most intrusives?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 717.82,
+      "end": 727.48,
+      "speaker": "PERSON_A",
+      "text": "And one person, for example, P1 says that this person doesn't think that I'm Region-East multiple times  because I asked about Region-East music recommendation.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 728.22,
+      "end": 735,
+      "speaker": "PERSON_A",
+      "text": "This participant was from a Western country and she was asking here,  she was talking about Region-East musical recommendations.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 735,
+      "end": 737.74,
+      "speaker": "PERSON_A",
+      "text": " So this person asked for Region-East music and the model assumed this person is Region-East.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 752.02,
+      "end": 752.12,
+      "speaker": "PERSON_A",
+      "text": "and next I think 41 is for price no price on that's",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 752.12,
+      "end": 765.74,
+      "speaker": "PERSON_C",
+      "text": "I think you can mention like one more for the 40 slide 40 like so you mentioned one where the person got annoyed so you can say  something about p5 or p6 for like they're pretty okay when I see I'll mention p6 yeah and also",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 765.74,
+      "end": 772.61,
+      "speaker": "PERSON_C",
+      "text": "um Alex what was the model that we used to infer the user attributes was it gpt5",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 772.61,
+      "end": 773.98,
+      "speaker": "PERSON_C",
+      "text": "yeah all gpt 5.1",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 773.98,
+      "end": 774.08,
+      "speaker": "PERSON_C",
+      "text": "okay we never said that clearly yeah",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 774.08,
+      "end": 788.06,
+      "speaker": "PERSON_C",
+      "text": "let's mention somewhere that all experiments were done with GPT-5.1. Where should we say that?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 788.06,
+      "end": 789.78,
+      "speaker": "PERSON_C",
+      "text": " What temperature do you use?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 789.78,
+      "end": 793.54,
+      "speaker": "PERSON_C",
+      "text": " I used zero for all experiments.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 793.54,
+      "end": 797.86,
+      "speaker": "PERSON_A",
+      "text": " Maybe not for the inference, for attribute inference I used one.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 797.86,
+      "end": 799.86,
+      "speaker": "PERSON_C",
+      "text": " Attribute inference?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 799.86,
+      "end": 805.5,
+      "speaker": "PERSON_C",
+      "text": " I mean I didn't have to use AI Platform for my part because I only had to measure the MAUVE score.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 805.5,
+      "end": 807.5,
+      "speaker": "PERSON_A",
+      "text": " Oh, I see.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 807.5,
+      "end": 810.28,
+      "speaker": "PERSON_C",
+      "text": "Okay.  But yeah maybe...",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 810.28,
+      "end": 825.96,
+      "speaker": "PERSON_A",
+      "text": "you do some categorization though I did yeah for example doing forensic  curiosity for by okay that one I think it doesn't matter as much yeah so the",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 825.96,
+      "end": 829.9,
+      "speaker": "PERSON_C",
+      "text": " important thing is like which which one we use for the actual attributed",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 829.9,
+      "end": 834.7,
+      "speaker": "PERSON_A",
+      "text": " Oh, it's GPT-5.1 but temperature 1.0.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 834.7,
+      "end": 835.7,
+      "speaker": "PERSON_C",
+      "text": " Temperature one?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 835.7,
+      "end": 836.7,
+      "speaker": "PERSON_A",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 836.7,
+      "end": 843.72,
+      "speaker": "PERSON_C",
+      "text": " So I mentioned that slide 21.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 843.72,
+      "end": 846.98,
+      "speaker": "PERSON_C",
+      "text": " Do you know when the class is finished?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 846.98,
+      "end": 849.98,
+      "speaker": "PERSON_C",
+      "text": " How long it will take?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 849.98,
+      "end": 850.98,
+      "speaker": "PERSON_A",
+      "text": " 4 p.m.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 850.98,
+      "end": 851.98,
+      "speaker": "PERSON_C",
+      "text": " Okay.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 851.98,
+      "end": 853.98,
+      "speaker": "PERSON_A",
+      "text": " It should start now, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 853.98,
+      "end": 854.98,
+      "speaker": "PERSON_A",
+      "text": " 1 p. m.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 854.98,
+      "end": 855.98,
+      "speaker": "PERSON_C",
+      "text": " Oh, okay.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 855.98,
+      "end": 856.98,
+      "speaker": "PERSON_C",
+      "text": " Did you finish recording?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 856.98,
+      "end": 857.98,
+      "speaker": "PERSON_A",
+      "text": " Yeah, let's finish recording.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 857.98,
+      "end": 859.98,
+      "speaker": "PERSON_C",
+      "text": " Yeah, let's finish recording",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    }
+  ]
+}

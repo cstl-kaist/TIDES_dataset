@@ -1,0 +1,1284 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 1.54,
+      "speaker": "PERSON_B",
+      "text": "Hello.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 안녕하세요.",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 1.54,
+      "end": 4.36,
+      "speaker": "PERSON_B",
+      "text": "I'm Parker.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 저는 Parker입니다.",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 5.74,
+      "end": 7.24,
+      "speaker": "PERSON_C",
+      "text": "I'm Charlie.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "저는 Charlie입니다.",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 12.24,
+      "end": 14.74,
+      "speaker": "PERSON_B",
+      "text": "Should I share my screen?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 제가 화면 공유를 하는 게 나을까요?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 15,
+      "end": 18,
+      "speaker": "PERSON_C",
+      "text": "Yes, did you write the script, Parker?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "네, 대본 쓰셨나요? Parker는?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 18,
+      "end": 20,
+      "speaker": "PERSON_B",
+      "text": "Yes yes",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "네네",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 20.54,
+      "end": 25.22,
+      "speaker": "PERSON_C",
+      "text": "And I'll time it once with my phone.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그리고 제가 핸드폰으로 시간 한번 재볼게요.",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 25.58,
+      "end": 26.54,
+      "speaker": "PERSON_B",
+      "text": "Yes, that's fine.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 네, 좋습니다.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 30,
+      "end": 39.58,
+      "speaker": "PERSON_B",
+      "text": "Can you see clearly?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 잘 보이시나요?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 40.52,
+      "end": 41.42,
+      "speaker": "PERSON_C",
+      "text": "Yes yes, it's clear",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 네네 잘 보여요",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 41.42,
+      "end": 42.78,
+      "speaker": "PERSON_C",
+      "text": "Then shall we start right away?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 그럼 바로 할까요?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 43.26,
+      "end": 43.46,
+      "speaker": "PERSON_B",
+      "text": "Yes",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 네",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 43.46,
+      "end": 44.76,
+      "speaker": "PERSON_C",
+      "text": "I'll do it,",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 할게요",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 44.76,
+      "end": 46.64,
+      "speaker": "PERSON_C",
+      "text": "I'll time it too",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 저도 시간 잴게요",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 46.64,
+      "end": 48.26,
+      "speaker": "PERSON_C",
+      "text": "One, two, three",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 하나 둘 셋",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 48.26,
+      "end": 50.04,
+      "speaker": "PERSON_C",
+      "text": "Good morning, everyone.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "여러분, 안녕하세요.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 50.04,
+      "end": 58.4,
+      "speaker": "PERSON_C",
+      "text": "Our final project topic is “Draining concentration or Fueling creativity? The LLM effect on the university students.”",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "저희 기말 프로젝트 주제는 “집중력을 빼앗는가, 창의력을 북돋우는가? LLM이 학교 학생들에게 미치는 영향”입니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 60,
+      "end": 70.69,
+      "speaker": "PERSON_C",
+      "text": "I’m sure everyone here has had some experience using LLMs like Gemini or GPT while studying or working on tasks.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "여기 계신 모든 분들이 공부하거나 과제를 할 때 Gemini나 GPT 같은 LLM을 사용해 본 경험이 있으실 거라고 생각합니다.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 70.69,
+      "end": 79.0,
+      "speaker": "PERSON_C",
+      "text": "LLMs have truly become our intelligent knowledge work assistants in our everyday lives.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "LLM은 이제 우리 일상 속에서 진정한 지능형 지식 노동 도우미가 되었습니다.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 79,
+      "end": 85.09,
+      "speaker": "PERSON_C",
+      "text": "However, many of you may have had similar experiences while using LLMs.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "하지만 많은 분들이 LLM을 사용하면서 비슷한 경험을 해 보셨을 겁니다.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 85.09,
+      "end": 98.23,
+      "speaker": "PERSON_C",
+      "text": "We’ve all noticed that, as these tools assist us so well with tasks and explanations, there’s a growing sense that we’re becoming less capable ourselves.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "이러한 도구들이 과제와 설명을 너무 잘 도와주다 보니, 정작 우리 자신은 점점 무능해지고 있다는 느낌이 커지는 것을 다들 느껴 보셨을 것입니다.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 98.23,
+      "end": 109.64,
+      "speaker": "PERSON_C",
+      "text": "We may feel like our focus is decreasing and that we're relying too much on these tools, rather than accomplishing things on our own.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "우리 스스로 무언가를 해내기보다는, 집중력이 떨어지고 이런 도구들에 지나치게 의존하고 있다고 느낄 수 있습니다.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 109.64,
+      "end": 122.52,
+      "speaker": "PERSON_C",
+      "text": "So, despite the productivity gains, concerns remain about how LLMs influence core cognitive processes, and this is what we focused on in our research.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "그래서 생산성 향상에도 불구하고, LLM이 핵심 인지 과정에 어떤 영향을 미치는지에 대한 우려가 남아 있으며, 이것이 바로 저희가 연구에서 주목한 부분입니다.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 122.52,
+      "end": 126.68,
+      "speaker": "PERSON_C",
+      "text": "Our research gap and objective are as follows.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "저희 연구의 공백과 목표는 다음과 같습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 126.68,
+      "end": 139.8,
+      "speaker": "PERSON_C",
+      "text": "Most existing studies rely on self-reported surveys, but there’s a lack of empirical behavioral data on how LLMs actually alter the thinking process.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "기존 연구의 대부분은 자기보고식 설문에 의존하고 있어, LLM이 실제로 사고 과정을 어떻게 변화시키는지에 대한 실증적 행동 데이터가 부족합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 139.8,
+      "end": 149.8,
+      "speaker": "PERSON_C",
+      "text": "To measure the cognitive impact, we decided to combine subjective measures with objective metrics like CPT and AUT.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "인지적 영향을 측정하기 위해, 저희는 주관적 측정 지표와 CPT, AUT 같은 객관적 지표를 결합하기로 했습니다.",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 149.8,
+      "end": 163.8,
+      "speaker": "PERSON_C",
+      "text": "Additionally, we hypothesized that there might be domain-specific cognitive changes, so we included a domain that previous studies hadn’t considered.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "또한 영역별로 인지적 변화가 다를 수 있다는 가설을 세워, 기존 연구에서 다루지 않았던 영역을 포함했습니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 166,
+      "end": 170.75,
+      "speaker": "PERSON_B",
+      "text": "Now, let’s dive into the core of our study: the Research Hypotheses",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "이제 저희 연구의 핵심인 연구 가설로 들어가 보겠습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 170.75,
+      "end": 177.0,
+      "speaker": "PERSON_B",
+      "text": "We established two main hypotheses to examine the impact of LLMs on cognitive processes.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "저희는 LLM이 인지 과정에 미치는 영향을 살펴보기 위해 두 가지 주요 가설을 세웠습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 177.32,
+      "end": 180.08,
+      "speaker": "PERSON_B",
+      "text": "First is H1, the 'Main Effect.'",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "첫 번째는 H1, ‘주효과(Main Effect)’입니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 180.08,
+      "end": 186.08,
+      "speaker": "PERSON_B",
+      "text": "We hypothesized that using LLMs would decrease Concentration and Creativity.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "저희는 LLM을 사용하면 집중력과 창의력이 감소할 것이라고 가설을 세웠습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 186.08,
+      "end": 196.36,
+      "speaker": "PERSON_B",
+      "text": "This reflects the concern that higher reliance on tools reduces cognitive load, potentially leading to a decline in performance.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "이는 도구에 대한 의존도가 높아질수록 인지 부하가 줄어들어, 잠재적으로 수행 능력 저하로 이어질 수 있다는 우려를 반영한 것입니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 196.36,
+      "end": 200.16,
+      "speaker": "PERSON_B",
+      "text": "Second is H2, the 'Interaction Effect.'",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "두 번째는 H2, ‘상호작용 효과(Interaction Effect)’입니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 200.16,
+      "end": 214.84,
+      "speaker": "PERSON_B",
+      "text": "We predicted that this impact would be more pronounced in Open-ended domains, like Writing, where user subjectivity is crucial, compared to closed-ended domains like Math.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "저희는 이 영향이 수학처럼 정답이 정해진 영역보다, 사용자의 주관성이 중요한 글쓰기 같은 개방형 영역에서 더 두드러질 것이라고 예측했습니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 216.08,
+      "end": 226.58,
+      "speaker": "PERSON_B",
+      "text": "To test these hypotheses, we recruited 50 undergraduate and graduate students from the university through a campus community, as shown here.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "이 가설들을 검증하기 위해, 여기 보시는 것처럼 교내 커뮤니티를 통해 학교 학부생과 대학원생 50명을 모집했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 226.58,
+      "end": 234.36,
+      "speaker": "PERSON_B",
+      "text": "These photos show actual participants performing the tasks.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "이 사진들은 실제 참가자들이 과제를 수행하는 모습을 보여 줍니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 234.36,
+      "end": 239.8,
+      "speaker": "PERSON_B",
+      "text": "To ensure our results are reliable, we designed the experiment carefully.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "결과의 신뢰성을 확보하기 위해, 저희는 실험을 신중하게 설계했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 239.8,
+      "end": 244.98,
+      "speaker": "PERSON_B",
+      "text": "First, we applied a Between-Subjects Design to compare the Math and Writing groups.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "첫째, 수학 그룹과 글쓰기 그룹을 비교하기 위해 피험자 간 설계(Between-Subjects Design)를 적용했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 244.98,
+      "end": 256.54,
+      "speaker": "PERSON_B",
+      "text": "Second, we used a Within-Subjects Design where every participant experienced both 'With LLM' and 'Without LLM' conditions to minimize individual differences.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "둘째, 개인차를 최소화하기 위해 모든 참가자가 ‘LLM 사용’ 조건과 ‘LLM 미사용’ 조건을 모두 경험하는 피험자 내 설계(Within-Subjects Design)를 사용했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 256.54,
+      "end": 266.57,
+      "speaker": "PERSON_B",
+      "text": "Crucially, to prevent 'Order Effects' where the first task influences the second task, we strictly applied 'Counterbalancing.'",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "특히, 첫 번째 과제가 두 번째 과제에 영향을 미치는 ‘순서 효과(Order Effects)’를 방지하기 위해 ‘역균형화(Counterbalancing)’를 엄격하게 적용했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 266.57,
+      "end": 271.98,
+      "speaker": "PERSON_B",
+      "text": "We randomized the order of tasks and LLM usage for each participant.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "저희는 참가자마다 과제 순서와 LLM 사용 순서를 무작위로 배정했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 271.98,
+      "end": 280.08,
+      "speaker": "PERSON_B",
+      "text": "Before diving into the specific measures, let me give you a quick Overview of the experiment flow.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "구체적인 측정 방법으로 들어가기 전에, 실험 흐름을 간단히 개괄해 드리겠습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 280.08,
+      "end": 283.88,
+      "speaker": "PERSON_B",
+      "text": "The experiment consists of five stages",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "실험은 다섯 단계로 구성됩니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 283.88,
+      "end": 288.08,
+      "speaker": "PERSON_B",
+      "text": "It starts with a Baseline Test to measure the initial state.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "먼저 초기 상태를 측정하는 기준선 검사(Baseline Test)로 시작합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 288.08,
+      "end": 293.24,
+      "speaker": "PERSON_B",
+      "text": "Then, participants proceed to Session A for the first task.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그다음 참가자들은 첫 번째 과제를 위해 세션 A로 진행합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 293.24,
+      "end": 298.78,
+      "speaker": "PERSON_B",
+      "text": "Immediately after, a Mid Test captures any immediate cognitive changes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그 직후, 중간 검사(Mid Test)로 즉각적인 인지 변화를 포착합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 298.78,
+      "end": 302.74,
+      "speaker": "PERSON_B",
+      "text": "After then, they switch conditions for Session B.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "그 후에는 세션 B를 위해 조건을 전환합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 302.74,
+      "end": 306.22,
+      "speaker": "PERSON_B",
+      "text": "And finally, it concludes with a Post Test.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그리고 마지막으로 사후 검사(Post Test)로 마무리합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 306.22,
+      "end": 313.22,
+      "speaker": "PERSON_B",
+      "text": "This structure allowed us to precisely track cognitive changes before, during, and after the tasks.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "이러한 구조 덕분에 과제 전, 중, 후의 인지 변화를 정밀하게 추적할 수 있었습니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 313.22,
+      "end": 318.82,
+      "speaker": "PERSON_B",
+      "text": "Now, let's look at our Measurement Strategy.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "이제 저희의 측정 전략을 살펴보겠습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 318.82,
+      "end": 322.22,
+      "speaker": "PERSON_B",
+      "text": "We collected both subjective and objective data.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "저희는 주관적 데이터와 객관적 데이터를 모두 수집했습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 322.22,
+      "end": 324.42,
+      "speaker": "PERSON_B",
+      "text": "First, for Subjective Measures.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "먼저, 주관적 측정입니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 325.42,
+      "end": 329.66,
+      "speaker": "PERSON_B",
+      "text": "We used a survey based on a '7-point Likert scale.'",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "저희는 ‘7점 리커트 척도(7-point Likert scale)’를 기반으로 한 설문을 사용했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 330.2,
+      "end": 340.24,
+      "speaker": "PERSON_B",
+      "text": "This allowed participants to quantitatively rate their perceived 'Mental Effort,' 'Focus,' ‘Creativity,’ and 'Satisfaction' during the tasks.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "이를 통해 참가자들은 과제 중 느낀 ‘정신적 노력’, ‘집중’, ‘창의성’, ‘만족도’를 정량적으로 평가할 수 있었습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 341.08,
+      "end": 356,
+      "speaker": "PERSON_B",
+      "text": "Next, for Objective Measurement. For Creativity, we used the AUT is that Alternative Uses Test to measure the fluency and originality of ideas.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "다음으로, 객관적 측정입니다. 창의성에 대해서는, 아이디어의 유창성과 독창성을 측정하기 위해 AUT, 즉 대안 용도 검사(Alternative Uses Test)를 사용했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 356.82,
+      "end": 363.85,
+      "speaker": "PERSON_B",
+      "text": "For Concentration, we utilized the CPT is the Continuous Performance Test.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "집중력에 대해서는, CPT, 즉 지속 수행 검사(Continuous Performance Test)를 활용했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 363.85,
+      "end": 374.86,
+      "speaker": "PERSON_B",
+      "text": "By tracking reaction time and error rates for specific targets, we could capture even momentary lapses in attention.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "특정 표적에 대한 반응 시간과 오류율을 추적함으로써, 순간적인 주의력 저하까지도 포착할 수 있었습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 374.86,
+      "end": 378.88,
+      "speaker": "PERSON_B",
+      "text": "We also put significant effort into Task Design.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "저희는 과제 설계에도 상당한 공을 들였습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 378.88,
+      "end": 386.3,
+      "speaker": "PERSON_B",
+      "text": "To ensure that simply copying from the LLM wouldn't work, we implemented 'Contextual Barriers.'",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "단순히 LLM의 답을 그대로 복사하는 것이 통하지 않도록, ‘맥락적 장벽(Contextual Barriers)’을 도입했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 386.3,
+      "end": 390.74,
+      "speaker": "PERSON_B",
+      "text": "This means the tasks required a 'Human-in-the-loop' approach.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "이는 과제가 ‘인간 개입(Human-in-the-loop)’ 방식을 필요로 했다는 뜻입니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 390.74,
+      "end": 400.82,
+      "speaker": "PERSON_B",
+      "text": "For example, the Writing task required creating content based on personal memories, such as specific building names or course history.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "예를 들어, 글쓰기 과제는 특정 건물 이름이나 수강 이력처럼 개인적인 기억을 바탕으로 내용을 만들어야 했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 400.82,
+      "end": 415.2,
+      "speaker": "PERSON_B",
+      "text": "The Math task involved Strategic Modeling Problems where participants had to actively define variables—like 'gender ratio' or 'leave-of-absence rates'",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "수학 과제는 참가자가 ‘성비’나 ‘휴학률’ 같은 변수를 능동적으로 정의해야 하는 전략적 모델링 문제를 포함했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 415.2,
+      "end": 423.24,
+      "speaker": "PERSON_B",
+      "text": "This forced users to critically think and verify the AI's output.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "이는 사용자가 비판적으로 사고하고 AI의 결과물을 검증하도록 만들었습니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 423.24,
+      "end": 428.7,
+      "speaker": "PERSON_B",
+      "text": "Finally, let's walk through the actual procedure with this simulation video.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "마지막으로, 이 시뮬레이션 영상을 통해 실제 절차를 살펴보겠습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 430.7,
+      "end": 438.7,
+      "speaker": "PERSON_B",
+      "text": "First, before beginning any tasks, participants sign an 'Informed Consent Form' to agree to the experiment's terms.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "먼저, 과제를 시작하기 전에 참가자들은 실험 조건에 동의하기 위해 ‘연구 참여 동의서(Informed Consent Form)’에 서명합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 439.7,
+      "end": 442.38,
+      "speaker": "PERSON_B",
+      "text": "And then, once agreed, they received..",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그리고 동의가 이루어지면, 참가자들은 자료를 받고…",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 442.38,
+      "end": 444.7,
+      "speaker": "PERSON_B",
+      "text": "they input the their information.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "자신의 정보를 입력합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 446.7,
+      "end": 450.7,
+      "speaker": "PERSON_B",
+      "text": "And then, they receive a brief orientation.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그다음, 간단한 오리엔테이션을 받습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 453,
+      "end": 459,
+      "speaker": "PERSON_B",
+      "text": "Then, they proceed to the Baseline Test to measure their initial concentration and creativity levels.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그 후, 초기 집중력과 창의력 수준을 측정하기 위해 기준선 검사(Baseline Test)로 진행합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 459.88,
+      "end": 465.3,
+      "speaker": "PERSON_B",
+      "text": "So, this is the creativity test, and then concentration test",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "보시는 것처럼, 이것이 창의력 검사이고, 그다음이 집중력 검사입니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 465.3,
+      "end": 474.8,
+      "speaker": "PERSON_B",
+      "text": "Then, they enter Session A, performing a 5-minute task.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그다음, 참가자들은 세션 A에 들어가 5분짜리 과제를 수행합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 474.8,
+      "end": 478.4,
+      "speaker": "PERSON_B",
+      "text": "As you can see, this session uses the LLM here.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "보시다시피, 이 세션에서는 여기서 LLM을 사용합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 478.4,
+      "end": 495.26,
+      "speaker": "PERSON_B",
+      "text": "Immediately after the task, they take the Mid Test.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "과제 직후, 참가자들은 중간 검사(Mid Test)를 받습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 495.26,
+      "end": 508.38,
+      "speaker": "PERSON_B",
+      "text": "This measures the cognitive resources consumed during the task and their immediate brain state.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "이는 과제 중 소모된 인지 자원과 직후의 뇌 상태를 측정합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 508.38,
+      "end": 511.17,
+      "speaker": "PERSON_B",
+      "text": "After then, they switch conditions for Session B,",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "그 후, 참가자들은 세션 B를 위해 조건을 전환하며,",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 511.17,
+      "end": 512.94,
+      "speaker": "PERSON_B",
+      "text": "this session can’t use the LLM.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "이 세션에서는 LLM을 사용할 수 없습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 522.22,
+      "end": 524.59,
+      "speaker": "PERSON_B",
+      "text": "And finally complete the Post Test.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그리고 마지막으로 사후 검사(Post Test)를 완료합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 524.59,
+      "end": 530.54,
+      "speaker": "PERSON_B",
+      "text": "As mentioned earlier, all conditions were fully counterbalanced to ensure data validity.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "앞서 말씀드린 것처럼, 데이터의 타당성을 확보하기 위해 모든 조건은 완전히 역균형화되었습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 533,
+      "end": 537.27,
+      "speaker": "PERSON_C",
+      "text": "Now, let's move on to the results of our study.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "이제 저희 연구 결과로 넘어가 보겠습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 537.27,
+      "end": 544.0,
+      "speaker": "PERSON_C",
+      "text": "We used Mixed ANOVA to analyze both the objective and subjective measures.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "저희는 객관적 측정과 주관적 측정을 모두 분석하기 위해 혼합 분산분석(Mixed ANOVA)을 사용했습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 544.62,
+      "end": 555.74,
+      "speaker": "PERSON_C",
+      "text": "First, for the objective measures, we found that LLM usage had no significant impact on creativity and concentration.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "먼저, 객관적 측정에서는 LLM 사용이 창의력과 집중력에 유의미한 영향을 미치지 않는다는 것을 발견했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 555.74,
+      "end": 559.16,
+      "speaker": "PERSON_C",
+      "text": "However, in line with prior studies, the subjective measures revealed that LLM usage did have an effect on cognitive effort, focus, and idea fluency.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "하지만 선행 연구들과 마찬가지로, 주관적 측정에서는 LLM 사용이 인지적 노력, 집중, 아이디어 유창성에 영향을 미친 것으로 나타났습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 559.16,
+      "end": 568.66,
+      "speaker": "PERSON_C",
+      "text": "The subjective measures revealed that LLM usage did have effects on cognitive effort, focus, and idea fluency.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "주관적 측정에서는 LLM 사용이 인지적 노력, 집중, 아이디어 유창성에 영향을 미친 것으로 나타났습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 569.42,
+      "end": 580.78,
+      "speaker": "PERSON_C",
+      "text": " We also checked if the type of task matters comparing math vs writing but found no significant interaction.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "저희는 또한 수학과 글쓰기를 비교하여 과제 유형이 영향을 미치는지도 확인했지만, 유의미한 상호작용은 발견하지 못했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 580.78,
+      "end": 595.78,
+      "speaker": "PERSON_C",
+      "text": "This led us to reject Hypothesis 2, concluding that the feeling of reduced cognitive load is a consistent effect across different domains.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "이로 인해 저희는 가설 2를 기각하게 되었으며, 인지 부하가 줄었다는 느낌은 여러 영역에 걸쳐 일관되게 나타나는 효과라고 결론지었습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 600,
+      "end": 614.24,
+      "speaker": "PERSON_C",
+      "text": "Based on these results, we observed that while participants subjectively felt a reduced cognitive load, the objective performance measures did not decline at all.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "이러한 결과를 바탕으로, 참가자들은 주관적으로는 인지 부하가 줄었다고 느꼈지만, 객관적인 수행 지표는 전혀 떨어지지 않았다는 것을 관찰했습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 614.24,
+      "end": 621.92,
+      "speaker": "PERSON_C",
+      "text": "We analyzed why this phenomenon occurred from three perspectives.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "저희는 이 현상이 왜 발생했는지 세 가지 관점에서 분석했습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 621.92,
+      "end": 625.7,
+      "speaker": "PERSON_C",
+      "text": "First, the illusion of passivity.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "첫째, 수동성의 착각입니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 625.78,
+      "end": 631.78,
+      "speaker": "PERSON_C",
+      "text": "This can be considered a form of metacognitive error.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": "이것은 일종의 메타인지 오류로 볼 수 있습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 631.78,
+      "end": 643.78,
+      "speaker": "PERSON_C",
+      "text": "Due to the overwhelming convenience of the tool, users tended to underestimate their own contribution, even though they were actively involved in the task.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "도구의 압도적인 편리함 때문에, 사용자들은 실제로는 과제에 적극적으로 참여했음에도 자신의 기여를 과소평가하는 경향이 있었습니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 643.78,
+      "end": 647.78,
+      "speaker": "PERSON_C",
+      "text": "Next, from generation to verification.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "다음으로, 생성에서 검증으로의 전환입니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 647.78,
+      "end": 654.78,
+      "speaker": "PERSON_C",
+      "text": "Although cognitive load felt reduced, the brain did not stop working.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "인지 부하는 줄어든 것처럼 느껴졌지만, 뇌는 작동을 멈추지 않았습니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 654.78,
+      "end": 668.78,
+      "speaker": "PERSON_C",
+      "text": "The role of the brain shifted from the stage of generation (creating something out of nothing) to the stage of verification (checking and integrating results) made by AI.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": "뇌의 역할이 (무에서 무언가를 만들어 내는) 생성 단계에서, AI가 만든 결과를 (확인하고 통합하는) 검증 단계로 옮겨 간 것입니다.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 668.78,
+      "end": 678.18,
+      "speaker": "PERSON_C",
+      "text": "Essentially, the type of cognitive activity changed, but it did not stop.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": "본질적으로, 인지 활동의 유형이 바뀌었을 뿐 멈춘 것은 아니었습니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 678.18,
+      "end": 690.78,
+      "speaker": "PERSON_C",
+      "text": "Lastly, from a transaction cost perspective. The short 5-minute time constraint in the experimental setup created tension for the users.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "마지막으로, 거래 비용의 관점입니다. 실험 설계상의 짧은 5분 시간 제약이 사용자들에게 긴장감을 조성했습니다.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 690.78,
+      "end": 709.78,
+      "speaker": "PERSON_C",
+      "text": "This need to complete the prompting and editing within that short time frame paradoxically led to sustained high concentration, which contributed to stable performance.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "이처럼 짧은 시간 안에 프롬프트 작성과 편집을 끝내야 한다는 필요성이, 역설적으로 높은 집중을 유지하게 만들어 안정적인 수행에 기여했습니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 715,
+      "end": 720.04,
+      "speaker": "PERSON_C",
+      "text": "We often worry that using AI tools will make humans stop thinking.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "우리는 흔히 AI 도구를 사용하면 인간이 생각을 멈추게 될 것이라고 걱정합니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 720.04,
+      "end": 727.0,
+      "speaker": "PERSON_C",
+      "text": "However, our research suggests that our thinking hasn’t diminished, but has simply shifted.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "하지만 저희 연구는 우리의 사고가 줄어든 것이 아니라 단지 옮겨 갔을 뿐임을 시사합니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 727.78,
+      "end": 741.08,
+      "speaker": "PERSON_C",
+      "text": "First, our experimental data proves that, contrary to our concerns, the total cognitive ability has not decreased, and objective performance remained stable.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "첫째, 저희 실험 데이터는 우려와 달리 전체 인지 능력이 감소하지 않았고 객관적 수행이 안정적으로 유지되었음을 입증합니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 741.08,
+      "end": 748.92,
+      "speaker": "PERSON_C",
+      "text": "Furthermore, LLMs don’t eliminate our thinking but instead lead us to think differently.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": "더 나아가, LLM은 우리의 사고를 없애는 것이 아니라 오히려 다르게 사고하도록 이끕니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 748.92,
+      "end": 762.94,
+      "speaker": "PERSON_C",
+      "text": "Instead of just creating something from scratch, the focus has shifted to verifying and judging those creations, which requires higher-level cognitive engagement .",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": "무언가를 처음부터 만들어 내는 대신, 그 창작물을 검증하고 판단하는 쪽으로 초점이 옮겨 갔으며, 이는 더 높은 수준의 인지적 관여를 요구합니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 762.94,
+      "end": 772.72,
+      "speaker": "PERSON_C",
+      "text": "Ultimately, even when using these tools, humans remain the ones in control of the context and outcomes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "궁극적으로, 이러한 도구를 사용할 때조차도 맥락과 결과를 통제하는 주체는 여전히 인간입니다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 777.38,
+      "end": 790.24,
+      "speaker": "PERSON_C",
+      "text": "Finally, regarding limitations and future work. This study was conducted with 49 students from the university, who inherently have high learning capabilities.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "마지막으로, 한계점과 향후 연구에 관한 것입니다. 이 연구는 본질적으로 높은 학습 능력을 가진 학교 학생 49명을 대상으로 진행되었습니다.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 790.24,
+      "end": 797.8,
+      "speaker": "PERSON_C",
+      "text": "Therefore, there may be bias in the control ability of the tools among these participants.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "따라서 이 참가자들 사이에서는 도구를 통제하는 능력에 편향이 있을 수 있습니다.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 797.8,
+      "end": 807.32,
+      "speaker": "PERSON_C",
+      "text": "Going forward, it will be necessary to extend the research to a broader user group to improve generalizability.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "앞으로는 일반화 가능성을 높이기 위해 더 폭넓은 사용자 집단으로 연구를 확장할 필요가 있습니다.",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 807.32,
+      "end": 820.32,
+      "speaker": "PERSON_C",
+      "text": "Also, the 5-minute time frame in the experiment was relatively short and may not have been enough to induce cognitive fatigue.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "또한 실험에서의 5분이라는 시간은 비교적 짧아서 인지적 피로를 유발하기에는 충분하지 않았을 수 있습니다.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 820.32,
+      "end": 838.32,
+      "speaker": "PERSON_C",
+      "text": "To clarify whether the measured \"low cognitive load\" was due to the convenience of the tool or simply the time constraint, future work should involve higher-load tasks with a longer duration.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "측정된 ‘낮은 인지 부하’가 도구의 편리함 때문인지 아니면 단순히 시간 제약 때문인지를 명확히 하기 위해, 향후 연구에서는 더 긴 시간 동안 더 높은 부하의 과제를 다룰 필요가 있습니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 838.32,
+      "end": 845.32,
+      "speaker": "PERSON_C",
+      "text": "Lastly, for the deep critique, sufficient time is essential.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "마지막으로, 깊이 있는 비판적 사고를 위해서는 충분한 시간이 필수적입니다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 845.32,
+      "end": 861.94,
+      "speaker": "PERSON_C",
+      "text": "Moving beyond the controlled laboratory environment, our next goal will be to secure ecological validity by studying how people use these tools in real-life, autonomous settings.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "통제된 실험실 환경을 넘어, 저희의 다음 목표는 사람들이 실제 생활 속 자율적인 환경에서 이러한 도구를 어떻게 사용하는지 연구하여 생태학적 타당성을 확보하는 것입니다.",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 864.68,
+      "end": 867.31,
+      "speaker": "PERSON_C",
+      "text": "This is the end of the presentation.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "이상으로 발표를 마치겠습니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 867.31,
+      "end": 868.04,
+      "speaker": "PERSON_C",
+      "text": "Thank you.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": "감사합니다.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 869,
+      "end": 876,
+      "speaker": "PERSON_C",
+      "text": "It comes out to 13 minutes 42 seconds.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "하면 13분 42초 나와요.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 876.86,
+      "end": 879.63,
+      "speaker": "PERSON_B",
+      "text": "But it should be fine, right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "근데 뭐 괜찮을 것 같은데요?",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 879.63,
+      "end": 883.45,
+      "speaker": "PERSON_B",
+      "text": "Just reading the script now, actually...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 지금 대본 읽기만 해가지고 사실...",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 883.45,
+      "end": 889.08,
+      "speaker": "PERSON_B",
+      "text": "if I memorize it, it might go slower, so it should be okay.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 좀 외워서 하면 좀 더 느려지니까 괜찮을 거 같아요.",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 889.08,
+      "end": 894.18,
+      "speaker": "PERSON_C",
+      "text": "The timing is good, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "시간도 좋은데요?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 894.18,
+      "end": 898.88,
+      "speaker": "PERSON_C",
+      "text": "Just prepare Q&A and go?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " Q&A만 좀 준비하고 가면?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 898.88,
+      "end": 900.88,
+      "speaker": "PERSON_B",
+      "text": "Yes, just Q&A.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "네, Q&A만 좀.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 900.88,
+      "end": 915.62,
+      "speaker": "PERSON_C",
+      "text": "Last time I listened, I didn't hear much then either, I asked about role distribution, and things like limitations, stuff like that.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 저번에 들어보니까, 저번에도 많이 못 들었긴 했는데, 역할 분배 같은 거 물어보고, 막 한계점 같은 거 물어보고 그랬었어요.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 915.62,
+      "end": 915.96,
+      "speaker": "PERSON_B",
+      "text": "Yes.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아요.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 915.96,
+      "end": 916.29,
+      "speaker": "PERSON_B",
+      "text": "Yes.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아요.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 916.29,
+      "end": 925.84,
+      "speaker": "PERSON_B",
+      "text": "Most of the questions were about the experimental process, and there weren't really any that seemed too difficult.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 대부분 실험 과정 이런 거 물어보고 그렇게 막 어렵겠다 싶은 질문 없긴 했는데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 925.84,
+      "end": 926.13,
+      "speaker": "PERSON_C",
+      "text": "Yes.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "맞아요.",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 926.13,
+      "end": 932.62,
+      "speaker": "PERSON_C",
+      "text": "You explained our experimental process so well that it probably won't come up much anyway.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 저희 실험과정을 너무 잘 설명해주셔서 거기서는 사실 별로 안 들어올것 같기도 하고",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 932.62,
+      "end": 938.3,
+      "speaker": "PERSON_C",
+      "text": "Since the limitations are clear, that might be something that comes up.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "리미테이션이 명확하다 보니까 거기서 좀 나올 것 같아요",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 938.3,
+      "end": 945.220717,
+      "speaker": "PERSON_C",
+      "text": "That sounds good.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "좋은 것 같습니다",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 945.220717,
+      "end": 946,
+      "speaker": "PERSON_B",
+      "text": "Yes, that's good.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "네 좋습니다",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 946.56,
+      "end": 951.36,
+      "speaker": "PERSON_B",
+      "text": "First, we'll stop the recording here and do it up to this point, okay.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 일단 녹화는 녹음 여기까지만 하고 할게요",
+      "qwen_utterance_type": "Structuring"
+    }
+  ]
+}

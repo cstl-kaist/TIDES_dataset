@@ -1,0 +1,2214 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 25.24,
+      "speaker": "PERSON_C",
+      "text": "I'm recording it, and I made a short meeting note for October 12th.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " 녹화하고 있어 그 회의록에 10월 12일자 짧은 회의를 만들어 놨어"
+    },
+    {
+      "start": 25.24,
+      "end": 59.66,
+      "speaker": "PERSON_B",
+      "text": "So right now, we're just deciding on the topic, right?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human",
+      "korean_text": " 오늘 지금 하는 게  일단 주제를 정하는거죠?"
+    },
+    {
+      "start": 62.38,
+      "end": 65.82,
+      "speaker": "PERSON_C",
+      "text": "Yeah, we're just setting the topic.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": "네네, 주제를 정하는 거예요"
+    },
+    {
+      "start": 67.26,
+      "end": 74.88,
+      "speaker": "PERSON_A",
+      "text": "So, we'll meet again on Monday to work on this? Since we need to prepare the project sales pitch.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human",
+      "korean_text": "주제를 정하고 월요일에 저희 한 번 더 만날 건가요? 프로젝트 세일즈 피치 이거 준비하려면"
+    },
+    {
+      "start": 76.66,
+      "end": 78.52,
+      "speaker": "PERSON_B",
+      "text": "Looks like we're meeting again on Monday.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": "월요일날 또 만나는 것 같은데"
+    },
+    {
+      "start": 84.74,
+      "end": 92.53,
+      "speaker": "PERSON_A",
+      "text": "Let's just decide on the topic today, get the basic structure sorted out, and then we can work on it together on Monday.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human",
+      "korean_text": " 일단 오늘 주제만 정하고 그 다음에 뼈대만 잡아 놓고  월요일 날 작업할 수 있도록 하면 좋을 것 같아요"
+    },
+    {
+      "start": 92.53,
+      "end": 93.64,
+      "speaker": "PERSON_A",
+      "text": "That should work.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면 될 것 같습니다",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 93.64,
+      "end": 96.56,
+      "speaker": "PERSON_A",
+      "text": "Sorry we're behind schedule—I know it's late.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": "  일단 타이밍을 놓쳤는데 늦어서 죄송합니다",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 96.56,
+      "end": 100.16,
+      "speaker": "PERSON_C",
+      "text": "It's fine.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human",
+      "korean_text": " 괜찮아요"
+    },
+    {
+      "start": 100.16,
+      "end": 125.02,
+      "speaker": "PERSON_A",
+      "text": "I was out all day, so I think it'd be better if we looked at the professor's feedback and decided on a project that's a bit more practical.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "하루 종일 어디 갔다 오는 일정이 있어서.. 교수님 피드백 보고 어떤 프로젝트를 할지  좀 실용적으로 정해보면 좋을 것 같은데",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 125.02,
+      "end": 129.32,
+      "speaker": "PERSON_A",
+      "text": "So, our first idea is...",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 일단 저희 아이디어 1번이..",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 129.32,
+      "end": 135.22,
+      "speaker": "PERSON_A",
+      "text": "should I go ahead and explain it?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 말을 놔야 되나?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 136.96,
+      "end": 138.38,
+      "speaker": "PERSON_B",
+      "text": "Take it easy, take it easy.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human",
+      "korean_text": " 편하게 편하게"
+    },
+    {
+      "start": 138.38,
+      "end": 150.6,
+      "speaker": "PERSON_A",
+      "text": "Okay, so idea #1 was the one we discussed before—automatically optimizing the hyperparameters of an AI deep neural network using GA.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 일단 1번이 저번에 얘기했던 AI 딥뉴럴 네트워크의 하이퍼 파리미터를 자동적으로 GA를 통해서 최적화를 해보자는 아이디어였는데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 150.6,
+      "end": 161.89,
+      "speaker": "PERSON_A",
+      "text": "From what the professor said, he seemed positively inclined toward the idea itself, but raised concerns about feasibility.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human",
+      "korean_text": "  교수님이 말씀하신 걸로는 아이디어 자체는 긍정적으로 평가하시는 것 같은데 일단 실행 가능성에 있어서 조금.."
+    },
+    {
+      "start": 161.89,
+      "end": 168.64,
+      "speaker": "PERSON_A",
+      "text": "Basically, for each GA generation, you'd have to train the AI separately.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 매 인스턴스  GA의 제너레이션마다 각각 AI를 훈련을 시켜야 되고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 168.64,
+      "end": 180.58,
+      "speaker": "PERSON_A",
+      "text": "And since the population size is 50, that means you'd essentially have to train 50 different deep neural networks per generation.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human",
+      "korean_text": "  그다음에 그걸 훈련를 시키는 게 아니라 퍼퓰레이션이 50개다 그러면은 한 제네레이션에서  어떻게 보면 50개의 딥뉴럴 네트워크를 다 학습시켜야 되니까"
+    },
+    {
+      "start": 180.58,
+      "end": 188.82,
+      "speaker": "PERSON_A",
+      "text": "That part, he pointed out, would make it quite computationally expensive and impractical.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human",
+      "korean_text": "  그 부분이 있어서 좀 약간 컴퓨팅적으로  좀 많이 불리할 것 같다는 의견을 주신 것 같고"
+    },
+    {
+      "start": 188.82,
+      "end": 192.32,
+      "speaker": "PERSON_B",
+      "text": "It's expensive.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그게 비싸다",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 192.32,
+      "end": 209.48,
+      "speaker": "PERSON_A",
+      "text": "In the end, training AR is a deep learning, Morgan, if you’ve tried the deep learning assignment, you’d know that training just one model took about 3 hours, so one training run would be around 30 to 40 minutes?",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human",
+      "korean_text": " 결국에는 어쨌든 AR을 학습시키는 게 딥러개 과제 Morgan이 해봤으면 알겠지만  거의 모델 하나 학습 시키는데  전체 모델도 3시간씩 걸렸으니까 한 학습은 한 30-40분?"
+    },
+    {
+      "start": 209.48,
+      "end": 217.5,
+      "speaker": "PERSON_B",
+      "text": "It really takes forever—just for this project alone, it's been taking ages, probably because my computer's not that good.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " 진짜 개오래 걸리고  사실 이번 과제만 해도  이 GA도 내 컴퓨터가 구려서 그런가 한참 걸리던데"
+    },
+    {
+      "start": 217.5,
+      "end": 220.82,
+      "speaker": "PERSON_B",
+      "text": "Even just running one iteration takes a long time.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " 한번 돌리는데"
+    },
+    {
+      "start": 220.82,
+      "end": 222,
+      "speaker": "PERSON_A",
+      "text": "So, what’s the status of GA right now?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " GA 어떤 지금"
+    },
+    {
+      "start": 222,
+      "end": 223.12,
+      "speaker": "PERSON_B",
+      "text": "Two combined, then.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "두개 합치면은",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 223.12,
+      "end": 224.88,
+      "speaker": "PERSON_A",
+      "text": "Project 2?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 프로젝트2?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 224.88,
+      "end": 226.52,
+      "speaker": "PERSON_B",
+      "text": "Yeah, Project 2.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "응 프로젝트2",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 226.52,
+      "end": 233.62,
+      "speaker": "PERSON_A",
+      "text": "Oh, with single GA it just comes out quickly, but with multi GA, it gets really slow.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " 아 그거 싱글 GA까지 버티는데  멀티 GA 가니까 좀 제너레이션 하나 들어가는데  좀 엄청 느리게"
+    },
+    {
+      "start": 233.62,
+      "end": 241.04,
+      "speaker": "PERSON_B",
+      "text": "So with single GA, it's just quick, fast, smooth—like, bam, bam, done. But with multi-GA, it's like, wow, it takes forever.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": "그니깐 싱글 GA는 뭐 그냥 빠딱빠딱 나오는데  와 멀티 GA는 진짜 한참돌리던데"
+    },
+    {
+      "start": 241.04,
+      "end": 248.98,
+      "speaker": "PERSON_A",
+      "text": "Yeah, I tried it out and was actually shocked—right now I'm at the stage where I'm really wondering how to optimize this.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 어 그거 해보고 좀 깜짝 놀래가지고  아 지금 이거 어떻게 최적화를 해야 되나 고민을 하고 있는 단계이긴 한데",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 248.98,
+      "end": 262.32,
+      "speaker": "PERSON_B",
+      "text": "But actually, if we stick to that traditional flow, there's no way around it—just calculating the rank alone is already O(MN squared), right?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 이거는 사실 그 전통 플로우를 따르면은  어쩔 수 없이 애초에 복잡도가 랭크 계산하는 것만 해도  O MN 제곱이었나?",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 262.32,
+      "end": 264.04,
+      "speaker": "PERSON_C",
+      "text": "O M N squared",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " O M N 제곰",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 264.04,
+      "end": 267.24,
+      "speaker": "PERSON_B",
+      "text": "It's basically just going to be huge from the start.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 애초엔 그냥 개 큰 거 같은데",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 267.24,
+      "end": 272.12,
+      "speaker": "PERSON_A",
+      "text": "Even if we just collect all the features from the start, we still have to compare all of them for fitness.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "애초에 모든 피처를 다 얻어둬도 피트니스를 다 비교해봐야 되고",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 272.12,
+      "end": 276.48,
+      "speaker": "PERSON_B",
+      "text": "But there are so many types of features, and we'd need a fairly high population too.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " 근데 Feature도 종류 개많아가지고  포퓰레이션도 꽤 높아야 되고"
+    },
+    {
+      "start": 276.48,
+      "end": 282.66,
+      "speaker": "PERSON_A",
+      "text": "Then, even if we assume the population is just 100, multiplying that by two gives us 100 times 100—so 10,000.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그 다음에 포퓰레이선도 지금 뭐 100개라고 한다고 해도  100개에 두 번 곱하면 만이고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 282.66,
+      "end": 283.98,
+      "speaker": "PERSON_B",
+      "text": "Right, then it’s ten thousand.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " 그치 그럼 만인데"
+    },
+    {
+      "start": 283.98,
+      "end": 296.64,
+      "speaker": "PERSON_A",
+      "text": "And if we assume it takes 30 minutes to train AI once, and we have to train 100 of them, that’s already like 500 hours just by simple math.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 또 AI 한번 학습시키는데 30분이라고 가정하고  100개를 30분 훈련 시켜야 되니까  거의 단순 계산만 해도 한 500시간 정도?",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 296.64,
+      "end": 302.56,
+      "speaker": "PERSON_A",
+      "text": "We get one generation in, and it’s taking nearly 50 to 500 hours.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "  한 제너리즘 들어왔는데 거의 50시간 500시간이 걸리니까",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 302.56,
+      "end": 313.94,
+      "speaker": "PERSON_B",
+      "text": "The idea itself is really great, but when I think about actually running it in reality, I kinda feel like I want to commit suicide.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "아이디어 1 주제 자체는 너무 좋은데 현실적으로 돌리는 걸 생각해 보니 살짝 자살 마려울 것 같기도",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 313.94,
+      "end": 320.15,
+      "speaker": "PERSON_A",
+      "text": "It was really fast for the first deep learning task, wasn't it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": "딥러개 첫 번째 과제가 되게 빨랐잖아"
+    },
+    {
+      "start": 320.15,
+      "end": 322.42,
+      "speaker": "PERSON_A",
+      "text": "Like training on MNIST.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " MNIST 그거 학습시키기"
+    },
+    {
+      "start": 322.42,
+      "end": 323.36,
+      "speaker": "PERSON_B",
+      "text": "Oh, right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": " 아 맞아요"
+    },
+    {
+      "start": 323.36,
+      "end": 329.61,
+      "speaker": "PERSON_A",
+      "text": "It seems like we might just need to show a POC using a really simple model, right?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그런 굉장히 단순한 모델에서의 POC만 보여야 할 것 같다?  아, 그냥 하게 된다면?  그러니까 엄청 이미지 클래시피케이션이 너무 길고",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 329.61,
+      "end": 339.9,
+      "speaker": "PERSON_A",
+      "text": "Like, if we just go ahead and do it—something basic, like turning grayscale digits into a simple classification task, similar to MNIST.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  길으니까 그레이스케일로 된 디젯을 해가지고 뭐 한 MNIST처럼",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 339.9,
+      "end": 342.92,
+      "speaker": "PERSON_B",
+      "text": "So he said in Slack.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": "그래서 슬렉에 써주셨던데"
+    },
+    {
+      "start": 342.92,
+      "end": 366.66,
+      "speaker": "PERSON_A",
+      "text": "Oh, so for a small-scale setup, and since grayscale is somewhat different, there seems to be some negative feedback on that point.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human",
+      "korean_text": " 어 소규모에  또 이제 그레이스케일이랑 그것이 좀 다르니까  그 부분에서 좀 부정적인 의견 있으신 것 같다"
+    },
+    {
+      "start": 369.16,
+      "end": 372.31,
+      "speaker": "PERSON_B",
+      "text": "Consequently, I think it makes sense. If, definitely, we combine them,",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 최종적으로 맞는 말인 것 같기도 해요  이게 확실히 두 개가 합쳐지면",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 372.31,
+      "end": 377.66,
+      "speaker": "PERSON_B",
+      "text": "for running once, I think it takes really long time.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 한 번 돌려야 하는데  나 진짜 한참 걸릴 거 같아",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 377.66,
+      "end": 382.96,
+      "speaker": "PERSON_A",
+      "text": "I didn’t realize multi-GA would take this long—when I actually started working on it, I was really surprised how much time it’s taking.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human",
+      "korean_text": " 멀티 GA가 이렇게 오래 걸리는지 몰랐는데  생각보다 일단 과제하면서 오래 걸려서 깜짝 놀랐고"
+    },
+    {
+      "start": 382.96,
+      "end": 396.96,
+      "speaker": "PERSON_B",
+      "text": "Thinking about running multi-GA for as many parameters as we have in deep learning models, realistically, we just can't do this without GPUs.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 딥러닝 파라미터 개수만큼 멀티 GA를 돌린다고 생각하니까  이걸 현실적으로 뭔가 결과를 내려면  우리가 GPU가 없이는 절대 안 될 것 같은",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 396.96,
+      "end": 402.56,
+      "speaker": "PERSON_A",
+      "text": "Honestly, even just running it on Colab takes like three to four hours just to keep it running.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "막 코랩을 돌려도 지금 사실 딥러개 코랩에 돌리는 것만 해도  3, 4시간 동안 놔둬야 되고 이러니까",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 402.56,
+      "end": 407.12,
+      "speaker": "PERSON_B",
+      "text": "So, basically, this is just...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human",
+      "korean_text": " 그러니까 이거 그냥"
+    },
+    {
+      "start": 407.12,
+      "end": 436.22,
+      "speaker": "PERSON_A",
+      "text": "Well, realistically speaking, unless we have access to extremely powerful computing resources, it's going to be really hard to actually run this.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 일단 좀 현실적으론 뭔가 진짜 엄청 강력한 컴퓨팅 파워가 없지 않은 이상은 좀 실행하기가 힘들다",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 436.22,
+      "end": 462.51,
+      "speaker": "PERSON_A",
+      "text": "Or we should show a small benchmark for POC. So I think we can organize Idea 1 like that and move on. To summarize, the idea itself is okay, but it takes too much time and computing cost to realize the idea.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 아니면 정말 소규모 벤치마크로 POC 정도는 보여야 된다  이런 느낌이라서 아이디어 1은 그 정도로 정리하고 넘어가면 될 것 같고  일단 한마디로 정리를 하자면 아이디어 자체는 괜찮은데  아이디어를 실현하는데 드는 컴퓨팅 비용이라든지  시간이 너무 많이 필요하다 이 정도일 것 같고",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 462.51,
+      "end": 465.32,
+      "speaker": "PERSON_A",
+      "text": "I think the second idea is that the professor doesn't seem to be very aware of CNF?",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": "두 번째 아이디어는 교수님도 CNF에 대해서 잘  약간 인지도가 없으신 거 같다는 느낌?",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 465.32,
+      "end": 468.34,
+      "speaker": "PERSON_B",
+      "text": "But wow, I'm just re-reading Slack now.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "근데 와 나 지금 슬랙 다시 읽어보는중.",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 468.34,
+      "end": 471.12,
+      "speaker": "PERSON_B",
+      "text": "I'm trying to go through it quickly.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "  나 빨리 좀 읽고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 495.32,
+      "end": 505.9,
+      "speaker": "PERSON_A",
+      "text": "For idea #2, the main theme was supposed to be applying things to software engineering, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 아이디어2 같은 경우는  약간 어쨌든 대주제가  소프트웨어 공학에 적용을 하자는 게  대주제였고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 505.9,
+      "end": 541.82,
+      "speaker": "PERSON_A",
+      "text": "That was clearly stated on the course website too—when you go back into the project page, there was definitely a line saying something like: \"Think about your experience as a developer, and find a project that aims to improve something where software development can automatically find solutions or use meta-heuristics.\"",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 또 그게 우리 코스 사이트에도 있었잖아  지금 프로젝트 다시 들어가보면  프로적트 아이디어에  어쨌든 이런 말이 있었잖아  만약 너의 개발자로서의 경험을 떠올려 보고  뭔가 소프트웨어 개발이 있어서  솔루션을 자동적으로 찾아낼 수 있거나  아니면 메타 휴리스틱을 사용할 수 있을 때  그런 것을 개선하고자 하는 프로젝트를  찾아야 하는 게 대전제인데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 541.82,
+      "end": 558.14,
+      "speaker": "PERSON_A",
+      "text": "So, from what the professor seems to be saying, idea #2 feels a bit off-topic—it's more focused on optimization theory than software engineering.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "두 번째 아이디어 같은 경우에는  소프트레이어 공학과는 거리가 멀고  오히려 최적화 이론에 치중되어 있다  이런 말씀을 하시는 것 같고",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 558.14,
+      "end": 568.66,
+      "speaker": "PERSON_D",
+      "text": "If we can show a concrete case where this is actually applied, could that become a viable application?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 이거 뭔가 적용을 시키는 그런 케이스를 보여줄 수 있으면  그게 애플리케이션이 될 수 있는 건가?",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 568.66,
+      "end": 611.46,
+      "speaker": "PERSON_C",
+      "text": "I think, since we need to adapt it to a software engineering problem, it might be good to take an example test case from the branch coverage problem—something with a rugged landscape—and see whether, when we adapt it to the algorithm we made, it can perform an effective, efficient search. But I’m not sure whether there’s any test example code with such a rugged landscape, and I’m not sure how we’d make it. I haven’t looked into that yet.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "내가 생각하기에는  소프트웨어 엔지니어링 문제에 적응을 해야 되니까  브랜치 커버레이지 문제에서 약간 example 문제 중에서 실제로 러기드한 랜드스케이프를 가진 테스트 example을 가져와서  우리가 만든 알고리즘에 적응했을 때  효과적인, 효율적인 서치를 하는지를 보면 될 것 같긴 한데  그런 러기드 랜디스케이프 가진  테스트 example 코드가 있는지는 잘 모르겠어  어떻게 만들어야 될지 잘 모르겠어요  아직 그거에 대해선 찾아보질 않아서",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 611.46,
+      "end": 627.38,
+      "speaker": "PERSON_B",
+      "text": "Looking at the evaluations for ideas 1, 3, and 4, well, number 4 seems like the one someone just quickly threw together.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 사실 나머지 아이디어 1, 3, 4에 대한 평가를 보면  일단 4는 바로 짠 친구 같고",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 627.38,
+      "end": 634,
+      "speaker": "PERSON_A",
+      "text": "Well, #4 was basically just a bonus—something we joked about.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 4는 사실 보너스였으니까  우리가 웃자고 한 얘기였고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 634,
+      "end": 637.55,
+      "speaker": "PERSON_B",
+      "text": "So, let's just drop idea #4 right away.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 4는 이제 바로 그냥 나가리고 ",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 637.55,
+      "end": 649.4,
+      "speaker": "PERSON_B",
+      "text": "As for #3, we could technically do it, but after just reading the comments, he is wondering—do we really need to go through with it?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 3번도 사실 이제 할 수는 있으나  약간 코멘트만 보면 굳이?  약간 이런 느낌인 것 같은데 ",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 649.4,
+      "end": 654.87,
+      "speaker": "PERSON_B",
+      "text": "It kind of feels like, is the code smell really that severe?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 코드 스멜이 그렇게까지 심각한 문제인가 ",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 654.87,
+      "end": 663.16,
+      "speaker": "PERSON_B",
+      "text": "I get this sense that maybe we're treating this as a much bigger issue than it actually is.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 약간 이런 생각이 들었어요  그러니까 이제 이거를 너네가 그렇게  거대한 주제로 잡고 할 일인가  약간 이런 뉘앙스인 것 같아서 ",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 663.16,
+      "end": 668.72,
+      "speaker": "PERSON_B",
+      "text": "So, I'd say just enjoy #3 and #4 as fun, light-hearted ideas.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 3, 4번 아이디어는  재밌게 보시는",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 669.68,
+      "end": 672.8,
+      "speaker": "PERSON_A",
+      "text": "Idea #2 is actually, from the professor’s perspective as well, the first conceptual one.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 2번이 사실 교수님 입장에서도 처음으로 개념이기도 하고",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 682.16,
+      "end": 704.04,
+      "speaker": "PERSON_D",
+      "text": "But I didn't quite understand the comment here—when you create a latent space that makes the work impossible, it seems like the professor is saying there's basically no need to use GA anymore.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 여기 코멘트에서 잘 이해가 안 가는 게  이게 work되지 않게 latent space를 만들었을 때  이런 GA를 사실상 할 필요가 없다는 게",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 704.04,
+      "end": 708.26,
+      "speaker": "PERSON_D",
+      "text": "I'm not exactly sure what that means.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "  교수님이 얘기하시는 것 같은데 뭔가 이게 정확히 무슨 말인지 이해가 안 되는 것 같아요",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 708.26,
+      "end": 709.26,
+      "speaker": "PERSON_C",
+      "text": "Then local search...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그 로컬 서치가",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 709.26,
+      "end": 724.5,
+      "speaker": "PERSON_B",
+      "text": "If we can actually flatten the solution space like this and make it easy to navigate, then we don't really need to use GA at all—we could just rely on local search to thoroughly explore the solution space, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human",
+      "korean_text": " 솔루션 스페이스 자체를 우리가 이렇게 잘 펴가지고  쉽게 만들 수 있으면은 굳이 GA라는 애를 쓸 필요 없이 로컬 설치만으로 그 솔루션 스폐이스를  충분히 탐색할 수 있다 이런 말 아니야?"
+    },
+    {
+      "start": 724.5,
+      "end": 726.26,
+      "speaker": "PERSON_C",
+      "text": "I kind of see it that way too.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": "나도 그렇게 이해하긴했는데"
+    },
+    {
+      "start": 726.26,
+      "end": 734.04,
+      "speaker": "PERSON_A",
+      "text": "Because if you just use gradient descent and it's rugged, then you're much more likely to get stuck in local optima.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": " 왜냐하면 그냥 그라디언트 디센트를 썼을 때  러기드 하다고 하면은 뭔가 로컬 옵티마에 갇힐 확률이 높은데",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 734.04,
+      "end": 740,
+      "speaker": "PERSON_B",
+      "text": "So we were basically spreading out a population of many candidates to avoid local optima, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그래서 옵티마를 피하려고 여러 후보를 포퓰레이션으로 쫙 하는 거였는데",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 740,
+      "end": 759.85,
+      "speaker": "PERSON_A",
+      "text": "If you flatten out that solution space, there's no need for that — you could just run gradient descent straight through and be done with it. So when we do it that way, it seems like what you're suggesting isn't really about making GA better, but about getting rid of GA altogether.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human",
+      "korean_text": "그 스페이스를 빳빳하게 펴버리고  그럴 필요 없이  그냥 단순히 그라데언트  디센트만 쭉쭉쑥 해가지고 날라가면 되니까  약간 그렇게 했을 때 결국에는 GA에 좀 더 좋게 만드는 게 아니고  아예 GA를 걷어낼 방법이다  이렇게 생각하시는 것 같기도 하고"
+    },
+    {
+      "start": 759.85,
+      "end": 771.7,
+      "speaker": "PERSON_A",
+      "text": "Anyway, if the solution space becomes flat and the gradient is nicely formed, then you don't really need GA at all — you could just do simple steepest climbing, or hill climbing.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human",
+      "korean_text": "어쨌든 솔루션 스페이스가 평탄해지고 뭔가 경사가 예쁘게 지어져 있다 하면은  굳이 GA를 쓰지 않고 그냥 단순히 스티피스트 클라이밍; 힐 클라인링만 하면 되니까"
+    },
+    {
+      "start": 771.7,
+      "end": 781.78,
+      "speaker": "PERSON_B",
+      "text": "Honestly, if you could actually make it this perfectly straight and clean in theory, then even just simple hill climbing would be enough to find the solution.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 정말 이론적으로 일직선으로  이렇게 딱 이쁘게 만들면 제일 간단한 힐 클라이밍만 해도 충분히 찾으니까",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 785.82,
+      "end": 793.96,
+      "speaker": "PERSON_D",
+      "text": "It doesn't really feel like it'd actually work like that in practice—only trying it will tell.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 뭔가 실제로 그렇게 될 것 같지가 않은 느낌인데  이걸 해봐야지 알겠나",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 793.96,
+      "end": 798.9,
+      "speaker": "PERSON_B",
+      "text": "If we can do that much, we should definitely write a paper.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human",
+      "korean_text": "그만큼 할 수 있으면 우린 논문을 써야"
+    },
+    {
+      "start": 798.9,
+      "end": 801.66,
+      "speaker": "PERSON_C",
+      "text": "I'm not really confident I can actually do it.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "human",
+      "korean_text": " 나도 할 수 있다는 확신이 안 들어"
+    },
+    {
+      "start": 801.66,
+      "end": 807.66,
+      "speaker": "PERSON_A",
+      "text": "Honestly, I'm not sure how rigidly we can actually pull this off.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 사실 얼마만큼 빳빳하게 틀 수 있느냐가 좀 문제인 것 같기도 하고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 807.66,
+      "end": 814.64,
+      "speaker": "PERSON_B",
+      "text": "The key thing is how much we can actually pull off.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 얼마나 틀수 있냐가 제일 관건인데",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 814.64,
+      "end": 822.14,
+      "speaker": "PERSON_A",
+      "text": "It kind of sounds like all four ideas have some flaws, doesn't it?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "뭔가 이렇게 들어보면 다 아이디어 4개가 다 하자가 있는 것처럼 들리는데",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 822.14,
+      "end": 826.44,
+      "speaker": "PERSON_B",
+      "text": "So, it's like, wow, this is really tight—hard to decide what to pick.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 이게 뭔가 아 빡세네  뭘 골라야 할지 잘 모르겠네",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 826.44,
+      "end": 831.18,
+      "speaker": "PERSON_B",
+      "text": "Honestly, it kind of feels like option 2 might be the only real choice left.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  사실 약간 오히려 유일한 선택지가 2번 밖에 없는 거 같기도하고",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 831.18,
+      "end": 833.51,
+      "speaker": "PERSON_A",
+      "text": "Option 1 kind of hits practical roadblocks, .",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 1번은 현실적인 문제에 좀 부딪힌 것 같고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 833.51,
+      "end": 834.47,
+      "speaker": "PERSON_A",
+      "text": "and 3 and 4 feel a bit too conceptual—pushing it too far, really",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 3, 4번은 약간 컨셉적으로 무리인 것 같고요",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 838.64,
+      "end": 843.71,
+      "speaker": "PERSON_B",
+      "text": "It just feels like it's not worth going through all that trouble.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 굳이 그럴 가치가 없다 이런 느낌이고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 843.71,
+      "end": 846.36,
+      "speaker": "PERSON_B",
+      "text": "The topic itself in 1 is fine, but",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  1번 주제 자체는 괜찮으나",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 846.36,
+      "end": 849.62,
+      "speaker": "PERSON_A",
+      "text": "When you actually hit that reality wall,",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human",
+      "korean_text": " 현실 벽에 마주하게 되면"
+    },
+    {
+      "start": 849.62,
+      "end": 852.82,
+      "speaker": "PERSON_B",
+      "text": "You guys even able to compute this?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "너네 이거 컴퓨팅 할 수 있겠어?",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 852.82,
+      "end": 859.12,
+      "speaker": "PERSON_B",
+      "text": "But honestly, I totally get that doubt while working on assignment 2.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "  근데 나도 assignment2 하면서 그 의문에 너무나 동참하는 바여가지고",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 859.12,
+      "end": 864.43,
+      "speaker": "PERSON_A",
+      "text": "I mean, it just doesn’t feel worth it.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": "나도 되게 assignment2 하기 전까지는  아 이거 그냥 하면 되겠지 했는데",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 864.43,
+      "end": 873.66,
+      "speaker": "PERSON_A",
+      "text": "The first topic itself is fine, but once you hit the reality wall,",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " assignment2 멀티 GA 코딩하고 보니까  어? 이거 왜 이렇게 오래 걸리지 이거 10 generation을 봤는데 왜 이렇게 오래걸리지",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 873.66,
+      "end": 876.12,
+      "speaker": "PERSON_B",
+      "text": "I really spent a long time on it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " 나 진짜 한참 걸려가지고"
+    },
+    {
+      "start": 876.12,
+      "end": 898.92,
+      "speaker": "PERSON_A",
+      "text": "And training AI isn't exactly easy either, so I feel like I'm hitting a wall right now. Or maybe trying something completely new is too risky.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "그리고 AI 학습시키는 것도 별 쉬운 일이 아니여 가지고  아 뭔가 지금 문제에 봉착한 거 같은데  아니면은 약간 모험수로 아예 새로운 주제를 찾아 나가는 거는 너무 모험수인 것 같고",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 898.92,
+      "end": 902.74,
+      "speaker": "PERSON_B",
+      "text": "The thing is, we can't even get feedback on it, really.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human",
+      "korean_text": " 그거는 사실 피드백을 또 받을 수도 없는 그거여가지고"
+    },
+    {
+      "start": 902.74,
+      "end": 906.76,
+      "speaker": "PERSON_A",
+      "text": "Right, well,",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그치 일단 뭐",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 906.76,
+      "end": 909.14,
+      "speaker": "PERSON_A",
+      "text": "even if I bring in something new, I don't think the professor is the type to say 'why did you bring something new, just pick one of these and do it'",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "새로운 거 갖고 온다고  교수님이 왜 새로운 거 가지고 왔냐  이거 중에 해라라고 하실 분 아닌 것 같긴 한데 ",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 909.14,
+      "end": 913.71,
+      "speaker": "PERSON_A",
+      "text": " but anyway, there's no way to get official feedback.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human",
+      "korean_text": "어쨌든 공식적인 피드백은 들을 수가 없으니까"
+    },
+    {
+      "start": 913.71,
+      "end": 916.44,
+      "speaker": "PERSON_A",
+      "text": "On that idea.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "human",
+      "korean_text": "그 아이디어에 대해서"
+    },
+    {
+      "start": 916.44,
+      "end": 927.7,
+      "speaker": "PERSON_C",
+      "text": "Actually, I'm a bit confused because there's a difference between what Professor said and what I'm thinking.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 사실 근데 내가 생각했던  교수님이 말씀하신 거하고  내가 말하는 거랑 좀 다른 부분이 있어서 지금  고민이 되는데",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 927.7,
+      "end": 945.32,
+      "speaker": "PERSON_C",
+      "text": "I was planning to use the algorithms we learned in software engineering while searching for optimal, and I was thinking maybe we could even use GA somewhere in that process.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human",
+      "korean_text": " 난 옵티멀을 찾는 과정 속에서  우리가 배웠던 소프트웨어 엔지니어링 풀 때  사용하는 알고리즘을 이용하겠다 했는데  약간 그 과정속에서  GA를 사용할 수도 있단 말이야"
+    },
+    {
+      "start": 953.5,
+      "end": 955.5,
+      "speaker": "PERSON_B",
+      "text": "What do you mean by that?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그게 무슨 말이지?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 956.34,
+      "end": 968.54,
+      "speaker": "PERSON_C",
+      "text": "So, anyway, we still need to sample and pick from these, right? And during the sampling process, we'll use other algorithms—sure, we could use local search, but...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human",
+      "korean_text": " 그러니까  어쨌든 이것도 샘플링을 해서 뽑아야 되잖아  샘플 하는 과정 중에서도  다른 알고리즘을 사용할 텐데 물론 로컬서치로 할 수는 있긴 한데"
+    },
+    {
+      "start": 975.54,
+      "end": 990.54,
+      "speaker": "PERSON_A",
+      "text": "What's confusing me is, earlier you said SE could be applied to software, but I'm not quite clear on exactly where it would fit in.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "지금 궁금한거는, 아까 소프트웨어에 SE가 들어갈 수 있다고 했잖아요.  그런데 그게 어느 부분에서 들어갔는지 잘 이해가 안 가",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 990.54,
+      "end": 1001.98,
+      "speaker": "PERSON_C",
+      "text": "So, if you look at the short meeting idea #3 from September 29th, the goal is to reach global optimum, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 9월 29일 짧은 회의 아이디어3를 가보면  글로벌 오티멀에 도달하는 게 목적이잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1001.98,
+      "end": 1010.16,
+      "speaker": "PERSON_C",
+      "text": "I was thinking we could apply an algorithm during the process of finding that.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  그걸 찾는 과정 속에서  난 알고리즘을 적용해가지고 찾는 걸 생각했단 말이야",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1010.16,
+      "end": 1012.34,
+      "speaker": "PERSON_A",
+      "text": "What kind of algorithm are you applying?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": "어떤 알고리즘을 적용하는 거야?"
+    },
+    {
+      "start": 1012.38,
+      "end": 1015.2,
+      "speaker": "PERSON_C",
+      "text": "I was thinking of using something like a genetic algorithm or local search.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human",
+      "korean_text": "제네틱 알고리즘이라든지 로컬 서치라든지"
+    },
+    {
+      "start": 1015.2,
+      "end": 1018.34,
+      "speaker": "PERSON_A",
+      "text": "I thought we could actually apply what we've learned.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 우리가 배운 거를 써먹을 수 있다고 생각한 거지",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1018.34,
+      "end": 1028.48,
+      "speaker": "PERSON_C",
+      "text": "But from the professor's perspective, it's basically solving an optimization problem, so it's not really something we'd directly adapt to, at least that's what it sounded like.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 교수님 입장에서는 어쨌든 이건 오티멀 문제를 푸는 거니까  우리가 직접 적응하는 문제는 아니라고 하신 것 같은데",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1028.48,
+      "end": 1033.78,
+      "speaker": "PERSON_A",
+      "text": "The software engineering the professor is talking about here is a bit different from what we're learning.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 여기서 교수님이 얘기하는 소프트웨어 공학이 우리가 배우는 거랑은 좀 달라",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1033.78,
+      "end": 1035.9,
+      "speaker": "PERSON_C",
+      "text": "Oh, really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": " 아 그래?"
+    },
+    {
+      "start": 1035.96,
+      "end": 1047.82,
+      "speaker": "PERSON_A",
+      "text": "So, basically, what the professor means by software engineering is more about practical stuff—like the kinds of problems you actually encounter when you become a developer and build real applications.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human",
+      "korean_text": "그러니까 결국 교수님이 얘기하는 소프트웨어 공학은 뭔가 실용적으로  우리가 실제로 개발자가 되어가지고  어떤 어플리케이션이나 그런 걸 만들 때"
+    },
+    {
+      "start": 1047.82,
+      "end": 1051.43,
+      "speaker": "PERSON_A",
+      "text": "I mean, in simple terms, problems you'd face in the industry.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": "실제로 뭐 쉽게 말하면 현업에서 부딪힐 수 있는 문제라고 해야겠지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1051.43,
+      "end": 1055.34,
+      "speaker": "PERSON_A",
+      "text": "That's how the professor seems to understand software engineering.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그런 문제를 소프트웨어 공학이라고 교수님이 이해하고 계신 것 같고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1055.34,
+      "end": 1058.54,
+      "speaker": "PERSON_A",
+      "text": "And actually, a lot of people do refer to it that way.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "실제로 그렇게 레퍼링하는 사람들이 많기도 하고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1058.54,
+      "end": 1062.69,
+      "speaker": "PERSON_A",
+      "text": "What we've learned, though, is fundamentally metaheuristic techniques.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "우리가 배운 건 결국에는 메타휴리스틱 기법이지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1062.69,
+      "end": 1065.42,
+      "speaker": "PERSON_A",
+      "text": "That's not really software engineering per se.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그게 어쨌든 소프트웨어 엔지니어링에..",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1065.42,
+      "end": 1077.99,
+      "speaker": "PERSON_A",
+      "text": "If it were software engineering, it would involve things like actually developing apps or similar projects, and concepts that are directly applicable in real-world settings—like code smells or fixing code errors.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human",
+      "korean_text": "소프트웨어 엔지니어링이라고 할 수는 없는 거지 소프트웨어 엔지니어링이면 실제로 우리가 앱을 개발한다거나  아니면 뭐 그랬을 때  뭔가 실제로 현업에서 사용되는 것 같은  예를 들어 코드 스멜이라든지  코드 에러를 고쳐준다"
+    },
+    {
+      "start": 1077.99,
+      "end": 1081.78,
+      "speaker": "PERSON_A",
+      "text": "Those are definitely things you can use in actual industry work.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "이런 거는 현업해서 충분히 활용할 수 있잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1081.78,
+      "end": 1083.84,
+      "speaker": "PERSON_C",
+      "text": "Right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": " 그치"
+    },
+    {
+      "start": 1083.84,
+      "end": 1089.51,
+      "speaker": "PERSON_A",
+      "text": "So, you're basically thinking of software engineering from a software development perspective, right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 약간 그런 소프트웨어 개발적인 측면에서 소프트웨어 엔지니어링 생각하신 거지",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1089.51,
+      "end": 1094.68,
+      "speaker": "PERSON_A",
+      "text": "It doesn't seem like you're calling all the algorithms we've learned \"software engineering.\"",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  우리가 배우는 알고리즘들을 다 소프트웨어 공학이라고 칭하고 계신 것 같진 않아서",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1094.68,
+      "end": 1102.02,
+      "speaker": "PERSON_B",
+      "text": "I think that's exactly what you're saying—this technique itself isn't really part of software engineering, though.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 내 생각에도 그거 말씀하신 것 같은데 이 기술 자체가 소프트웨어 공학에 포함되지 않는다",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1102.02,
+      "end": 1105.83,
+      "speaker": "PERSON_A",
+      "text": "Ultimately, this is just another metaheuristic approach, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "결국에는 이거는 또 다른 메타휴리스틱 방법이지",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1105.83,
+      "end": 1110.86,
+      "speaker": "PERSON_A",
+      "text": "Not exactly something you'd call real-world application or practical use, would it?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  결코 뭔가 실생활이라고 해야 되나?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1111.04,
+      "end": 1118.88,
+      "speaker": "PERSON_C",
+      "text": "I think we need to have a specific application context—like identifying a particular problem and then discussing how to solve it.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 내 생각에는 적용 대상이 있어야 될 것 같아요  그러니까 뭔가 문제점을 찾고  그것을 해결하기 위한 그런 걸 말을 해야 되는 것 같아요",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1118.88,
+      "end": 1122.86,
+      "speaker": "PERSON_A",
+      "text": "Exactly, like you said—what specific problem can this actually be applied to?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 구체적으로 어떤 문제에 있어서 이거를 펼 수 있는지",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1122.86,
+      "end": 1126.22,
+      "speaker": "PERSON_A",
+      "text": "It just feels like it is not applied to practice well, doesn’t it?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "  그거를 어플라이가 좀 안 됐다 이런 느낌?",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1126.78,
+      "end": 1141.38,
+      "speaker": "PERSON_C",
+      "text": "At first, I thought we could just apply metaheuristics directly, so I figured it was fine to use metaheuristics for optimization problems—kind of like software engineering, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "난 맨 처음에 그냥 메타휴리스틱을 적용하면 되는 줄 알았어 그래서 옵티머 문제를 찾는 데 있어서 메타휴리스틱을 적용하니까 단순히 그래서 소프트웨어 엔지니어링이라고 볼 수 있다고 생각했는데",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1141.38,
+      "end": 1151.57,
+      "speaker": "PERSON_C",
+      "text": "But still, optimization problems aren't completely unrelated to software engineering, so maybe we can somehow integrate them.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "근데 어쨌든 옵티멀 문제 자체가 소프트엔지니어링이랑 완전히 동떨어지는 건 아니니까 어떻게든 접목을 할 수 있으면 접목을 할 수도 있긴 한데",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1151.57,
+      "end": 1157.93,
+      "speaker": "PERSON_C",
+      "text": "But then Professor asked, \"Are you sure local search can't do better than GA?\"",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "문제는 로컬 서치만으로도 GA보다 더 잘할 것 같냐고 교수님께서 질문을 하셨는데",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1157.93,
+      "end": 1160.95,
+      "speaker": "PERSON_C",
+      "text": "That's what's making me hesitate now.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "그래서 지금  고민이 되고 있어",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1160.95,
+      "end": 1167.47,
+      "speaker": "PERSON_C",
+      "text": "Because if we go with Idea 2, we could actually use GA within our own algorithm.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "우리가 만드는 만약에 아이디어2를 했을 때 만드는 알고리즘 안에서도 GA를 사용할 수 있단 말이야",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1184.36,
+      "end": 1194.06,
+      "speaker": "PERSON_B",
+      "text": "So, what you're saying is that your original proposed topic #2 is actually within the scope of software engineering?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human",
+      "korean_text": " 그러니까 너 말은 결국 너가 처음 제안한 주제 2번이 소프트웨어 엔지니어링 범주 안에 포함이 된다는 뜻이야?"
+    },
+    {
+      "start": 1194.06,
+      "end": 1207.55,
+      "speaker": "PERSON_C",
+      "text": "No, I mean, we're solving an optimal problem, but in a way, that's still related to software problems, since we're applying fitness functions.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "아니지. 그러니까 옵티멀을 푸는 건데 어떻게 보면 그 소프트웨어 문제에서 옵티멀하고 관련이 있는 거잖아  피트니스 함수를 적용해 가지고 하는 거니까",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1207.55,
+      "end": 1215.43,
+      "speaker": "PERSON_C",
+      "text": "So Professor's point seems to be: don't just focus on optimality—actually apply it.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그래서 교수님 말씀은 옵티멀에만 초점을 두지 말고  진짜 적용해보라는 것 같은데 나는 딱 옵티멀까지만 생각했던 거긴 한데",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1215.43,
+      "end": 1229.59,
+      "speaker": "PERSON_C",
+      "text": "I only thought about optimality itself at first, but what Professor was referring to—like the earlier rigid example—was something like code coverage.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": "그래서 교수님께서 말하시는 그런 적용 대상을  아까 말했던 러지드 example을 가진  코드 커버리지 같은 걸 말씀하신 것 같은데",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1229.59,
+      "end": 1239.75,
+      "speaker": "PERSON_C",
+      "text": "The thing that's confusing me now is: he asked whether local search alone might perform just as well as GA.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "내가 지금 문제가 되는 거는  GA를 사용하지 않고도  로컬 서치만으로 잘 될 것인가를 물어보셨는데",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1239.75,
+      "end": 1245.26,
+      "speaker": "PERSON_C",
+      "text": "But in my algorithm, I'm actually using GA from the start.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "내 알고리즘 자체에서 애초에 GA를 사용할 수 있는데",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1245.26,
+      "end": 1249.44,
+      "speaker": "PERSON_C",
+      "text": "I'm not sure if it's okay to think this way.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": "내 알고리즘 자체에서 애초에 GA를 사용할 수 있는데",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1249.44,
+      "end": 1257.42,
+      "speaker": "PERSON_C",
+      "text": "So, we're building a brand-new optimization algorithm, and we're using GA within it.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그러니까 애초의 우리가 만든 새로운 최적화 알고리즘에서 GA를 이용할 수 있는데",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1257.42,
+      "end": 1263.5,
+      "speaker": "PERSON_C",
+      "text": "But can local search alone achieve performance comparable to GA?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "로컬서치만으로도 GA 정도의 성능을 보여줄 수 있나",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1263.5,
+      "end": 1269.2,
+      "speaker": "PERSON_C",
+      "text": "That’s basically what Professor was getting at with my idea.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "이 말이 좀 교수님께서 내 아이디어를",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1269.2,
+      "end": 1278.42,
+      "speaker": "PERSON_C",
+      "text": "Of course, it's a bit short, so I couldn't write everything down, but how do I even explain this?",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": "물론 그게 짧아서 다 아이디어로 적지 못해서 그런 것도 있겠지만  뭐라 해야 되지 이걸?",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1278.42,
+      "end": 1293.98,
+      "speaker": "PERSON_D",
+      "text": "But then, what the professor was getting at—basically, if we solve this problem the way we're doing it now, wouldn't we actually no longer need GA at all?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "근데 이게 이 교수님이 얘기하신 게 요지가 약간  그럼 애초에 이 문제를 우리가 이렇게 해결한다면  지금 여기서 GA라는 것 자체도 쓸 필요가 없게 되는 거 아니냐",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1293.98,
+      "end": 1305.4,
+      "speaker": "PERSON_D",
+      "text": "We'd have solved the problem that GA was meant to solve, so the model we end up with wouldn't even be GA anymore.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "문제를 해결했을 때 GA에 대한 문제를 해결했는데 그러면 결국 이제 거기서 쓰는 모델은 GA가 아니게 되는 그런 상황이 될 거다",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1305.4,
+      "end": 1307.42,
+      "speaker": "PERSON_D",
+      "text": "Isn't that the case?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "그런거 아닌가?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1307.42,
+      "end": 1326.24,
+      "speaker": "PERSON_A",
+      "text": "So what you're saying is that, in the end, you expanded the solution space for GA, but once you did that, if it can be solved simply by hill climbing rather than using GA, then there’s basically no need for GA anymore?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": " 교수님이 말씀하신 아까 얘기한 게 그거인 거지 결국 GA를 위해서 솔루션 스페이스를 폈는데  폈더니 사실 GA보다 사실 GA를 쓸 바에 차라리 그냥 뭐 힐 클라이밍 단순히 힐 클라인밍으로 해결될만 하면은  굳이 뭔가 더 이상 GA 필요가 아예 없어지는?"
+    },
+    {
+      "start": 1326.24,
+      "end": 1327.36,
+      "speaker": "PERSON_D",
+      "text": "That's right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": " 그렇지"
+    },
+    {
+      "start": 1327.36,
+      "end": 1336.77,
+      "speaker": "PERSON_C",
+      "text": "Oh, but I mean, we're transforming the density—during that transformation process, we can still use GA, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 어 근데 나는 근데 밀도를 변환하는 건데  밀도 변환 하는 과정에서 GA를 사용할 수 있단 말이야  뽑는 확률 밀도 를 바꾸는 거잖아 그러니까 뽑는 확률을 바꾸고 분포를",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1336.77,
+      "end": 1347.64,
+      "speaker": "PERSON_C",
+      "text": "We're just changing the probability density for selection, so we're modifying the selection probabilities and the distribution.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human",
+      "korean_text": "  분포를 바꾸는 과정 속에서  무슨 뭐 다른 알고리즘을 사용할 수도 있겠지만"
+    },
+    {
+      "start": 1347.64,
+      "end": 1355.42,
+      "speaker": "PERSON_C",
+      "text": "Sure, we could use some other algorithm in that process, but my initial idea was to use GA.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  제 초기 아이디어는 GA를 사용한다는 생각이 있었어가지고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1355.42,
+      "end": 1362.64,
+      "speaker": "PERSON_A",
+      "text": "You mean changing the sampling algorithm itself, right? You’re talking about the initial random initialization at the beginning.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 뽑는 알고리즘도 자체 바꾼다는 건 그 뽑는다는 이니셜 처음에 랜덤 이니셜 할 때 그거 얘기하는 거지 랜더 이니셜라이제이션 할 때",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1362.64,
+      "end": 1371.58,
+      "speaker": "PERSON_C",
+      "text": "Well, sure, we could do without GA, but that was my initial idea.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": " 어  물론 GA를 안 사용해도 되긴 하는데  제 처음 아이디어가 그거여 가지고"
+    },
+    {
+      "start": 1371.58,
+      "end": 1377.82,
+      "speaker": "PERSON_A",
+      "text": "Ultimately, that would make it unrelated to the SE problem, since we're just modifying the distribution.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 결국에는 이제 그렇게 되면 SE 문제랑은 관련이 없어지게 되는거죠  분포만 수정하고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1377.82,
+      "end": 1385.28,
+      "speaker": "PERSON_C",
+      "text": "No, but we're using the modified distribution to find solutions—using local search, that is.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human",
+      "korean_text": " 아니 근데 분포를 수정한 것을 이용해서 찾는 거지  로컬 서치 이용해서"
+    },
+    {
+      "start": 1385.28,
+      "end": 1388.98,
+      "speaker": "PERSON_B",
+      "text": "Right, but we're not actually changing the search process itself, are we?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그렇지 근데 찾는 거 자체를 건드는 건 아니잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1388.98,
+      "end": 1389.56,
+      "speaker": "PERSON_C",
+      "text": "Oh, really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": " 아 그런가?"
+    },
+    {
+      "start": 1389.56,
+      "end": 1403.57,
+      "speaker": "PERSON_A",
+      "text": "I'm only touching the random initializer part, and after that, things like selection, or crossover, or mutation after crossover—none of those are being changed at all.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human",
+      "korean_text": " 랜덤 이니셜라이저싱 부분만 터치하고  그 뒤에 뭐 예를 들면 셀렉션이라던지  아니면 크로스 오버라든지  아니면은 cross over 다음에 mutate라던지  그런거 전혀 안 건드린다는 얘기고"
+    },
+    {
+      "start": 1403.57,
+      "end": 1407.68,
+      "speaker": "PERSON_A",
+      "text": "I'm only modifying the random initializer, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "  오직 랜덤 이니셜라이저에서만 건드리는 얘기잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1407.68,
+      "end": 1410.36,
+      "speaker": "PERSON_A",
+      "text": "Did I understand that correctly?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "  내가 이해한게 맞을까?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1410.36,
+      "end": 1420.48,
+      "speaker": "PERSON_B",
+      "text": "So, as I understand it, if there's a certain SE algorithm, to make it explore better, we adjust the initial distribution, right?",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "human",
+      "korean_text": " 내가 이해하기로는 어떤 SE 알고리즘이 있으면  얘가 탐색을 잘 하기 위해서  우리가 초기 분포를 바꿔준다는 거 있잖아"
+    },
+    {
+      "start": 1420.48,
+      "end": 1422.32,
+      "speaker": "PERSON_C",
+      "text": "Yeah, exactly.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": " 맞아 맞아"
+    },
+    {
+      "start": 1422.32,
+      "end": 1431.68,
+      "speaker": "PERSON_B",
+      "text": "So, you're just modifying the initial distribution, but ultimately you're not touching the SE algorithm itself, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그러니까 초기 분포만 바꾸는 게  어쨌거나 결국 이 SE 알고리즘 자체는 안 건드렸으니까",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1431.68,
+      "end": 1440.88,
+      "speaker": "PERSON_B",
+      "text": "That's what Professor said—that what you're doing isn't really SE, so it doesn't exactly fall under the SE category.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "  교수님께서 말씀하시는 거는  너네가 하는 건 결국 SE가 아니다 그러니까 SE 범주에 정확히 포함이 안 된다 이말인 거지",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1440.88,
+      "end": 1451.09,
+      "speaker": "PERSON_C",
+      "text": "So, if you just change the initial distribution, that's not enough, but if you change the initial distribution and then actually solve the real problem, that could relate to an SE problem, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 만약에 초기 분포만 바꾸는 것만 하면은 안 되지만 초기 분포를 바꾼 걸 가지고  실제 문제를 해결하면  SE 문제가 관련될 수 있다고 말씀하신 거 아니에요?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1451.09,
+      "end": 1453.08,
+      "speaker": "PERSON_C",
+      "text": "That's what Professor said, wasn't it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 교수님 말씀은",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1453.08,
+      "end": 1456.82,
+      "speaker": "PERSON_B",
+      "text": "So I think the Slack discussion below is about that.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": "그래서 밑에 있는 그 Slack 얘기가 그건 거 같아"
+    },
+    {
+      "start": 1456.82,
+      "end": 1460.72,
+      "speaker": "PERSON_C",
+      "text": "Ah",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1460.72,
+      "end": 1466.28,
+      "speaker": "PERSON_A",
+      "text": "You also need to link this to the SE application.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human",
+      "korean_text": "You also need to connect this to SE application"
+    },
+    {
+      "start": 1466.28,
+      "end": 1487.4,
+      "speaker": "PERSON_D",
+      "text": "So basically, the input... Taylor mentioned earlier—should be rugged landscape-type inputs, showing what kinds of code structures have that rugged landscape,",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human",
+      "korean_text": " 그래서 진짜 Input..  아까 Taylor가 얘기한 것처럼  그냥 rugged landscape를 가진 Inputs  어떤 타입의 코드 스트럭처들이  그런 rugged한 landscape을 가지고 있고  그거를 cnf가 해결할 수 있다는 걸 보여주면 된다는 말씀이신 것 같은데"
+    },
+    {
+      "start": 1487.4,
+      "end": 1491.56,
+      "speaker": "PERSON_D",
+      "text": "and demonstrating that CNF can handle them.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "그거를 cnf가 해결할 수 있다는 걸 보여주면 된다는 말씀이신 것 같은데",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1491.56,
+      "end": 1506.28,
+      "speaker": "PERSON_C",
+      "text": "I thought that's what you meant too, but honestly, I don't really know the test cases for rugged well.",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "human",
+      "korean_text": " 나도 그렇게 이해하긴 했는데  근데 일단은 러기드의 테스트 케이스를 아주 잘 몰라"
+    },
+    {
+      "start": 1506.28,
+      "end": 1512.5,
+      "speaker": "PERSON_D",
+      "text": "Yeah, that's another issue, though.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그러게 이건 또 다른 문제거든",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 1512.68,
+      "end": 1526.55,
+      "speaker": "PERSON_A",
+      "text": "Well, there's quite a bit to think about here, because, as we discussed before with GA, we could initialize things like trees, right?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "일단 생각해볼거는 좀 많은 것 같아요  왜냐하면 GA 저번에 얘기했을 때 트리 같은 걸 이니셜라이징 할 수도 있잖아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1526.55,
+      "end": 1533.12,
+      "speaker": "PERSON_A",
+      "text": "So, even when initializing a tree, could we still use this CNF?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  그럼 과연 트리를 이니셔일라이제이션 할 때도  이 CNF를 쓸 수 있나?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1533.12,
+      "end": 1542.22,
+      "speaker": "PERSON_B",
+      "text": "But then, if it's rugged, wouldn't there be many of them to find? In other words, doesn't being rugged mean there are many local optima?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human",
+      "korean_text": "근데 러기도 한 거는 찾을라면 많지 않을까 러기드 하다는 건 어쨌거나 다르게 말하면  로컬 옵티마가 많다는 거 아니야"
+    },
+    {
+      "start": 1542.68,
+      "end": 1551.6,
+      "speaker": "PERSON_C",
+      "text": "Yeah, I mean, I get it conceptually—like, I understand the space, but I don't really know of any code that actually provides that space.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 응  아 근데 그걸 뭐  코드로 어떻게  뭔가 공간적으로는 알겠는데  그런 공간을 제공해주는 코드는 잘 모르겠어",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1551.6,
+      "end": 1554.68,
+      "speaker": "PERSON_C",
+      "text": "I haven't thought about the code structure yet.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "  코드 스트럭처는 아직 생각해보지 못했어",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1554.68,
+      "end": 1556.68,
+      "speaker": "PERSON_B",
+      "text": "But isn't this NRP we did just now kind of rugged too?",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "human",
+      "korean_text": " 근데 이번에 한 nrp같은 것도 나름 러기도 한거 아닌가?"
+    },
+    {
+      "start": 1556.68,
+      "end": 1558.68,
+      "speaker": "PERSON_C",
+      "text": "Hmm",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 음",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1558.68,
+      "end": 1560.68,
+      "speaker": "PERSON_B",
+      "text": "Isn't it kind of rugged?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "러기드 하진 않나?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1571.42,
+      "end": 1573.79,
+      "speaker": "PERSON_A",
+      "text": "I don't know.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": "모르겠네.",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1573.79,
+      "end": 1627.24,
+      "speaker": "PERSON_A",
+      "text": "It'd probably be good to sketch out that fitness function, but ultimately, the idea is still about switching back to the original City-A-born approach to make it easier to handle GA, and just want to pick out the elites. But how to connect that with SE—well, that seems like a different issue.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그 피트니스 펑션을 그려보면 좋을 것 같긴 한데  결국은 초기의 랜던 본포로 바꿔가지고 좀 더 GA를 해결하기가 편하게  엘리트들만 뽑고 싶다는 아이디어인 건 잘 알겠는데  이걸 또 SE랑 어떻게 연결시킬지는 좀 다른 문제인 것 같고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1632.14,
+      "end": 1637.03,
+      "speaker": "PERSON_C",
+      "text": "But I don't really get why the connection to SE wouldn't work.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 SE란 연결이 안 되는 이유를 잘 모르겠어",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 1637.03,
+      "end": 1637.74,
+      "speaker": "PERSON_C",
+      "text": "I mean...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": "  아니 그니까",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1637.74,
+      "end": 1640.62,
+      "speaker": "PERSON_A",
+      "text": "How do you think it could possibly connect, though?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 너는 어떻게 해서 연결될 수 있다고 생각하는데 반대로?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1640.62,
+      "end": 1641.49,
+      "speaker": "PERSON_C",
+      "text": "If",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "만약에 ",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1641.49,
+      "end": 1654.72,
+      "speaker": "PERSON_C",
+      "text": "If we swap in our density function in the rugged examples code and it produces better performance, wouldn't that count as validation?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human",
+      "korean_text": "러기드 examples 코드에서 우리가 만든 밀도함수로 대체했을 때  좀 더 좋은 성능이 나오면 적용이 되는 거 아닌가"
+    },
+    {
+      "start": 1654.72,
+      "end": 1655.79,
+      "speaker": "PERSON_C",
+      "text": "If it finds the global optimum faster, wouldn't that show that this algorithm actually works?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "좀 더 빠르게 글로벌 옵티마를 찾고 그러면 이 알고리즘이 작동한다는 것을 보여줄 수 있는 거 아니야?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1655.79,
+      "end": 1660.22,
+      "speaker": "PERSON_C",
+      "text": "So isn't that basically a software engineering approach?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "그러니까 소프트웨어 엔지니어링 접근적으로 아닌가?",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1660.22,
+      "end": 1668.13,
+      "speaker": "PERSON_A",
+      "text": "If it's going to work, we probably need to find actual cases where this happens.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 만약에 그게 효과가 있으려면 실제로 그런 사례를 찾아야 될 것 같고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1668.13,
+      "end": 1676.04,
+      "speaker": "PERSON_A",
+      "text": "Right now, CNF's initialization type is just integer or float, only one of them.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " CNF가 지금 이니셜라이제이션 하는 타입이 지금 인티저나 플로트 하나인 거잖아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1676.04,
+      "end": 1680.56,
+      "speaker": "PERSON_C",
+      "text": "No, I thought that's exactly how it would work.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "아니야 그게 다 되는 걸로 알고 있는데",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1680.56,
+      "end": 1689.04,
+      "speaker": "PERSON_C",
+      "text": "When I first came up with the idea, I was thinking we'd handle both integers and floats.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 일단 내가 처음에 구상했을 때는 인티저나 플롯을 다 하는 걸로 생각을 했어",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1689.04,
+      "end": 1695.0,
+      "speaker": "PERSON_C",
+      "text": "But I haven't actually implemented it yet, so I can't be sure.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "근데 아직 구현해보지 않아서 모르겠어 그것을 확실하게 대답할 수는 없을 것 같아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1695.0,
+      "end": 1697.7,
+      "speaker": "PERSON_C",
+      "text": "Honestly, I just don't know.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": "  잘 모르겠어요",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1697.7,
+      "end": 1715.17,
+      "speaker": "PERSON_D",
+      "text": "Let’s find a somewhat specific situation where Rigged actually forces the input to happen, and then design our input space—or latent space—accordingly, reflecting that situation.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 약간 스피시픽한 어떤 상황을 찾아가지고 러기드 한 게 인풋이 발생할 수밖에 없는 상황을 찾아서  좀 거기에 맞게 우리가 그 input space를  latent space를 만드는 것 자체에서도  뭔가 그 상황을 반영한다면",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1715.17,
+      "end": 1724.0,
+      "speaker": "PERSON_D",
+      "text": "It might sound abstract, but wouldn’t that still count as a software engineering approach?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "  되게 추상적이지만  그러면은 소프트웨어 엔지니어링이 될 수 있지 않을까?",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1724,
+      "end": 1734.22,
+      "speaker": "PERSON_A",
+      "text": "I kind of agree with that idea, because ultimately, we need to tailor something to a specific problem.",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "human",
+      "korean_text": "나도 그 생각에 좀 동의하는 건 있어  왜냐면 그러니까 결국에는 뭔가 어떠한 문제  그 problem에 테일러를 해야 할 것 같아"
+    },
+    {
+      "start": 1734.22,
+      "end": 1744.4,
+      "speaker": "PERSON_D",
+      "text": "It feels like you're thinking of starting from a specific problem right from the beginning, and then building something to solve it.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 약간 교수님이 말하시는 건 주제의 시작에서부터 어떤 문제 하나를 잡고 거기서 해결하기 위해서 만들어지는 그런 걸 생각하시는 것 같아요.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1744.5,
+      "end": 1749.38,
+      "speaker": "PERSON_A",
+      "text": "So, actually, that was the very first thing we said, right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "결국에 맨 처음에 있는 말이 그거였잖아.  ",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1749.38,
+      "end": 1753.26,
+      "speaker": "PERSON_A",
+      "text": "Consider your own experience as a developer. It means that think about your own experience as a developer.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "Consider your own experience as a developer.  그러니까 너의 개발자로서의 경험을 좀 생각해봐라.  ",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1753.26,
+      "end": 1764.91,
+      "speaker": "PERSON_A",
+      "text": "Looking at that, it seems like there's actually a real problem out there, and maybe we could solve it using the metaheuristics we've learned.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "이런 내용이 있는 거 봐서는 뭔가 실제로 그런 문제가 있고 그 문제를 우리가 배운 메타휴리스틱을 이용해서 해결할 수 있지 않을까",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1764.91,
+      "end": 1768.38,
+      "speaker": "PERSON_A",
+      "text": "I think we should have started from there.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "여기서 출발했었어야 됐을 것 같긴 해  ",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1768.38,
+      "end": 1789.04,
+      "speaker": "PERSON_A",
+      "text": "In that sense, if we can actually show that changing the initial latent space—specifically in a case where we're modifying real code—has a meaningful impact on GA performance, then I think that could genuinely count as a software engineering problem.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그런 면에서 보면은  실제로 코드를 수정해야 된다는 그런 특정한 문제에 대해서  이니셜 레이턴트 스페이스 바꿔가지고 유의미하게 GA의 성능에 영향을 미쳤다고 한다면  SE 문제가 될 수 있을 것 같다고 나는 생각을 하긴 하거든",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1789.04,
+      "end": 1796.02,
+      "speaker": "PERSON_C",
+      "text": "But what I originally thought was, in any software engineering problem, you're always optimizing, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "근데 맨 처음에 생각했던 거는  모든 소프트웨어 엔지니어링 문제에서  어쨌든 최적화를 하는 거잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1796.02,
+      "end": 1806.62,
+      "speaker": "PERSON_C",
+      "text": "When you're doing software engineering, you're optimizing, so local optima are bound to appear—well, not necessarily always, but they could definitely happen.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human",
+      "korean_text": "소프트웨어 엔지니어링 할 때 그 최적화 하니까 로컬 오티머가 생길 거 아니야 무조건, 무조건은 아니지만 어쨌든 생길 수 있잖아"
+    },
+    {
+      "start": 1806.62,
+      "end": 1809.77,
+      "speaker": "PERSON_C",
+      "text": "So that's why I thought there was a connection.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그래서  그러니까  그래서 관련이 있다고 생각했었어",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1809.77,
+      "end": 1819.56,
+      "speaker": "PERSON_C",
+      "text": "When I first came up with this idea, I figured that no matter what problem you're solving, local optima and global optima would always be present.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": "맨 처음에 이 아이디어를 생각했을 때 어떤 문제를 풀든간에 해도  로컬옵티마와 글로벌 옵티마는 항상 있을 것 같아서",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1819.56,
+      "end": 1820.3,
+      "speaker": "PERSON_C",
+      "text": "That's why.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "그래서",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1820.3,
+      "end": 1831.54,
+      "speaker": "PERSON_D",
+      "text": "I do think it's fundamentally possible, but I feel like our perspectives are a bit different.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "나도 근본적으로 당연히 가능성 있다고 생각을 했는데 약간 좀 관점이 좀 다르신 것 같아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1831.54,
+      "end": 1842.47,
+      "speaker": "PERSON_C",
+      "text": "I think we need to get more specific—about exactly which problem we're trying to solve, we really need to be more concrete here.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human",
+      "korean_text": "좀 더 구체적으로 해야 될 것 같긴 해  그 문제를 어떤 문제를 풀 것에 대해서  좀 더 구체적으로 해야될 것 같아"
+    },
+    {
+      "start": 1842.47,
+      "end": 1848.62,
+      "speaker": "PERSON_C",
+      "text": "Something like, if we follow what Professor said, and apply this idea...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 뭔가 교수님이 말씀하신 대로 만약에 이 아이디어를 한다면",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1848.62,
+      "end": 1854.44,
+      "speaker": "PERSON_A",
+      "text": "Something about connecting it to GP, which we recently learned about, might also be possible.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 뭔가 최근에 배운 GP랑 연관을 시킬 수도 있을 것 같기도 하고",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1854.44,
+      "end": 1856.4,
+      "speaker": "PERSON_C",
+      "text": "GP?",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": " GP?"
+    },
+    {
+      "start": 1856.4,
+      "end": 1858.06,
+      "speaker": "PERSON_A",
+      "text": "That one, the most recent one,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " 그 최근에 제일 최근에"
+    },
+    {
+      "start": 1858.06,
+      "end": 1859.26,
+      "speaker": "PERSON_C",
+      "text": "Oh, Genetic Programming.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아 Genetic Programming",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1859.26,
+      "end": 1862.34,
+      "speaker": "PERSON_A",
+      "text": "We did genetic programming, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " Genetic programming에 대해서 했잖아"
+    },
+    {
+      "start": 1862.34,
+      "end": 1871.4,
+      "speaker": "PERSON_A",
+      "text": "Back then, the professor explained that in GP, you have to initialize programs represented by trees.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "korean_text": "그때 교수님이 좀 설명하신 게 tree로 대표되는 프로그램을 Initialize 해야 되는 거잖아  GP에서는",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1871.4,
+      "end": 1873.28,
+      "speaker": "PERSON_C",
+      "text": "Oh right, and that kind of thing.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human",
+      "korean_text": " 아 그렇네 또 그런 건"
+    },
+    {
+      "start": 1873.28,
+      "end": 1882.94,
+      "speaker": "PERSON_A",
+      "text": "But right now, in the initialization phase, they say you can actually build the tree using CNF, so that would be sufficient on its own.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human",
+      "korean_text": " 근데 그 지금 Initialization 하는 부분에서  cnf를 이용해 가지고 뭔가 트리를 만들 수 있다고 한다면  그 자체로 충분히"
+    }
+  ]
+}

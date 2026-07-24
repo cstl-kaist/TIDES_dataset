@@ -1,0 +1,4684 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 2,
+      "speaker": "PERSON_B",
+      "text": "Hello, my name is Casey",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 2,
+      "end": 4,
+      "speaker": "PERSON_C",
+      "text": " Hi, my names Charlie.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 4,
+      "end": 6,
+      "speaker": "PERSON_E",
+      "text": "Hi, My name is Riley",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 6,
+      "end": 8,
+      "speaker": "PERSON_A",
+      "text": "Hi, I'm Morgan",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 8,
+      "end": 10,
+      "speaker": "PERSON_D",
+      "text": "Hi, i'm Dakota",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 10,
+      "end": 12,
+      "speaker": "PERSON_E",
+      "text": " Okay so...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 12,
+      "end": 14,
+      "speaker": "PERSON_B",
+      "text": " This is our third meeting.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 14,
+      "end": 16,
+      "speaker": "PERSON_E",
+      "text": " Oh yeah, great.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 16,
+      "end": 28,
+      "speaker": "PERSON_E",
+      "text": "What I did was like  kind of like  plan what things we need to do  and then think about  how could we like divide the work so",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 28,
+      "end": 35.92,
+      "speaker": "PERSON_C",
+      "text": "so we could start coding like each person can do something individually",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 35.92,
+      "end": 42,
+      "speaker": "PERSON_E",
+      "text": "because like next week we have like already have to something to present  so that will come quickly so",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 42.72,
+      "end": 50.96,
+      "speaker": "PERSON_C",
+      "text": "or maybe we won't but like that was on the course yeah yeah there's  some kind of feedback",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 50.96,
+      "end": 74.82,
+      "speaker": "PERSON_E",
+      "text": "yeah it says like project feedback next week so i don't know but  i thought that like this part could be like like one's job so like uh so uh the thing i was  thinking was that like we need to make like each person's work like separate from its author so like we could like work on those like simultaneously.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 74.82,
+      "end": 82.18,
+      "speaker": "PERSON_C",
+      "text": "So no one needs to wait until someone is finished",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 82.18,
+      "end": 102.82,
+      "speaker": "PERSON_E",
+      "text": "Yeah, so this part could be once one person's job so handling the speech to  text and the weather api and generating a prompt from those and we should like decide uh like",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 104.9,
+      "end": 124.52,
+      "speaker": "PERSON_E",
+      "text": "during this meeting meaning like what kind of structure the prompt has so that the next  person who uses the prompt will like know what kind or they can like take a test  because they know what kind of prompt they will have.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 125.52,
+      "end": 127.52,
+      "speaker": "PERSON_E",
+      "text": " So this could be one job,",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 128.52,
+      "end": 134.68,
+      "speaker": "PERSON_E",
+      "text": "then this could be like one person's thing like",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 138.34,
+      "end": 158.14,
+      "speaker": "PERSON_E",
+      "text": "So they have the prompt and  they have to  have the cloud database  I call it database but we don't have to have an actual database, it can be just a text file or something like LOCATION_17 or something.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 158.14,
+      "end": 178.74,
+      "speaker": "PERSON_E",
+      "text": "But a file where the clothes are and the AI will decide what are the right indexes of clothes based on the prompt  and will output the IDs.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 180.26,
+      "end": 186.9,
+      "speaker": "PERSON_E",
+      "text": "And the Arduino...  So that's one person's job would be that.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 188.3,
+      "end": 196.42,
+      "speaker": "PERSON_E",
+      "text": "And then the Arduino  would have two primary functions.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 196.42,
+      "end": 200.42,
+      "speaker": "PERSON_E",
+      "text": " One would be like when they know the right IDs,",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 205.06,
+      "end": 207.55,
+      "speaker": "PERSON_E",
+      "text": "lighting up the right hangers.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 207.55,
+      "end": 214.34,
+      "speaker": "PERSON_E",
+      "text": "So to do that you need to know like where each LOCATION_36 is and stuff like that.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 214.34,
+      "end": 223.58,
+      "speaker": "PERSON_E",
+      "text": " And another function of the Arduino is know when a LOCATION_36 is lifted.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 223.58,
+      "end": 240.24,
+      "speaker": "PERSON_E",
+      "text": "So that would be another person's thing, because I think the Arduino things take the most time  because you have to actually test it with the physical thing.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 240.24,
+      "end": 246.34,
+      "speaker": "PERSON_E",
+      "text": " So I think two persons could do the Arduino stuff.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 246.34,
+      "end": 256.84,
+      "speaker": "PERSON_C",
+      "text": " Was the LOCATION_36 present now meant to be only for like when the system is on and when the person like lifts it to select something?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 256.84,
+      "end": 261.58,
+      "speaker": "PERSON_C",
+      "text": " Or is it also for like the hangers that are out or washing?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 261.58,
+      "end": 270.24,
+      "speaker": "PERSON_E",
+      "text": " In my opinion, like the system wouldn't know the difference.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 270.24,
+      "end": 282.24,
+      "speaker": "PERSON_C",
+      "text": " Yeah but like there was talk at some point about, or I think the professor also mentioned it that it could be fun for the user to be able to pick something.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 282.24,
+      "end": 304,
+      "speaker": "PERSON_E",
+      "text": "so so so i think we should do only the big thing so like we didn't we wouldn't have like  hangers that are not there so because like like that's uh that's not fun to demo okay so",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 305.44,
+      "end": 305.54,
+      "speaker": "PERSON_C",
+      "text": "So we eliminate the problem of having hangers be like washed?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 310.4,
+      "end": 314.92,
+      "speaker": "PERSON_E",
+      "text": "Yeah, I think that's the best.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 314.92,
+      "end": 318,
+      "speaker": "PERSON_E",
+      "text": " We can include that later if we have time.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 318,
+      "end": 320,
+      "speaker": "PERSON_C",
+      "text": " Okay, yeah that sounds like a good idea.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 320,
+      "end": 327.08,
+      "speaker": "PERSON_E",
+      "text": " But I think we should for now just do the basic things to make it work.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 327.08,
+      "end": 330.52,
+      "speaker": "PERSON_B",
+      "text": "So right now the condition is all of the clothes are there.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 330.52,
+      "end": 334.28,
+      "speaker": "PERSON_E",
+      "text": " Yeah, I think that's the best way to handle this.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 335.72,
+      "end": 345.24,
+      "speaker": "PERSON_B",
+      "text": "So if you lift up a clothes, so rather than going from the speech direction,  if the user decides to pick up the clothes",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 345.24,
+      "end": 349.48,
+      "speaker": "PERSON_B",
+      "text": " to see which one of these clothes go along with the other clothes,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 349.84,
+      "end": 355.84,
+      "speaker": "PERSON_B",
+      "text": "then the arrow goes from the Arduino  to the prompt or the LLM.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 362.64,
+      "end": 364.82,
+      "speaker": "PERSON_E",
+      "text": "So like I put here like example prompt so like we have two options",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 364.82,
+      "end": 371.1,
+      "speaker": "PERSON_E",
+      "text": " so a prompt number one is when you haven't picked any yet",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 371.1,
+      "end": 385.02,
+      "speaker": "PERSON_E",
+      "text": "and option number two is when  you have picked some clothes already  and you need to know like what else do I wear.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 386.02,
+      "end": 387.44,
+      "speaker": "PERSON_E",
+      "text": " So, like...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 390.42,
+      "end": 400.68,
+      "speaker": "PERSON_E",
+      "text": " I guess the selecting hangers is kind of like a way to develop the conversation further.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 400.68,
+      "end": 416.44,
+      "speaker": "PERSON_E",
+      "text": "So I think it should remember the old things you said to it and then based on what you  pick, it can develop its decision code.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 416.44,
+      "end": 422.22,
+      "speaker": "PERSON_C",
+      "text": " Like also memory of the previously picked algorithm that the system has offered?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 422.22,
+      "end": 423.22,
+      "speaker": "PERSON_B",
+      "text": " Also memorizes?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 423.22,
+      "end": 426.62,
+      "speaker": "PERSON_E",
+      "text": " Yeah yeah yeah, I think so.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 426.62,
+      "end": 432.8,
+      "speaker": "PERSON_E",
+      "text": "like it knows it has a chat history basically",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 432.8,
+      "end": 438.88,
+      "speaker": "PERSON_B",
+      "text": "what I'm scared is that I agree with the like having the memories of the past clothes but if it goes into the prompt then it will have the memory of the weather and the schedule",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 438.88,
+      "end": 446.22,
+      "speaker": "PERSON_C",
+      "text": "yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 446.22,
+      "end": 447.6,
+      "speaker": "PERSON_B",
+      "text": "so it would have the weather",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 447.6,
+      "end": 449.24,
+      "speaker": "PERSON_B",
+      "text": "what if the weather changes again",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 449.24,
+      "end": 450.62,
+      "speaker": "PERSON_B",
+      "text": "is it too minor to consider?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 450.62,
+      "end": 463.42,
+      "speaker": "PERSON_E",
+      "text": " Yeah, I think like for this use case or like we won't use this long enough for the weather to change.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 464.26,
+      "end": 468.1,
+      "speaker": "PERSON_E",
+      "text": " So I think it's fine if you...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 468.1,
+      "end": 488.18,
+      "speaker": "PERSON_C",
+      "text": "Can there be like a hierarchy so that the memory serves as a way to make the system know which clothes the user likes most?  but then in the hierarchy weather is most likely the top priority  so then it would filter out favorite clothes in favor of weather",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 488.18,
+      "end": 495.98,
+      "speaker": "PERSON_E",
+      "text": "yeah but that can be hard to prompt engineer like a hierarchy  because like",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 495.98,
+      "end": 499.04,
+      "speaker": "PERSON_C",
+      "text": " yeah okay yeah because that would need to be in the prompt",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 499.04,
+      "end": 504.52,
+      "speaker": "PERSON_B",
+      "text": "wait why don't we have the favorite clothes  in the code's database",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 504.52,
+      "end": 508.52,
+      "speaker": "PERSON_C",
+      "text": " Yeah, we can just like hardcode them.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 508.52,
+      "end": 511.52,
+      "speaker": "PERSON_C",
+      "text": " Yeah, so then we don't need the memory.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 511.52,
+      "end": 513.52,
+      "speaker": "PERSON_E",
+      "text": " We're like favorite true-falses.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 515.52,
+      "end": 516.52,
+      "speaker": "PERSON_E",
+      "text": " That's true.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 516.52,
+      "end": 517.52,
+      "speaker": "PERSON_D",
+      "text": " That makes sense.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 517.52,
+      "end": 523.52,
+      "speaker": "PERSON_D",
+      "text": " And also when we are doing demo, we cannot show the history.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 523.52,
+      "end": 527.52,
+      "speaker": "PERSON_B",
+      "text": " Yeah, the thing is the professor also mentioned that it's a five minutes demo.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 527.52,
+      "end": 532.52,
+      "speaker": "PERSON_B",
+      "text": " So we should have a project that's best to show that five minutes.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 532.52,
+      "end": 540.92,
+      "speaker": "PERSON_E",
+      "text": "minutes yeah so it doesn't really matter if the weather changes or",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 540.92,
+      "end": 545.16,
+      "speaker": "PERSON_C",
+      "text": "we need to remember that it's only a five minute demo and that the professor wanted us to make something very simple that works and not grand ideas",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 545.16,
+      "end": 552.52,
+      "speaker": "PERSON_B",
+      "text": "so i guess like for the demo we do two different weathers",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 552.52,
+      "end": 561.16,
+      "speaker": "PERSON_C",
+      "text": "yeah yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 561.16,
+      "end": 578.16,
+      "speaker": "PERSON_E",
+      "text": "Because the weather API will have a location  So I think we should hardcode the location so that we can change it.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 578.16,
+      "end": 584.16,
+      "speaker": "PERSON_E",
+      "text": "So we can be like, okay now we are in River and now we're in LOCATION_27.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 584.16,
+      "end": 589.16,
+      "speaker": "PERSON_C",
+      "text": " That makes sense because the closet would be in the location of person's home.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 589.16,
+      "end": 600.98,
+      "speaker": "PERSON_B",
+      "text": "So I guess like the developer side, you know when we were doing the assistant developer user, the developer would always know that this is River",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 600.98,
+      "end": 604.92,
+      "speaker": "PERSON_B",
+      "text": "When we get the API it has to be River",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 604.92,
+      "end": 611.84,
+      "speaker": "PERSON_D",
+      "text": " Also we can add the personal database beside the clothes.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 611.84,
+      "end": 614.6,
+      "speaker": "PERSON_D",
+      "text": "goes in the codes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 614.6,
+      "end": 622.72,
+      "speaker": "PERSON_D",
+      "text": "Yeah, you can put the location and like gender, skin.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 622.72,
+      "end": 622.82,
+      "speaker": "PERSON_E",
+      "text": "Yeah that can all be in the developer prompt.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 622.82,
+      "end": 636.52,
+      "speaker": "PERSON_D",
+      "text": "Where is the developer's prompt in the UML chart",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 636.52,
+      "end": 651.8,
+      "speaker": "PERSON_E",
+      "text": "It's part of the prompt like we have to decide like does like does this person do with the developer a prompt or does this person do it but it doesn't really matter too much which one yeah it has to be llm person",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 651.8,
+      "end": 657.88,
+      "speaker": "PERSON_B",
+      "text": "llm person should do it. the person with the LLM because they are like experimenting with it",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 657.88,
+      "end": 657.98,
+      "speaker": "PERSON_E",
+      "text": "more yeah sure yeah all right um",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 657.98,
+      "end": 658.08,
+      "speaker": "PERSON_B",
+      "text": "where is that is that",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 658.08,
+      "end": 669.8,
+      "speaker": "PERSON_E",
+      "text": "so uh i made a new figma i can share it to everyone",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 669.8,
+      "end": 700.36,
+      "speaker": "PERSON_D",
+      "text": "i'm a bit confused that oh when we use the database like for example we did RAG and like vector db in the class was it different from the prompt using the database thing so i'm confused that which should we like add those like text of the clothes and personal data also in the prompt",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 700.36,
+      "end": 714.28,
+      "speaker": "PERSON_E",
+      "text": "yeah we should like it's uh so we should  like put it in a text form uh like straight to the prompt so so like just just text",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 716.44,
+      "end": 725.16,
+      "speaker": "PERSON_D",
+      "text": "not turning into like chroma db here no need embedding",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 726.16,
+      "end": 727.62,
+      "speaker": "PERSON_E",
+      "text": "I don't think it is in the...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 727.62,
+      "end": 730.04,
+      "speaker": "PERSON_E",
+      "text": "The easiest way is just to put it to the prompt.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 730.04,
+      "end": 735.16,
+      "speaker": "PERSON_B",
+      "text": " Wait, right now to get the weather do we have to use RAG?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 735.16,
+      "end": 744.16,
+      "speaker": "PERSON_E",
+      "text": "No no, we can use some weather API like there are some...",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 744,
+      "end": 758.96,
+      "speaker": "PERSON_E",
+      "text": "So the AI doesn't have to know where the weather data is from, it can just be put to the prompt and it will just like accept it is this truth so they're like uh",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 760.96,
+      "end": 767.52,
+      "speaker": "PERSON_E",
+      "text": " i have personally used the open weather map but like is it for like everywhere in the world",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 767.52,
+      "end": 794.8,
+      "speaker": "PERSON_E",
+      "text": "yeah but uh it yeah 1000 api calls per day for free but i i don't remember how  how you have to like register for it but it should be should be easy enough so so like we so the software will use this api to like find the weather and just uh use it as a prompt to the ai",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 796.08,
+      "end": 796.1800000000001,
+      "speaker": "PERSON_B",
+      "text": "yeah like how we got star wars data yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 796.1800000000001,
+      "end": 803.52,
+      "speaker": "PERSON_E",
+      "text": "yeah yeah it's exactly like that",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 803.52,
+      "end": 805.53,
+      "speaker": "PERSON_C",
+      "text": "And it updates in real time",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 805.53,
+      "end": 806.45,
+      "speaker": "PERSON_C",
+      "text": "yeah it does",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 806.45,
+      "end": 812.16,
+      "speaker": "PERSON_C",
+      "text": "yeah so then when we are doing the demo we're using real life weather data",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 812.16,
+      "end": 818.48,
+      "speaker": "PERSON_C",
+      "text": "yeah but how can we also demo it for another weather",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 818.48,
+      "end": 824.32,
+      "speaker": "PERSON_E",
+      "text": "we you can just like look up a place where it's like rainy and and uh and like you use that location",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 824.32,
+      "end": 831.44,
+      "speaker": "PERSON_C",
+      "text": "but then we need to like make the system so that we can change",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 848.74,
+      "end": 864.98,
+      "speaker": "PERSON_C",
+      "text": "like like yeah we have like one text one test location so which is still winter oh sure it's yeah it's it's colder but it can be similar yeah like if we pick  somewhere in LOCATION_21 it's gonna be cold yeah yeah we can also we can like LOCATION_22",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 864.98,
+      "end": 865.08,
+      "speaker": "PERSON_B",
+      "text": "We can pick Innovation Center",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 865.08,
+      "end": 870.16,
+      "speaker": "PERSON_E",
+      "text": "yeah yeah yeah it doesn't really matter",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 870.16,
+      "end": 872.5,
+      "speaker": "PERSON_E",
+      "text": "it can be anywhere",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 872.5,
+      "end": 878.74,
+      "speaker": "PERSON_D",
+      "text": "Science Park because we should bring our clothes so we have we should like choose warm weather  yeah warm country",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 889.74,
+      "end": 889.84,
+      "speaker": "PERSON_B",
+      "text": "you guys can have another piece because there was 10 pieces which is perfect i had one more but you can have more",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 889.84,
+      "end": 889.94,
+      "speaker": "PERSON_C",
+      "text": "you should have more",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 889.94,
+      "end": 894.5,
+      "speaker": "PERSON_B",
+      "text": "oh it's okay",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 894.5,
+      "end": 918.42,
+      "speaker": "PERSON_E",
+      "text": "but yeah you can you could do fun stuff with the weather api like they're like some uh  i don't know oh wow ai weather assistant okay okay well let's not look too close to that",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 918.42,
+      "end": 921.48,
+      "speaker": "PERSON_C",
+      "text": " Do you have anything else to say?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 921.48,
+      "end": 923.86,
+      "speaker": "PERSON_E",
+      "text": " Yeah I draw the circuit.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 923.86,
+      "end": 925.86,
+      "speaker": "PERSON_C",
+      "text": " Oh, you did that too?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 925.86,
+      "end": 942.86,
+      "speaker": "PERSON_E",
+      "text": "So thing is like if we want to use...  So it depends how many hangers we will use but like we could just use like two of the  Arduino's that we already have and then we would have 12 ports to use.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 942.86,
+      "end": 942.96,
+      "speaker": "PERSON_C",
+      "text": "Yeah that's if we use his idea of doing the circuits",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 942.96,
+      "end": 947.1,
+      "speaker": "PERSON_E",
+      "text": "with the resistors right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 947.1,
+      "end": 955.42,
+      "speaker": "PERSON_D",
+      "text": "do you mean that we use several arduino's and put into",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 955.42,
+      "end": 969.02,
+      "speaker": "PERSON_E",
+      "text": "yeah so so we can just like put them to like different ports and like like that's  that's it like like because they don't have like communicate because like the",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 978.26,
+      "end": 979.26,
+      "speaker": "PERSON_E",
+      "text": " the code will be running on the laptop so it's completely fine to use multiple ones. Yeah.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 979.26,
+      "end": 995.32,
+      "speaker": "PERSON_E",
+      "text": "So the basic idea here is exactly the same as we learned today, to detect the voltage  of a resistor.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 995.32,
+      "end": 1001.56,
+      "speaker": "PERSON_E",
+      "text": " resistor so should be very simple so here",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1007.56,
+      "end": 1011.16,
+      "speaker": "PERSON_D",
+      "text": "is that the diode?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1011.16,
+      "end": 1014.36,
+      "speaker": "PERSON_E",
+      "text": "yeah that's a diode yeah and that's uh that's led and that's a resistor",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1014.36,
+      "end": 1018.68,
+      "speaker": "PERSON_D",
+      "text": "so is there no switch",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1018.68,
+      "end": 1023.36,
+      "speaker": "PERSON_E",
+      "text": " So my idea is that like...",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1025.82,
+      "end": 1028.28,
+      "speaker": "PERSON_E",
+      "text": " Is there like a board I could draw to?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1035.64,
+      "end": 1038.18,
+      "speaker": "PERSON_C",
+      "text": " You need to speak loudly for the recording.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 1038.18,
+      "end": 1045.66,
+      "speaker": "PERSON_E",
+      "text": " Okay, so here is the Arduino and here is some ports.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1051.42,
+      "end": 1067.42,
+      "speaker": "PERSON_E",
+      "text": "I, the diagram I would like the ones that can do the... I don't remember the name but like the...  You know the square signal thing, but like that doesn't really matter to us  but like if we want to have dimmer lights, we could do those.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1067.42,
+      "end": 1073.1,
+      "speaker": "PERSON_E",
+      "text": " So and here we have ground",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1084.1,
+      "end": 1088.01,
+      "speaker": "PERSON_E",
+      "text": "And here we have the A1, A2 so analog pins and so on.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1088.01,
+      "end": 1091.1,
+      "speaker": "PERSON_E",
+      "text": "And yeah, we would have to have resistors.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1091.1,
+      "end": 1096.1,
+      "speaker": "PERSON_E",
+      "text": " So these resistors that are connected to the ground would be identical.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1096.1,
+      "end": 1100.25,
+      "speaker": "PERSON_E",
+      "text": "So this would be like each,",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1100.25,
+      "end": 1102.25,
+      "speaker": "PERSON_E",
+      "text": "I don't know,",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1102.25,
+      "end": 1107.78,
+      "speaker": "PERSON_E",
+      "text": "like 100 ohm or something like that.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1107.78,
+      "end": 1118.86,
+      "speaker": "PERSON_E",
+      "text": " And here from the pins it would have circuits that are open and like this.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1118.86,
+      "end": 1128.12,
+      "speaker": "PERSON_E",
+      "text": " So the idea is that like each LOCATION_36 would close a circuit.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1128.12,
+      "end": 1135.96,
+      "speaker": "PERSON_E",
+      "text": "So here is the LOCATION_36 and when it's there, it closes the circuit and electricity will flow",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1136.96,
+      "end": 1145.68,
+      "speaker": "PERSON_E",
+      "text": "And when it closes circuit, here is a resistor and a LED.  So when it closes the circuit...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1145.68,
+      "end": 1146.68,
+      "speaker": "PERSON_C",
+      "text": " At least on the LOCATION_36?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1146.68,
+      "end": 1175.62,
+      "speaker": "PERSON_E",
+      "text": "Yeah, yeah.  Or like we could put the lead to the rack as well but I think it should be here because like that's cool to have a led like in the LOCATION_36 and the resistor has to be there anyway  so why not put the LEDs there as well.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1175.62,
+      "end": 1183.62,
+      "speaker": "PERSON_E",
+      "text": " So the LOCATION_36 will close the circuit and electricity will flow.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1183.62,
+      "end": 1186.62,
+      "speaker": "PERSON_D",
+      "text": " So it's like the pull-up resistor connecting?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1186.62,
+      "end": 1204.18,
+      "speaker": "PERSON_E",
+      "text": "Yeah, exactly.  And this pin here to which it's connected  will know the resistance of the LOCATION_36 and each LOCATION_36 has a different resistor.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1204.18,
+      "end": 1216.02,
+      "speaker": "PERSON_E",
+      "text": " So it knows exactly in which place each LOCATION_36 is.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1217.66,
+      "end": 1221.02,
+      "speaker": "PERSON_B",
+      "text": "How does the LOCATION_36 close the circuit?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1221.02,
+      "end": 1222.82,
+      "speaker": "PERSON_B",
+      "text": "Will there be a switch?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1222.82,
+      "end": 1238.26,
+      "speaker": "PERSON_E",
+      "text": "No, no. I think we can like if here is the rack and here comes the wires and we can divide the rack to how many hangers we want to have",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1238.26,
+      "end": 1248.9,
+      "speaker": "PERSON_E",
+      "text": "We can have metal or copper plates here  Like this where the wires come from",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1248.9,
+      "end": 1270.33,
+      "speaker": "PERSON_E",
+      "text": "And then the LOCATION_36 can have like here metal thing, here metal thing, a resistor and a led. Like this. So when it goes there the metal things will touch and it will close the circuit.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1270.33,
+      "end": 1274.96,
+      "speaker": "PERSON_E",
+      "text": "I think that's the most simple way to do it.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1274.96,
+      "end": 1278.72,
+      "speaker": "PERSON_C",
+      "text": " Yeah and that's also like kind of wireless.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1278.72,
+      "end": 1301.92,
+      "speaker": "PERSON_E",
+      "text": "Yeah, yeah and it's like fool proof like it doesn't need any like buttons or anything  because like with buttons you'd have like really strict placement so if there's a button here you have to have the LOCATION_36 like right where it is and with the right pressure and stuff like that  but with this you can put it like anywhere in here",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1301.92,
+      "end": 1311.52,
+      "speaker": "PERSON_D",
+      "text": "but like i think we should test it so yeah",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1311.52,
+      "end": 1332.56,
+      "speaker": "PERSON_D",
+      "text": "uh i i am concerned that if if we if we're like there are loose contacts then the register resistance can be like not our intent it can be different when the contact is like very small",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1333.28,
+      "end": 1384.08,
+      "speaker": "PERSON_E",
+      "text": "okay yeah true true yeah but like because like if there is about 10 hangers  and so the resolution is 1000 so it is like 100 each i think that's enough  like like and we could like also measure the average over time so so like for like  i don't know like 10 milliseconds and at the average of that i think we should be able to have  like close enough approximation to identify the hangers i think but we should test it",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1384.08,
+      "end": 1384.1799999999998,
+      "speaker": "PERSON_B",
+      "text": "maybe you can use aluminum foil",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1384.1799999999998,
+      "end": 1391.36,
+      "speaker": "PERSON_E",
+      "text": "yeah true true yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1391.36,
+      "end": 1391.4599999999998,
+      "speaker": "PERSON_B",
+      "text": "that's because they're very like malleable yeah",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1391.4599999999998,
+      "end": 1397.68,
+      "speaker": "PERSON_E",
+      "text": "so we can just like yeah true yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1397.68,
+      "end": 1401.36,
+      "speaker": "PERSON_B",
+      "text": "l what's the second uh  stick",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1401.36,
+      "end": 1405.6,
+      "speaker": "PERSON_E",
+      "text": "oh that was like no that was that was like like demonstrating how the button would work",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1405.6,
+      "end": 1409.2,
+      "speaker": "PERSON_C",
+      "text": "so it's better in terms of where to place the LOCATION_36",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1409.2,
+      "end": 1413.6,
+      "speaker": "PERSON_E",
+      "text": "yeah because like you can place anywhere in here so",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1413.6,
+      "end": 1425.6,
+      "speaker": "PERSON_B",
+      "text": "if we put the button on the like in it's a convex convex surface  it can yeah gently move into the spot",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1425.6,
+      "end": 1463.6,
+      "speaker": "PERSON_E",
+      "text": "Sure, but I think like, in order to make that work, because we would need to have buttons that are like  work with the right amount of pressure. And also the thing with this is like this is basically a  button right this is like like basically because yeah because it does exactly what the button does  it closes the circuit so if we would have a button here it would just be like having an extra step",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1463.6,
+      "end": 1473.6,
+      "speaker": "PERSON_E",
+      "text": "so it could just be this and then have something to press this down",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1478.04,
+      "end": 1479.41,
+      "speaker": "PERSON_C",
+      "text": "wait but how do we control the electricity in terms of like the LED. lighting up?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1479.41,
+      "end": 1480.04,
+      "speaker": "PERSON_C",
+      "text": "So it doesn't light up automatically?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1480.04,
+      "end": 1499.16,
+      "speaker": "PERSON_E",
+      "text": "So I thought about this and we should do it so that like to detect which LOCATION_36 is there, we should  do like checks. So like maybe once every second we could like",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1506.72,
+      "end": 1520.34,
+      "speaker": "PERSON_E",
+      "text": "like flow electricity through for like one millisecond so you wouldn't see the blink so it's such a short time so that you wouldn´t see the LED blinking because it would like  go through detect if it's there and then like close it immediately",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1520.34,
+      "end": 1523.3,
+      "speaker": "PERSON_C",
+      "text": " Yeah, and if it's not there it would not fall.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1523.3,
+      "end": 1534.1,
+      "speaker": "PERSON_E",
+      "text": "Huh?  Yeah yeah so it's yeah yeah so if it doesn't the voltage is zero, yeah.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1534.1,
+      "end": 1540.2,
+      "speaker": "PERSON_C",
+      "text": " There's a lot of logistics or like logics.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 1540.2,
+      "end": 1559.7,
+      "speaker": "PERSON_E",
+      "text": "but like I think we should be able to do the checks like and and like it doesn't  really matter if you can see that blink for such a second and that's like yeah",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1559.7,
+      "end": 1572.24,
+      "speaker": "PERSON_E",
+      "text": "yeah and we could do something fun with it too like we would have like LED  lights like going like it look cool to like to have it blink.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1572.24,
+      "end": 1572.34,
+      "speaker": "PERSON_B",
+      "text": "Wait can we use NeoPixels?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1572.34,
+      "end": 1576.4,
+      "speaker": "PERSON_E",
+      "text": "Oh yeah yeah yeah we can.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1578,
+      "end": 1582.82,
+      "speaker": "PERSON_B",
+      "text": "Okay because when you say LED like I was thinking the LED that we were using in class and they looks so lame",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1582.82,
+      "end": 1582.9199999999998,
+      "speaker": "PERSON_E",
+      "text": "yeah yeah yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1582.9199999999998,
+      "end": 1591.04,
+      "speaker": "PERSON_B",
+      "text": "okay just to make sure yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1591.04,
+      "end": 1606.8,
+      "speaker": "PERSON_E",
+      "text": "it can be like what whatever but one thing with with the the diodes uh the diodes is that like you have to place the LOCATION_36 the right way so like you how to put it like this and not this so because uh the electricity would flow",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1606.8,
+      "end": 1610.46,
+      "speaker": "PERSON_B",
+      "text": "I think that's fine.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 1610.46,
+      "end": 1613.76,
+      "speaker": "PERSON_B",
+      "text": "We like alignment.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 1613.76,
+      "end": 1617.43,
+      "speaker": "PERSON_E",
+      "text": "Yeah, yeah, that's another problem.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1617.43,
+      "end": 1623.84,
+      "speaker": "PERSON_E",
+      "text": "Yeah, but yeah, I think this is the most simple way to do it.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1625.2,
+      "end": 1627.52,
+      "speaker": "PERSON_D",
+      "text": "Is that each sections are matching with each analog pin?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1637.62,
+      "end": 1664.34,
+      "speaker": "PERSON_E",
+      "text": "yeah yeah so so so here we have section one section two section three and section one is for port one and section two is for for port two and  with these it's uh so if if you want to dim the lights we should do like i think it's like three four five and ten like six ten eleven or something like that the ones that can do the dimming",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1664.34,
+      "end": 1668.26,
+      "speaker": "PERSON_B",
+      "text": "wait right now there are six analog pins in the Arduino",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1668.26,
+      "end": 1672.18,
+      "speaker": "PERSON_B",
+      "text": "yeah does that mean we can only use six hangers for one",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1679.62,
+      "end": 1687.3,
+      "speaker": "PERSON_E",
+      "text": "yeah but we can use two Arduino or up to three",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1687.3,
+      "end": 1693.54,
+      "speaker": "PERSON_C",
+      "text": "yeah but for the scope of this project yeah i i think i think 2 is okay because if we have more than that then we need a huge rack",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1693.54,
+      "end": 1699.38,
+      "speaker": "PERSON_B",
+      "text": "then we can show that in the demo yeah it's just for",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1699.38,
+      "end": 1721.94,
+      "speaker": "PERSON_E",
+      "text": "like yeah you could have like really many but the thing is also that like the more hangers  you have the smaller the difference between the resistors would be so that it would be be harder to recognize which one is which.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1721.94,
+      "end": 1721.94,
+      "speaker": "PERSON_E",
+      "text": "But yeah, I think with 12 it's still okay",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1730.88,
+      "end": 1734.78,
+      "speaker": "PERSON_D",
+      "text": "I have one more question.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1734.78,
+      "end": 1747.06,
+      "speaker": "PERSON_D",
+      "text": "To read analog values, we have to connect the right circuit to the  5V is it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1747.06,
+      "end": 1762.06,
+      "speaker": "PERSON_E",
+      "text": "No, these...  So we can have digital output in a sense that it's 0 or 5V.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1762.06,
+      "end": 1769.06,
+      "speaker": "PERSON_E",
+      "text": "So if it be connected to the 5V-volt it would be always 5V and LED would be on.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1769.06,
+      "end": 1775.1,
+      "speaker": "PERSON_D",
+      "text": " But then it will directly have a current through the LOCATION_36.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1775.1,
+      "end": 1782.9,
+      "speaker": "PERSON_D",
+      "text": " So always when we put on the pole, then it would light up.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1782.9,
+      "end": 1786.22,
+      "speaker": "PERSON_D",
+      "text": " But we have to control the lights.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 1786.22,
+      "end": 1806.34,
+      "speaker": "PERSON_E",
+      "text": "Yeah, that's why we don't use the 5-volt pin,  but we use the regular pins that are like either It's either 0V or 5V so we can control that whether it's 0V or 5V",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1806.34,
+      "end": 1813.34,
+      "speaker": "PERSON_B",
+      "text": "The digital pin you mean?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1813.34,
+      "end": 1813.4399999999998,
+      "speaker": "PERSON_E",
+      "text": "Yeah, yeah. So you know the lots of pins like on the right side.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1813.4399999999998,
+      "end": 1813.5399999999997,
+      "speaker": "PERSON_C",
+      "text": "I was 14",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1813.5399999999997,
+      "end": 1823.04,
+      "speaker": "PERSON_E",
+      "text": "Yeah from 1 to 14.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1823.24,
+      "end": 1827.84,
+      "speaker": "PERSON_D",
+      "text": "That's why you said like let's turn on only for one milli second",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1827.84,
+      "end": 1833.2,
+      "speaker": "PERSON_E",
+      "text": "Yeah, so we can do checks if the hangers are there",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1833.2,
+      "end": 1838.48,
+      "speaker": "PERSON_C",
+      "text": " Because otherwise if electricity is flowing, the LED is on.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1838.48,
+      "end": 1840.72,
+      "speaker": "PERSON_E",
+      "text": " Yeah, that's just a thing.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1840.72,
+      "end": 1847.84,
+      "speaker": "PERSON_E",
+      "text": " So we could have it always on but then the LED would be on too.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1847.84,
+      "end": 1851.44,
+      "speaker": "PERSON_D",
+      "text": " Oh, it's really cool.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 1851.44,
+      "end": 1857.74,
+      "speaker": "PERSON_D",
+      "text": "I thought of two circuits.  is always connected to the port and all the forwarding like...",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1857.74,
+      "end": 1865.58,
+      "speaker": "PERSON_E",
+      "text": " Yeah, it would be like... because if that was the case we would have like only one...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1865.58,
+      "end": 1866.86,
+      "speaker": "PERSON_D",
+      "text": " Double circuit.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1866.86,
+      "end": 1878.22,
+      "speaker": "PERSON_E",
+      "text": " Yeah, we could have like one metal part going all the way if it was okay to have the LED always on but",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1883.22,
+      "end": 1888.72,
+      "speaker": "PERSON_E",
+      "text": "But this is simple too",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1893.72,
+      "end": 1896.86,
+      "speaker": "PERSON_D",
+      "text": "The line will be really hard to organize inside the pole",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 1901.86,
+      "end": 1918.58,
+      "speaker": "PERSON_E",
+      "text": "Yeah, we can like put it underneath the rack  the rack like the wires so that like we have a lot of wires here and then like yeah it was  like this and then here come through and here come two and here and two and and and like that",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1918.58,
+      "end": 1918.6799999999998,
+      "speaker": "PERSON_D",
+      "text": "we can just use cable ties make the section",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1918.6799999999998,
+      "end": 1925.14,
+      "speaker": "PERSON_E",
+      "text": "yeah yeah it's fine yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1933.34,
+      "end": 1934.82,
+      "speaker": "PERSON_B",
+      "text": " I think we need to buy a rack because I feel like we need it throughout the whole, like five weeks right?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1934.82,
+      "end": 1942.1,
+      "speaker": "PERSON_E",
+      "text": "Yeah.  Yeah, I think like we can use like a wooden stick.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1942.1,
+      "end": 1944.04,
+      "speaker": "PERSON_D",
+      "text": " Yeah non-conductive.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1944.04,
+      "end": 1949.04,
+      "speaker": "PERSON_E",
+      "text": " Yeah, and some non-conductive material.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1949.04,
+      "end": 1964.54,
+      "speaker": "PERSON_E",
+      "text": "But like...  Like maybe like...  A bit about a meter long wooden stick is okay.  And like we can afford the demoing,",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1964.54,
+      "end": 1981.68,
+      "speaker": "PERSON_E",
+      "text": "we can just like put it somewhere or like have chairs on top of tables  and then just put it there with some tape or something to keep it.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1981.68,
+      "end": 1983.68,
+      "speaker": "PERSON_C",
+      "text": " It's not super clean.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1983.68,
+      "end": 1988.68,
+      "speaker": "PERSON_C",
+      "text": " In terms of making the model, it would be way too...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1988.68,
+      "end": 1996,
+      "speaker": "PERSON_E",
+      "text": " Yeah we would have to cut wood at like painting and stuff.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1996,
+      "end": 1999,
+      "speaker": "PERSON_D",
+      "text": " We can cut it from idea factory.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1999,
+      "end": 2002.68,
+      "speaker": "PERSON_D",
+      "text": " Wait, if someone would like to.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2002.68,
+      "end": 2009.72,
+      "speaker": "PERSON_E",
+      "text": " Like if we have time we can do that but like and like what do we do with it after the class?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2011.4,
+      "end": 2013,
+      "speaker": "PERSON_C",
+      "text": " We give it to the professor.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2013,
+      "end": 2014.28,
+      "speaker": "PERSON_E",
+      "text": " Yeah as a gift.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2015.48,
+      "end": 2023.4,
+      "speaker": "PERSON_B",
+      "text": "Wait wait I don't get it so that wood idea is that a prototype or that's the  the rack that we're going to use for the actual demo?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2023.4,
+      "end": 2026.76,
+      "speaker": "PERSON_E",
+      "text": " That's the final like we don't need it to look fancy.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2031.76,
+      "end": 2031.86,
+      "speaker": "PERSON_B",
+      "text": "But if we have it across this, it will look so weird.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2031.86,
+      "end": 2033.76,
+      "speaker": "PERSON_E",
+      "text": "Yeah, but like...",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2033.76,
+      "end": 2036.76,
+      "speaker": "PERSON_D",
+      "text": " Yeah maybe at least we should have...",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2036.76,
+      "end": 2039.74,
+      "speaker": "PERSON_E",
+      "text": "We can figure something out.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2039.74,
+      "end": 2041.76,
+      "speaker": "PERSON_E",
+      "text": "That's the problem.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2042.76,
+      "end": 2046.76,
+      "speaker": "PERSON_E",
+      "text": " We could have two tables stacked on top of each other.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2046.76,
+      "end": 2047.76,
+      "speaker": "PERSON_D",
+      "text": " Or we can just buy from Academic Plaza!",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2047.76,
+      "end": 2049.76,
+      "speaker": "PERSON_C",
+      "text": "That's sounds better.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 2050.76,
+      "end": 2050.86,
+      "speaker": "PERSON_D",
+      "text": " Maybe buying from LOCATION_9 will be a little bit...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2050.86,
+      "end": 2053.76,
+      "speaker": "PERSON_B",
+      "text": "I'll check how much it is",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2056.76,
+      "end": 2056.86,
+      "speaker": "PERSON_C",
+      "text": "It should be pretty cheap",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2056.86,
+      "end": 2063.76,
+      "speaker": "PERSON_E",
+      "text": "Yeah, but it has to be like a non-conducting material.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2063.76,
+      "end": 2066.76,
+      "speaker": "PERSON_B",
+      "text": " It shouldn't be metal.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2066.76,
+      "end": 2069.76,
+      "speaker": "PERSON_E",
+      "text": " Yeah, it's conductive.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2071.76,
+      "end": 2073.76,
+      "speaker": "PERSON_B",
+      "text": " What is it in Korean?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2073.76,
+      "end": 2075.16,
+      "speaker": "PERSON_B",
+      "text": "옷걸이 인가?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2075.16,
+      "end": 2076.76,
+      "speaker": "PERSON_B",
+      "text": "뭐라고 그러지?",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2078.76,
+      "end": 2080.76,
+      "speaker": "PERSON_B",
+      "text": "뭐라고 그러지?",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2080.76,
+      "end": 2087.14,
+      "speaker": "PERSON_D",
+      "text": "행거 플라스틱 행거",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2113.76,
+      "end": 2124.76,
+      "speaker": "PERSON_D",
+      "text": " Or we can just like tape even if it is metal, we can use...",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2124.76,
+      "end": 2126.76,
+      "speaker": "PERSON_B",
+      "text": " We can use like tape, yeah.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2126.76,
+      "end": 2128.76,
+      "speaker": "PERSON_E",
+      "text": " We can, yeah but what...",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2128.76,
+      "end": 2130.76,
+      "speaker": "PERSON_D",
+      "text": " But it's not pretty.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2130.76,
+      "end": 2132.76,
+      "speaker": "PERSON_B",
+      "text": " It's gonna be prettier than the wood!",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2135.76,
+      "end": 2137.76,
+      "speaker": "PERSON_B",
+      "text": " I think we should buy it.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2137.76,
+      "end": 2144.76,
+      "speaker": "PERSON_B",
+      "text": "It's like 11k Korean won.  So divided by us it's like 2000.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2144.76,
+      "end": 2146.76,
+      "speaker": "PERSON_C",
+      "text": " Where are we gonna keep it?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 2146.76,
+      "end": 2153.14,
+      "speaker": "PERSON_B",
+      "text": "I think somewhere in the ID Building that wouldn't be too bad  I guess at the back of our LOCATION_35.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2153.14,
+      "end": 2155.02,
+      "speaker": "PERSON_E",
+      "text": "Yeah, it's fine.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2155.02,
+      "end": 2157.6,
+      "speaker": "PERSON_E",
+      "text": "It has similar things.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2157.6,
+      "end": 2163.64,
+      "speaker": "PERSON_C",
+      "text": " But there's one problem and that is working on the physical part of the project.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 2163.64,
+      "end": 2164.32,
+      "speaker": "PERSON_E",
+      "text": " Oh true.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2164.32,
+      "end": 2167.68,
+      "speaker": "PERSON_C",
+      "text": " Because that would be easier to do a whole house.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2167.68,
+      "end": 2172.04,
+      "speaker": "PERSON_E",
+      "text": "Yeah true with just the rack, because like you can't have that.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 2172.04,
+      "end": 2177.92,
+      "speaker": "PERSON_C",
+      "text": " So is it possible that we start with a wooden stick that's maybe less than one meter and can be carried?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2177.92,
+      "end": 2178.94,
+      "speaker": "PERSON_E",
+      "text": " Yeah true.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2178.94,
+      "end": 2182.82,
+      "speaker": "PERSON_C",
+      "text": " Prototype with that and then later when it's working you can buy the rest.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2182.82,
+      "end": 2190.98,
+      "speaker": "PERSON_B",
+      "text": "So this is DIY so you can keep this, it's only possible to carry this much.  Yeah.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2191.56,
+      "end": 2192.68,
+      "speaker": "PERSON_C",
+      "text": " How long is it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2197.68,
+      "end": 2202.88,
+      "speaker": "PERSON_C",
+      "text": " It might be kind of weird to like...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2202.88,
+      "end": 2203.88,
+      "speaker": "PERSON_E",
+      "text": " No it's fine.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 2203.88,
+      "end": 2204.88,
+      "speaker": "PERSON_C",
+      "text": "...to carry around a metal stick.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 2204.88,
+      "end": 2205.88,
+      "speaker": "PERSON_E",
+      "text": " A wooden stick.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2207,
+      "end": 2208,
+      "speaker": "PERSON_B",
+      "text": "So this is one meter but this is shorter.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2208,
+      "end": 2209,
+      "speaker": "PERSON_B",
+      "text": " Oh no, it's one meter.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2208,
+      "end": 2209,
+      "speaker": "PERSON_E",
+      "text": " Yeah, one meter, yeah that's fine!",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2210.88,
+      "end": 2212.88,
+      "speaker": "PERSON_B",
+      "text": "And it comes off like this.  But you can carry this much around.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2212.88,
+      "end": 2213.88,
+      "speaker": "PERSON_B",
+      "text": " So we can play around with only this and then place it in later.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2214.88,
+      "end": 2215.88,
+      "speaker": "PERSON_D",
+      "text": " Yeah, so I think it would work.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 2222,
+      "end": 2224,
+      "speaker": "PERSON_C",
+      "text": " So then it would be like 7ish centimeters for each slot.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2228.38,
+      "end": 2229.8,
+      "speaker": "PERSON_C",
+      "text": " Would that be enough?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2229.8,
+      "end": 2231.8,
+      "speaker": "PERSON_E",
+      "text": " Yeah, that's fine.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2232.8,
+      "end": 2234.8,
+      "speaker": "PERSON_E",
+      "text": "Like this.  That should be okay.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2234.8,
+      "end": 2235.8,
+      "speaker": "PERSON_D",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2235,
+      "end": 2238,
+      "speaker": "PERSON_B",
+      "text": " So should we get this?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 2236.8,
+      "end": 2237.8,
+      "speaker": "PERSON_B",
+      "text": " It looks like this.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2237.8,
+      "end": 2238.8,
+      "speaker": "PERSON_E",
+      "text": " Yeah, but that would be kind of cool to have an actual...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 2240.8,
+      "end": 2241.8,
+      "speaker": "PERSON_B",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2245.8,
+      "end": 2247.8,
+      "speaker": "PERSON_C",
+      "text": " I like that way better than your...",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 2248.8,
+      "end": 2250.8,
+      "speaker": "PERSON_B",
+      "text": " The professor will be like, what?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 2252.8,
+      "end": 2258.8,
+      "speaker": "PERSON_C",
+      "text": "Because the idea is to build a product.  And he told us that he wants something physical.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2259.8,
+      "end": 2261.8,
+      "speaker": "PERSON_B",
+      "text": " We bring up wooden things.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2263.8,
+      "end": 2270.8,
+      "speaker": "PERSON_C",
+      "text": " You develop all your other ideas so much and the inside of how it works and the outside is just awesome.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 2271.8,
+      "end": 2290.36,
+      "speaker": "PERSON_E",
+      "text": "But yeah, so in terms of material we would need 24 resistors.  Like 12 identical and then 12 different resistances.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2290.36,
+      "end": 2297.16,
+      "speaker": "PERSON_B",
+      "text": " So that's free, I have a lot of resistors, so you can have them.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2297.16,
+      "end": 2300.56,
+      "speaker": "PERSON_B",
+      "text": "Two Arduino we have.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2300.56,
+      "end": 2302.56,
+      "speaker": "PERSON_E",
+      "text": " Yeah, yeah we do.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2304,
+      "end": 2305.36,
+      "speaker": "PERSON_B",
+      "text": " Oh hangers!",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2305.36,
+      "end": 2310,
+      "speaker": "PERSON_E",
+      "text": "Yeah, we should buy like twelve-hangers so they look the same.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2310,
+      "end": 2313.12,
+      "speaker": "PERSON_C",
+      "text": " We have some that are metal, like one of the clips.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2313.12,
+      "end": 2319.04,
+      "speaker": "PERSON_E",
+      "text": "I don't know but they can't be made out metal, they have to be in non-conducting material because...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2319.04,
+      "end": 2322.32,
+      "speaker": "PERSON_C",
+      "text": " Oh right, because it needs to be only on the specific spots.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2322.32,
+      "end": 2322.82,
+      "speaker": "PERSON_E",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2323.84,
+      "end": 2325.44,
+      "speaker": "PERSON_C",
+      "text": " Yeah and because the LED will...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2325.44,
+      "end": 2326.64,
+      "speaker": "PERSON_E",
+      "text": " Yeah, so like...",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2326.64,
+      "end": 2327.92,
+      "speaker": "PERSON_C",
+      "text": " But we have some plastic ones.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2327.92,
+      "end": 2333.44,
+      "speaker": "PERSON_E",
+      "text": " We have but we don't have 12 and I think it would be cool to have like the same ones.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2333.44,
+      "end": 2337.52,
+      "speaker": "PERSON_C",
+      "text": " Yeah, the same nicer looking ones than our plastic pink ones.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2337.52,
+      "end": 2338.56,
+      "speaker": "PERSON_E",
+      "text": " They are quite nice.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 2338.56,
+      "end": 2339.76,
+      "speaker": "PERSON_C",
+      "text": " Yeah they are nice.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2339.76,
+      "end": 2341.12,
+      "speaker": "PERSON_B",
+      "text": " You can get them too.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2341.12,
+      "end": 2344.64,
+      "speaker": "PERSON_C",
+      "text": " Yeah if we get every one in the same color.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2345.28,
+      "end": 2345.52,
+      "speaker": "PERSON_E",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2349.68,
+      "end": 2353.2,
+      "speaker": "PERSON_D",
+      "text": " 50 hangar is 10k.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2354.64,
+      "end": 2356.32,
+      "speaker": "PERSON_E",
+      "text": " I don't think we need 50.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2359.32,
+      "end": 2359.42,
+      "speaker": "PERSON_B",
+      "text": "I think this is cheaper in LOCATION_11.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2359.42,
+      "end": 2361.32,
+      "speaker": "PERSON_C",
+      "text": "Yeah, LOCATION_11 is really good.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2369.32,
+      "end": 2372.32,
+      "speaker": "PERSON_D",
+      "text": "20 LOCATION_36 6K",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2372.32,
+      "end": 2374.32,
+      "speaker": "PERSON_B",
+      "text": " Is it plastic?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2374.32,
+      "end": 2375.32,
+      "speaker": "PERSON_D",
+      "text": " Yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2379.32,
+      "end": 2381.32,
+      "speaker": "PERSON_D",
+      "text": "I think also we can LOCATION_36",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2381.32,
+      "end": 2383.32,
+      "speaker": "PERSON_B",
+      "text": " Oh yeah, this is good.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 2383.32,
+      "end": 2385.32,
+      "speaker": "PERSON_C",
+      "text": " Oh, that's good.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2385.32,
+      "end": 2387.32,
+      "speaker": "PERSON_C",
+      "text": " The middle things.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2387.32,
+      "end": 2393.32,
+      "speaker": "PERSON_E",
+      "text": " One question is like how do we put it together?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 2393.32,
+      "end": 2394.63,
+      "speaker": "PERSON_E",
+      "text": "Do we use...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2394.63,
+      "end": 2399.32,
+      "speaker": "PERSON_E",
+      "text": "What's the word in English where you pin...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2399.32,
+      "end": 2403.32,
+      "speaker": "PERSON_E",
+      "text": "Like... ...PERSON_35.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2403.32,
+      "end": 2407.32,
+      "speaker": "PERSON_E",
+      "text": "You like...  What's a word when you have like...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2407.32,
+      "end": 2409.32,
+      "speaker": "PERSON_C",
+      "text": " You put metal things together with a machine.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2411.32,
+      "end": 2415.32,
+      "speaker": "PERSON_B",
+      "text": " Oh, soldering?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2415.32,
+      "end": 2419.32,
+      "speaker": "PERSON_E",
+      "text": " Yeah, that's a good idea.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 2419.32,
+      "end": 2421.32,
+      "speaker": "PERSON_E",
+      "text": " Do we need that?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2421.32,
+      "end": 2423.32,
+      "speaker": "PERSON_D",
+      "text": " Yeah let's do it.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2423.32,
+      "end": 2425.32,
+      "speaker": "PERSON_D",
+      "text": " We can do it!",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2425.32,
+      "end": 2427.32,
+      "speaker": "PERSON_B",
+      "text": " Do it where?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2427.32,
+      "end": 2429.32,
+      "speaker": "PERSON_B",
+      "text": " When we build the circuit.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2429,
+      "end": 2432,
+      "speaker": "PERSON_B",
+      "text": " Oh, the circuit line?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2431.32,
+      "end": 2435.32,
+      "speaker": "PERSON_D",
+      "text": " And connecting to each other.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2435.32,
+      "end": 2446.06,
+      "speaker": "PERSON_E",
+      "text": " The hangers we need to put the metal parts connected to the wire and the resistor and the LED.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2446.06,
+      "end": 2448.6,
+      "speaker": "PERSON_C",
+      "text": " So, we need buy the metal part as well?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2448.6,
+      "end": 2452.86,
+      "speaker": "PERSON_E",
+      "text": " Yeah but we can just use aluminum foil.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2452.86,
+      "end": 2453.86,
+      "speaker": "PERSON_C",
+      "text": " Oh that's right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2453.86,
+      "end": 2456.86,
+      "speaker": "PERSON_C",
+      "text": " But we need it or is there some?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2456.86,
+      "end": 2458.86,
+      "speaker": "PERSON_C",
+      "text": " There's probably like aluminum somewhere.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2458.86,
+      "end": 2461.96,
+      "speaker": "PERSON_B",
+      "text": " Wait let me check if my room has aluminum foil",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2461.96,
+      "end": 2467.08,
+      "speaker": "PERSON_B",
+      "text": "also um uh the soldering thing we can do it downstairs at the LOCATION_34 yeah",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2472.52,
+      "end": 2472.62,
+      "speaker": "PERSON_C",
+      "text": "um but me we should probably get more than 12 leds in case some of them don't work",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2472.62,
+      "end": 2478.92,
+      "speaker": "PERSON_B",
+      "text": "oh neopixels?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2479.72,
+      "end": 2486.92,
+      "speaker": "PERSON_C",
+      "text": "oh yeah yeah what kind of package does it come in and the cost",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2487.64,
+      "end": 2487.74,
+      "speaker": "PERSON_B",
+      "text": "the neo pixels are downstairs so its too okay",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2491.88,
+      "end": 2491.98,
+      "speaker": "PERSON_B",
+      "text": "okay cool let's check how many they have first",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2491.98,
+      "end": 2497.4,
+      "speaker": "PERSON_D",
+      "text": "we going to use like ring PERSON_38?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2497.4,
+      "end": 2506.44,
+      "speaker": "PERSON_B",
+      "text": "no i don't think that will look good also i don t think one neopixels for each LOCATION_36 would look  good i think we should have many uh neopixes like oh",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2506.44,
+      "end": 2513.56,
+      "speaker": "PERSON_E",
+      "text": "true we can like light the whole hall he marked yeah that's  because it doesn't matter that's cool yeah yeah yeah",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2513.56,
+      "end": 2521.08,
+      "speaker": "PERSON_E",
+      "text": " through the wire from the metal yeah just like go around yeah yeah true nice ah yeah that's cool",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2521.96,
+      "end": 2525.24,
+      "speaker": "PERSON_B",
+      "text": " we can just glue with the glue gun yeah yeah yeah sure nice",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2527.56,
+      "end": 2527.66,
+      "speaker": "PERSON_D",
+      "text": "sure doesn't need like extra power for like lighting up",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2527.66,
+      "end": 2536.04,
+      "speaker": "PERSON_B",
+      "text": "PERSON_38 need five volt and that's enough",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2538.04,
+      "end": 2539.04,
+      "speaker": "PERSON_D",
+      "text": " That's cool.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2539.04,
+      "end": 2548.04,
+      "speaker": "PERSON_C",
+      "text": "And then when it's checking, like the system is checking whether the hangers are  in there, it's just like a light show.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2548.04,
+      "end": 2549.04,
+      "speaker": "PERSON_D",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2549.04,
+      "end": 2550.94,
+      "speaker": "PERSON_C",
+      "text": " But very briefly and that's okay too.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 2550.94,
+      "end": 2551.94,
+      "speaker": "PERSON_C",
+      "text": " Like it's cool",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 2551.94,
+      "end": 2573.42,
+      "speaker": "PERSON_E",
+      "text": "Yeah, but I think it depends how much the...  how accurately it can tell the resistors because like if it can't be accurate  enough then we'll have to do an average and it will have to be like lit a",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2573.42,
+      "end": 2574.36,
+      "speaker": "PERSON_C",
+      "text": "longer time.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2574.36,
+      "end": 2574.75,
+      "speaker": "PERSON_C",
+      "text": "Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2574.75,
+      "end": 2576.4,
+      "speaker": "PERSON_C",
+      "text": "So it really depends.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2576.4,
+      "end": 2577.66,
+      "speaker": "PERSON_C",
+      "text": "Can we dim them?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2577.66,
+      "end": 2578.75,
+      "speaker": "PERSON_C",
+      "text": "The NeoPixels?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2578.75,
+      "end": 2580.4,
+      "speaker": "PERSON_C",
+      "text": "Yeah, cause if we dim",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2580.4,
+      "end": 2585.64,
+      "speaker": "PERSON_C",
+      "text": " them enough then it's not visible. We can like... yeah true. So we can just do the checks with",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2585.64,
+      "end": 2615.4,
+      "speaker": "PERSON_E",
+      "text": "like try this one true but but i think that that will like like lower the the uh resolution  of the the detection because then you won't have as like high high average voltage coming from the  but we can figure it out and it doesn't really matter if it blinks  like every five seconds it can be a cool visual too",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2622.36,
+      "end": 2629.88,
+      "speaker": "PERSON_B",
+      "text": " okay is there anything else to discuss so should we decide who does what yeah",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 2629.88,
+      "end": 2636.04,
+      "speaker": "PERSON_D",
+      "text": "yeah but apart from that do we have all the materials we need?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2636.68,
+      "end": 2636.7799999999997,
+      "speaker": "PERSON_E",
+      "text": "yeah uh does everyone understand the idea?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 2643.54,
+      "end": 2643.64,
+      "speaker": "PERSON_C",
+      "text": "so do we have wires that are long enough for our projects",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2643.64,
+      "end": 2648.98,
+      "speaker": "PERSON_B",
+      "text": "wires we need to solder probably but there are a lot of wires yeah this like very long so",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2648.98,
+      "end": 2663.22,
+      "speaker": "PERSON_E",
+      "text": "we can cut them yeah",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2663.22,
+      "end": 2664.74,
+      "speaker": "PERSON_B",
+      "text": "I think we can go down after class",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2664.74,
+      "end": 2669.06,
+      "speaker": "PERSON_B",
+      "text": "let's go down to the ID Building, Tech Hub right away and then get all the requirements together.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2670.1,
+      "end": 2675.06,
+      "speaker": "PERSON_B",
+      "text": " Keep it in the back of our room class and no one's gonna steal it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2675.06,
+      "end": 2676.26,
+      "speaker": "PERSON_C",
+      "text": " Yeah that sounds good.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2679.78,
+      "end": 2683.06,
+      "speaker": "PERSON_C",
+      "text": " Okay so should we start dividing the work?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 2683.06,
+      "end": 2699.94,
+      "speaker": "PERSON_E",
+      "text": "yeah so so who is interested in what so so so the thing is that like i i couldn't figure out like exactly what the fifth person does so uh so so here is like one logical package",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 2699.94,
+      "end": 2716.98,
+      "speaker": "PERSON_E",
+      "text": "so so today i was thinking this was that like how to divide it so like each part  like inputs one thing and outputs wanting so like it's as separate from everything else as possible",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 2716.98,
+      "end": 2722.27,
+      "speaker": "PERSON_E",
+      "text": "so like this only outputs the prompt",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2722.27,
+      "end": 2727.7,
+      "speaker": "PERSON_E",
+      "text": "this only output the array of the ids",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2741.34,
+      "end": 2742.34,
+      "speaker": "PERSON_E",
+      "text": " So each one in the database has an ID so 0, 1, 2 and the LM will output IDs of the right clothes.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2742.34,
+      "end": 2752.22,
+      "speaker": "PERSON_E",
+      "text": " And then these ones are like this just lights the right LEDs up and this is...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 2752.22,
+      "end": 2754.38,
+      "speaker": "PERSON_C",
+      "text": " Which person's responsibility?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2754.38,
+      "end": 2771.82,
+      "speaker": "PERSON_E",
+      "text": "Yeah so that's the thing what do you think like because like if  It would be nice if the LOCATION_36 spoke too.  And it could be like, okay so I chose this and this because I'm very stylish.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2771.82,
+      "end": 2774.82,
+      "speaker": "PERSON_D",
+      "text": " The personality.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2774.82,
+      "end": 2780.96,
+      "speaker": "PERSON_C",
+      "text": "Yeah.  And also reacting when the user picks up something.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2780.96,
+      "end": 2782.36,
+      "speaker": "PERSON_C",
+      "text": " That's nice.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 2782.36,
+      "end": 2810.44,
+      "speaker": "PERSON_E",
+      "text": "yeah so when it detects that LOCATION_36 is lifted it could like do basically the whole thing again  like it would generate a new prompt and then put it to tlm and tln would be like okay well i can make it work this way too or like okay this is a great choice and like based on what  what the user picks.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2810.44,
+      "end": 2815.47,
+      "speaker": "PERSON_D",
+      "text": "Does anyone can do like frontend?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2815.47,
+      "end": 2823.4,
+      "speaker": "PERSON_D",
+      "text": "I don't think we, like do you guys think we frontend",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2823.4,
+      "end": 2827.29,
+      "speaker": "PERSON_E",
+      "text": "I don't think we need frontend",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2827.29,
+      "end": 2830.92,
+      "speaker": "PERSON_E",
+      "text": "it can be just like console.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2830.92,
+      "end": 2856.28,
+      "speaker": "PERSON_B",
+      "text": "Wait but I don´t think like making not necessary like role  just for the other like one other person to do it i think um i think the hardest part is  putting it all together like yeah yeah we have the wire we have  the prompt but putting it altogether may be difficult yeah that's the thing but like",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 2856.84,
+      "end": 2864.36,
+      "speaker": "PERSON_E",
+      "text": "that you cannot do before everyone else has done their things so so that's quite difficult to like assign to someone because like they can do anything before everyone else has done their things",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 2873.32,
+      "end": 2879.6,
+      "speaker": "PERSON_D",
+      "text": "maybe like just making directories on github yeah",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2879.6,
+      "end": 2887.14,
+      "speaker": "PERSON_E",
+      "text": "but like and also because like everyone has has the code yeah yeah i think maybe why not like a first set two people",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2887.14,
+      "end": 2906,
+      "speaker": "PERSON_B",
+      "text": "wait um two people for the hardware yeah yeah how many people one person for the stt and the weather api yeah yeah and then the llm and the code two people",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2906.74,
+      "end": 2913.72,
+      "speaker": "PERSON_E",
+      "text": " yeah i think this should be two people like yeah i agree because i think",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2913.72,
+      "end": 2921.72,
+      "speaker": "PERSON_B",
+      "text": " The output for TTS is gonna be hard and making the closed data set will take quite a while.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 2921.72,
+      "end": 2932.72,
+      "speaker": "PERSON_E",
+      "text": "Yeah, I think like... And they can also do the developer prompt too.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2932.72,
+      "end": 2934.72,
+      "speaker": "PERSON_E",
+      "text": " So that can be helpful.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2934.72,
+      "end": 2942.72,
+      "speaker": "PERSON_C",
+      "text": " Isn't TTS kind of like you can't really do it before getting the output from the other?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 2942.72,
+      "end": 2944.72,
+      "speaker": "PERSON_C",
+      "text": " It's like the hangar present?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2944.72,
+      "end": 2946.72,
+      "speaker": "PERSON_E",
+      "text": " Yeah, but...",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 2946.72,
+      "end": 2948.72,
+      "speaker": "PERSON_C",
+      "text": " What the model suggests.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2948.72,
+      "end": 2958.72,
+      "speaker": "PERSON_E",
+      "text": "But if the person who does the TTS knows what kind of data they get from here,  they can just fake it.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2960.72,
+      "end": 2963.72,
+      "speaker": "PERSON_C",
+      "text": "But can it be faked well enough for the TTS?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 2963.72,
+      "end": 2991.72,
+      "speaker": "PERSON_E",
+      "text": "Yeah, yeah. So we should decide on like exact...  Not we but the one who gets prompt as their responsibility  should like as soon as possible decide pretty strict format to the prompt  so that the persons doing this part can fill the blanks.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 2991.72,
+      "end": 3006.72,
+      "speaker": "PERSON_E",
+      "text": " So like here I put an example so we should have like prompt that looks kind of like this with like blanks where like the weather data and the STT will go.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3006.72,
+      "end": 3012.72,
+      "speaker": "PERSON_E",
+      "text": " so that the next person knows what kind of prompt it will be.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3012.72,
+      "end": 3014.72,
+      "speaker": "PERSON_C",
+      "text": " Should I use STT?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3016.72,
+      "end": 3018.72,
+      "speaker": "PERSON_E",
+      "text": " Yeah, yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 3024.72,
+      "end": 3034.72,
+      "speaker": "PERSON_E",
+      "text": "So they will have an idea  what will the prompt look like  even if it doesn't have actual data there",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3034.72,
+      "end": 3036.72,
+      "speaker": "PERSON_E",
+      "text": " So they can test it.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3036.72,
+      "end": 3044.72,
+      "speaker": "PERSON_B",
+      "text": " I think whoever does the middle part, the two people can decide their roles on their own.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 3044.72,
+      "end": 3046.72,
+      "speaker": "PERSON_E",
+      "text": " Yeah, true.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 3046.72,
+      "end": 3058.72,
+      "speaker": "PERSON_E",
+      "text": " And when we start to do it, we will figure it out and see how much time each thing takes.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 3063.2,
+      "end": 3064.5,
+      "speaker": "PERSON_C",
+      "text": "Does anyone have any preferences?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3064.5,
+      "end": 3065.48,
+      "speaker": "PERSON_C",
+      "text": "Like what you want to do?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3065.48,
+      "end": 3069.9,
+      "speaker": "PERSON_C",
+      "text": " Just like what you're interested in?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3069.9,
+      "end": 3074.3,
+      "speaker": "PERSON_B",
+      "text": " What are your backgrounds in coding and hardware?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3074.3,
+      "end": 3083.16,
+      "speaker": "PERSON_B",
+      "text": " Is anyone more comfortable doing hardware or software?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3083,
+      "end": 3090,
+      "speaker": "PERSON_E",
+      "text": "for me like i have not done like any hardware basically like i",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3090.28,
+      "end": 3096.68,
+      "speaker": "PERSON_C",
+      "text": "but from your work you have like some experience like you know the world of hardware",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3097.48,
+      "end": 3109.72,
+      "speaker": "PERSON_E",
+      "text": "yeah yeah yeah but like i i don't really like but like I'm quite comfortable with with code so so like but  like I m interested in hardware but like either i don t know anything about it",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3119.72,
+      "end": 3123.15,
+      "speaker": "PERSON_D",
+      "text": "I'm the opposite, like I am comfortable with hardware but I'm really interested in clothing.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3123.15,
+      "end": 3124.72,
+      "speaker": "PERSON_D",
+      "text": "Because we learned things from this class.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3124.72,
+      "end": 3126.72,
+      "speaker": "PERSON_D",
+      "text": " I want to practice.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 3126.72,
+      "end": 3128.72,
+      "speaker": "PERSON_A",
+      "text": " Me too.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 3128.72,
+      "end": 3136.72,
+      "speaker": "PERSON_E",
+      "text": " Should we prioritize more like what we can do or more like we want to do?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3139.72,
+      "end": 3145.24,
+      "speaker": "PERSON_B",
+      "text": " From what I understood, you guys prefer working together, is it right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3145.24,
+      "end": 3150.32,
+      "speaker": "PERSON_C",
+      "text": " Yeah, we can work separately too but it's easy for us to work together.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3150.32,
+      "end": 3153.32,
+      "speaker": "PERSON_E",
+      "text": " Yeah, so like...",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 3153.32,
+      "end": 3160.12,
+      "speaker": "PERSON_C",
+      "text": " And I'm also interested in doing hardware, so if you want to do hardware, we could do that together.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 3160.12,
+      "end": 3161.12,
+      "speaker": "PERSON_E",
+      "text": " Yeah, true.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 3161.12,
+      "end": 3163.21,
+      "speaker": "PERSON_C",
+      "text": "I mean, we have...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3163.21,
+      "end": 3164.96,
+      "speaker": "PERSON_C",
+      "text": "how many weeks?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3164.96,
+      "end": 3165.54,
+      "speaker": "PERSON_C",
+      "text": "Five?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3165.54,
+      "end": 3166.12,
+      "speaker": "PERSON_C",
+      "text": "Four?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3166.12,
+      "end": 3167.12,
+      "speaker": "PERSON_D",
+      "text": " Five.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3167.12,
+      "end": 3168.05,
+      "speaker": "PERSON_C",
+      "text": "Five, I think?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3168.05,
+      "end": 3170.12,
+      "speaker": "PERSON_C",
+      "text": "Until the presentation is done?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3170.12,
+      "end": 3172.39,
+      "speaker": "PERSON_B",
+      "text": "We have more than enough,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3172.39,
+      "end": 3173.12,
+      "speaker": "PERSON_B",
+      "text": "I thing.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3173.12,
+      "end": 3178.12,
+      "speaker": "PERSON_C",
+      "text": " So maybe we can start by doing things that interest us but we're not super good at.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3178.12,
+      "end": 3183.12,
+      "speaker": "PERSON_C",
+      "text": " And then if it goes super fast, we'll become each other's...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 3183.12,
+      "end": 3186.12,
+      "speaker": "PERSON_B",
+      "text": " I feel like at the end of the day, we're gonna be helping each other.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 3186.12,
+      "end": 3188.45,
+      "speaker": "PERSON_B",
+      "text": "Someone's gonna get stuck in there,",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3188.45,
+      "end": 3190.12,
+      "speaker": "PERSON_B",
+      "text": "everyone has to work out.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3190.12,
+      "end": 3193.12,
+      "speaker": "PERSON_B",
+      "text": " Yeah, that's a good idea.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 3193.12,
+      "end": 3197.12,
+      "speaker": "PERSON_E",
+      "text": " Okay so we can do these ones and these ones.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3197.12,
+      "end": 3201.12,
+      "speaker": "PERSON_C",
+      "text": "And it's also good because we have two Arduinos combined.  True true!",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3201.12,
+      "end": 3203.12,
+      "speaker": "PERSON_D",
+      "text": " So we can actually test it whenever we're working.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3203.12,
+      "end": 3205.12,
+      "speaker": "PERSON_C",
+      "text": " That's true, yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 3205.12,
+      "end": 3210.12,
+      "speaker": "PERSON_E",
+      "text": " And we can have the artistic at home.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 3217.12,
+      "end": 3217.99,
+      "speaker": "PERSON_D",
+      "text": "Can I try the STT and weather API?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 3217.99,
+      "end": 3218.12,
+      "speaker": "PERSON_D",
+      "text": "Sure.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 3218.12,
+      "end": 3219.12,
+      "speaker": "PERSON_C",
+      "text": " Is that okay with you?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3219.12,
+      "end": 3222.12,
+      "speaker": "PERSON_B",
+      "text": " The thing is, I'm not very good with software.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 3222.12,
+      "end": 3226.12,
+      "speaker": "PERSON_B",
+      "text": " I've done a lot of hardware too but not software.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3226.12,
+      "end": 3230.12,
+      "speaker": "PERSON_B",
+      "text": " So I'm never confident of doing all of the merging things.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 3230.12,
+      "end": 3232.12,
+      "speaker": "PERSON_B",
+      "text": " So I am not sure if I can do it.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 3232.12,
+      "end": 3233.12,
+      "speaker": "PERSON_B",
+      "text": " That's true.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 3233.12,
+      "end": 3240.06,
+      "speaker": "PERSON_E",
+      "text": " I don't think right now we need to merge yet.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3240.06,
+      "end": 3257.48,
+      "speaker": "PERSON_E",
+      "text": "Because each of these is separated enough so that we can work on them independently  and then when we are ready, we can all merge it together.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3257.48,
+      "end": 3261.63,
+      "speaker": "PERSON_D",
+      "text": "Can we divide that TTS thing that,",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3261.63,
+      "end": 3266.88,
+      "speaker": "PERSON_D",
+      "text": "I'm not sure if we already talked about it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3266.88,
+      "end": 3270.38,
+      "speaker": "PERSON_C",
+      "text": " Like could it be one separate part?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 3270.38,
+      "end": 3292.46,
+      "speaker": "PERSON_D",
+      "text": "Yeah the technical TTS part and then like I think we can add one more LLM so on the first LLM we can get the structured output that has the closed ID and then by another LLM  can be more interactive with the hardware so when one picks up the",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3292.46,
+      "end": 3308.14,
+      "speaker": "PERSON_E",
+      "text": "says the comment like but also the one LLm can do both so we can have both  structured in structured output and then we have can have this like one like",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3308.14,
+      "end": 3333.26,
+      "speaker": "PERSON_E",
+      "text": "description field with like the actual answer so I actually tested this one out  so you can actually have the ids and the explanation in the same answer",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3333.26,
+      "end": 3358.78,
+      "speaker": "PERSON_D",
+      "text": "so we don't really need like two lms to do when we pick up another closed not the recommended one  then we can say that oh you did not yeah yeah it can be the same lm but uh does it uh yeah but like different prompts will be used",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3365.9,
+      "end": 3381.84,
+      "speaker": "PERSON_E",
+      "text": "yeah yeah well like when when you pick a LOCATION_36 it will generate a new prompt and then do the whole thing again. But it will have the chat history so it will know what it said earlier and like have a  discussion.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3381.84,
+      "end": 3399.72,
+      "speaker": "PERSON_D",
+      "text": "Maybe we can add some logic that if the user first starts the program,  then the prompt should contain the basic things about the weather API and all those stuff.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 3400.24,
+      "end": 3410.1,
+      "speaker": "PERSON_D",
+      "text": "And once the answer has generated,  then the next conversations are not the initiate chat.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3410.38,
+      "end": 3410.48,
+      "speaker": "PERSON_D",
+      "text": "so there should be another prompt, like different prompt from the initial prompt.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3416.1,
+      "end": 3422.34,
+      "speaker": "PERSON_E",
+      "text": "Like when we do this detection, we could like eliminate these two.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3425.86,
+      "end": 3431.22,
+      "speaker": "PERSON_E",
+      "text": " One thing I was thinking was that like do we want to like be able to discuss with it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3431.22,
+      "end": 3438.82,
+      "speaker": "PERSON_E",
+      "text": " So like if you don't like the things it chooses can you say to it like no I want to wear a T-shirt",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3438.82,
+      "end": 3456.34,
+      "speaker": "PERSON_E",
+      "text": "and it will like do it again rethink yeah rethink and like so i i think it should be like manageable to do because like it it just has to know like yeah it just has to have the chat here",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3456.34,
+      "end": 3473.8,
+      "speaker": "PERSON_C",
+      "text": "there is one problem with this and that is that we have limited space  and if we only have 12 pieces of clothing yeah they'd have to be both for like warm  Yeah, whether we don't have enough options yeah, but like it doesn't matter  Oh, yeah, and if it's like acceptable to change one t-shirt",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 3476.1,
+      "end": 3485.06,
+      "speaker": "PERSON_E",
+      "text": "Yeah  or it can say like  Like look these are the only options like like like I did. Yeah",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3486.18,
+      "end": 3502.32,
+      "speaker": "PERSON_D",
+      "text": "Yeah If they bring like coats and mustang and pedding for the winter outfit that we can say if recommends mustang I can say oh I want to wear coat today",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 3502.32,
+      "end": 3510.34,
+      "speaker": "PERSON_E",
+      "text": "like change and and I think that's also good because that's one more kind of  interaction you can have",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3510.34,
+      "end": 3520.72,
+      "speaker": "PERSON_D",
+      "text": "but it will be quite complicated when we add that yeah",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3520.72,
+      "end": 3538.32,
+      "speaker": "PERSON_E",
+      "text": "But I think it can be done pretty easily because like  We will just like generate a new prompt and have the chat history as a part of the prompt and it will just do  the whole thing again  Based on that prompt",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3538.32,
+      "end": 3541.28,
+      "speaker": "PERSON_C",
+      "text": " So then is there another STT here?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3546.16,
+      "end": 3547.19,
+      "speaker": "PERSON_E",
+      "text": "Well, it's it's the same one basically",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3547.19,
+      "end": 3548.78,
+      "speaker": "PERSON_E",
+      "text": "So I think it should be like always listening what you say.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3555.4,
+      "end": 3559.42,
+      "speaker": "PERSON_C",
+      "text": "But then that adds to this person's responsibilities?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 3559.42,
+      "end": 3570.58,
+      "speaker": "PERSON_E",
+      "text": "Yeah, but we can think about that later.  Because it uses the same functions.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 3570.58,
+      "end": 3572.58,
+      "speaker": "PERSON_E",
+      "text": " It just like...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 3572.58,
+      "end": 3584.08,
+      "speaker": "PERSON_B",
+      "text": " Guys, the thing is like they said if it collides with other voices.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 3584.08,
+      "end": 3592.1,
+      "speaker": "PERSON_B",
+      "text": " I think we can pause the record for a while, and then go somewhere else.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 3592.1,
+      "end": 3599.26,
+      "speaker": "PERSON_B",
+      "text": " Should we look for another place?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    }
+  ]
+}

@@ -1,0 +1,3634 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 2,
+      "speaker": "PERSON_A",
+      "text": "Casey",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": "Casey",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 2,
+      "end": 6,
+      "speaker": "PERSON_C",
+      "text": "Taylor, so...",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "Taylor 그러니까",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 6,
+      "end": 8,
+      "speaker": "PERSON_C",
+      "text": "To put it in order again, what we’re hesitating about right now...",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 그 망설임에 지금 우리가 다시 정리를 하자면",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 10,
+      "end": 20,
+      "speaker": "PERSON_C",
+      "text": "We're currently in this pretty hopeless situation where this percentage is meaningless, and we're trying to find meaning in it at 0%, 25%, and 50%.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 우리가 지금 이 퍼센트가 무의미하다는 굉장히 노답상황에서 의미를 찾아가고 있는 중이잖아 0% 25% 50% 에서",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 20,
+      "end": 26,
+      "speaker": "PERSON_C",
+      "text": "But so, who just brought up this observation while talking about willingness?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그래서 방금 누가 제시했냐 이 관찰을 흔쾌함에 대해 얘기를 하다가",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 26,
+      "end": 30.3,
+      "speaker": "PERSON_C",
+      "text": "Right now, people's hesitation is what we're saying varied by group, and",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "지금 우리가 사람들이 망설이는게 집단마다 달랐다는 얘기를 하는 거고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 30.3,
+      "end": 35.14,
+      "speaker": "PERSON_C",
+      "text": "in mine and Jordan's group, hesitation was less, and in Casey's group, hesitation was also somewhat higher.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 나와 Jordan집단에서 망설임이 적었고 Casey 집단에서 망설임도 좀 많았다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 35.22,
+      "end": 41.16,
+      "speaker": "PERSON_C",
+      "text": "By saying this, the 25% figure could slightly pull people toward discomfort,",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 라는 얘기를 하면서 25%라는 게 불편함을 조금 당길 수 있는",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 41.16,
+      "end": 47.74,
+      "speaker": "PERSON_C",
+      "text": "acting like a magnet, and here, Being pulled too much",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 자석같은 역할을 했다라는 거고 여기서는 많이 당겨져서",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 47.74,
+      "end": 53.62,
+      "speaker": "PERSON_C",
+      "text": "Rather, there was no one who hesitated about that; it was simply because they disliked it, so it was exactly the same as 0%.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 오히려 거기에 대해서 망설이는 사람 없었고 그냥 싫어서 완전 0%랑 똑같지만",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 53.62,
+      "end": 56.92,
+      "speaker": "PERSON_C",
+      "text": "Many people have already moved A state where no more hesitation exists",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 많은 사람들이 옮겨진 상태 더 이상 망설이지 않는 상태",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 56.92,
+      "end": 58.81,
+      "speaker": "PERSON_C",
+      "text": "Isn't that somewhat ideally balanced?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 약간 그게 이상적으로 있겠네?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 58.81,
+      "end": 61.36,
+      "speaker": "PERSON_C",
+      "text": "The degree of hesitation and the degree of dislike",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그 망설임이랑 그 싫어함의 정도가",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 62.16,
+      "end": 65.86,
+      "speaker": "PERSON_A",
+      "text": "What I'm curious about is, but if you gave 70",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 내가 궁금한 건 근데 만약 70을 줬어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 66.24,
+      "end": 67.64,
+      "speaker": "PERSON_C",
+      "text": "Then someone else would",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 그럼 또 누군가가",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 68.42,
+      "end": 71,
+      "speaker": "PERSON_A",
+      "text": "Then this would become much clearer, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그럼 이게 더 명쾌해지겠지?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 71.32,
+      "end": 72.6,
+      "speaker": "PERSON_A",
+      "text": "According to our hypothesis, right now",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "우리의 가설을 따르면 지금",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 72.6,
+      "end": 74.06,
+      "speaker": "PERSON_B",
+      "text": "I do think it's not.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 난 아니라고 생각하기는 해",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 74.06,
+      "end": 74.64,
+      "speaker": "PERSON_A",
+      "text": "Why?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 왜?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 75.74,
+      "end": 78.52,
+      "speaker": "PERSON_A",
+      "text": "Is the person who will be filtered out already filtered out? At 50%?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "지금 걸러질 사람 걸러졌다 이거야? 50%에서?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 78.52,
+      "end": 79.02,
+      "speaker": "PERSON_B",
+      "text": "Yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 응",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 79.88,
+      "end": 82.84,
+      "speaker": "PERSON_A",
+      "text": "At 50%, those who can't do it don't hesitate, and those who can't do it simply can't",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 50%에선 망설이지 않고 안 될 사람은 안 되는 거고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 83.38,
+      "end": 86.72,
+      "speaker": "PERSON_A",
+      "text": "It means that clarity has already been decided, right up to the limit.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "이미 그 명쾌함이 정해졌다는 거지 한계까지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 86.92,
+      "end": 90,
+      "speaker": "PERSON_C",
+      "text": "They mean different things, and we don't know anything",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 서로 의미가 다르고 우리가 아는 게 없어서",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 90,
+      "end": 92.56,
+      "speaker": "PERSON_C",
+      "text": "It seems no one can even say it's correct",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 누가 맞다고도 말 못 할 것 같아",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 92.56,
+      "end": 96.92,
+      "speaker": "PERSON_A",
+      "text": "Is it meaningful to think about this? Because we can't offer more than 50",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "이걸 생각해도 의미가 있나? 왜냐면 우리가 50 이상 줄 수 없어",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 96.92,
+      "end": 99.96,
+      "speaker": "PERSON_A",
+      "text": "Of course, but 50 doesn't make sense either",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 물론 근데 50도 말이 안 돼",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 99.96,
+      "end": 102.76,
+      "speaker": "PERSON_C",
+      "text": "First of all, that's a bit too close",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 일단 그건 조금 너무 가까워",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 102.76,
+      "end": 106.96,
+      "speaker": "PERSON_C",
+      "text": "Then, so you were just putting that into words a moment ago, right?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면은 그래서 방금 그걸 말로 정리를 하고 있었잖아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 106.96,
+      "end": 107.9,
+      "speaker": "PERSON_B",
+      "text": "Did you do this?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "이거 했어?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 107.9,
+      "end": 110.54,
+      "speaker": "PERSON_B",
+      "text": "What do you think about the opposite of this?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "이거 반대는 어떻게 생각해?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 110.54,
+      "end": 113.58,
+      "speaker": "PERSON_B",
+      "text": "0% reflecting preference and choice regarding helmet use directly",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "헬멧 착용에 대한 선호와 선택이 그대로 반영된 0%",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 113.58,
+      "end": 115.46,
+      "speaker": "PERSON_B",
+      "text": "That seems to be what you wanted to say",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 이게 하고 싶은 말이었던 거 같고",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 115.46,
+      "end": 122.64,
+      "speaker": "PERSON_B",
+      "text": "At 25% and 50%, there is a difference in the timing of how long it takes for the preference between reward and helmet use to be weighed against each other.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 25% 50%는 보상과 헬멧 착용의 선호가 저울질 되는 시간에 장단 차이가 있다",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 122.64,
+      "end": 127.4,
+      "speaker": "PERSON_A",
+      "text": "But actually, I think the 50% level correctly reflects the preference and choice regarding helmet use",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 난 사실 50%도 헬맷 착용에 대한 선호와 선택이 그대로 반영됨이 맞는 것 같아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 127.4,
+      "end": 128.94,
+      "speaker": "PERSON_B",
+      "text": "Ah, but that's right, but this",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아 근데 맞아 근데 이거",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 128.94,
+      "end": 130.68,
+      "speaker": "PERSON_A",
+      "text": "Isn't it going back to the state of 0 again?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 상태가 다시 0으로 돌아가는 거 아니야?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 130.68,
+      "end": 132.9,
+      "speaker": "PERSON_A",
+      "text": "It's returning to the same state as that 0%",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그 0%랑 같은 상태로 돌아가는데",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 132.9,
+      "end": 135.78,
+      "speaker": "PERSON_A",
+      "text": "Isn't it closer to now using more weight for the additional weight?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그 무게 추가 지금 더 쓴다에 가까워진 거 아니야",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 135.78,
+      "end": 136.92,
+      "speaker": "PERSON_C",
+      "text": "Can I summarize it like this?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 내가 이렇게 정리해도 돼?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 136.92,
+      "end": 139.92,
+      "speaker": "PERSON_C",
+      "text": "So, discomfort has multiple layers",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 불편함이라는 게 여러 계층이 있어요",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 139.92,
+      "end": 143.64,
+      "speaker": "PERSON_C",
+      "text": "So, disliking to wear it has various layers",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그러니까 쓰기 싫다가 다양한 계층이 있는 거야",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 143.64,
+      "end": 148.34,
+      "speaker": "PERSON_C",
+      "text": "There are people who dislike wearing it at various levels, to that extent",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 쓰기 싫은 사람들이 다양한 층위로 존재하는 거야 그 정도가",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 148.34,
+      "end": 154.88,
+      "speaker": "PERSON_C",
+      "text": "But it's not so much a continuous layer as it is very discretely distributed, with a few layers above",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 어떤 층위가 막 연속적이라기보다는 되게 이산적으로 있는 거지 층 위가 몇 개가",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 154.88,
+      "end": 161.94,
+      "speaker": "PERSON_C",
+      "text": "So the 25% amount is kind of money that spans one very important layer,",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 25%라는 돈은 약간 어떤 되게 중요한 층이 하나에 걸쳐 있는 돈이라서",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 161.94,
+      "end": 167,
+      "speaker": "PERSON_C",
+      "text": "so people who belong to that layer and those somewhat near that layer tend to hesitate a bit",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "사람들이 그 층위에 속한 사람들 그 층위 근처에 속한 사람들이 약간 망설이게 되는 거지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 167.02,
+      "end": 171.42,
+      "speaker": "PERSON_C",
+      "text": "The 50% is far beyond that layer Completely surpassed it",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "50% 라는 거는 그 층위를 한참 넘는 거야 완전히 넘어 버린 거야",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 171.42,
+      "end": 179.2,
+      "speaker": "PERSON_C",
+      "text": "So the moment of hesitation among those people becomes less visible And also, they're somewhat separated from those above them",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 거기 있는 사람들이 고민을 하는 순간이 덜 보이게 되는 거지 그리고 그 위에 있는 사람들이랑도 뭔가 떨어져 있어가지고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 179.2,
+      "end": 182.22,
+      "speaker": "PERSON_C",
+      "text": "They're just declaring they won't do it at all",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그 사람들은 그냥 안 하겠다 라고 선언하는 거고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 186.24,
+      "end": 188.38,
+      "speaker": "PERSON_C",
+      "text": "Is there something that doesn't really resonate?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "뭔가 뭐 별로 안 공감 되나?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 188.38,
+      "end": 189.8,
+      "speaker": "PERSON_B",
+      "text": "It's not that it doesn't resonate",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 공감이 안 되는 게 아니고",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 189.8,
+      "end": 193.12,
+      "speaker": "PERSON_B",
+      "text": "I haven't tried 25%, so I don't really know how it feels",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 나는 25%를 해보지 않아서 그 느낌을 잘 모르겠는데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 193.88,
+      "end": 195.28,
+      "speaker": "PERSON_B",
+      "text": "So I can't know",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 나는 알 수 없어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 195.78,
+      "end": 196.96,
+      "speaker": "PERSON_B",
+      "text": "I seem unable to know",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 난 알 수 없는 것 같아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 201.96,
+      "end": 202.06,
+      "speaker": "PERSON_C",
+      "text": "Because we're relying on Casey's perspective",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "Casey 얘기를 우리가 의존하고 있는 거니까",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 202.06,
+      "end": 204.72,
+      "speaker": "PERSON_B",
+      "text": "Yeah, Casey's expression seems important",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "맞아 Casey의 표현이 중요한 것 같아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 204.72,
+      "end": 211.12,
+      "speaker": "PERSON_A",
+      "text": "I haven't experienced 0 or 50, so when I experienced it again, I hesitated—couldn't it also be done like this?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 난 0과 50을 경험해보지 않았으니까 내가 또 경험했을 때는 이거 망설였는데? 이렇게 할 수도 있잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 211.12,
+      "end": 215.52,
+      "speaker": "PERSON_B",
+      "text": "Then just assume that there were almost no hesitant people at 50",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면 50은 그냥 망설이는 사람이 거의 없었다고 생각해줘",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 215.52,
+      "end": 216.56,
+      "speaker": "PERSON_B",
+      "text": "I thought it was fine anyway",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 난 그래도 된다고 생각해",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 216.56,
+      "end": 217.68,
+      "speaker": "PERSON_C",
+      "text": "But I wasn't like that",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 나는 그렇지 않았어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 217.68,
+      "end": 221.32,
+      "speaker": "PERSON_C",
+      "text": "What I just said is that there was some hesitation at 50 — about the location.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 50에 망설임이 없지 않았다고 했던 게 방금 위치",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 221.32,
+      "end": 225,
+      "speaker": "PERSON_B",
+      "text": "But wasn't that the balance between reward and cost, like Building-A and Hall-A?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "근데 그건 보상과의 저울, 아 그 Building-A과 Hall-A 같은거?",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 225.52,
+      "end": 232.12,
+      "speaker": "PERSON_C",
+      "text": "It's something about the system, anyway. But you can know that that's all. That's",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 시스템에 대한 어쨌든 그거잖아. 근데 그것이 전부다 그건 알 수 있지. 그것이",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 233.54,
+      "end": 235.38,
+      "speaker": "PERSON_A",
+      "text": "The kind of hesitation I was talking about",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 이런 류의 망설임이야, 내가 말한 것도.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 235.38,
+      "end": 236.66,
+      "speaker": "PERSON_C",
+      "text": "Really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그래?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 236.66,
+      "end": 238.86,
+      "speaker": "PERSON_C",
+      "text": "But then it would be a bit different",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그러면 조금 다른 게",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 238.86,
+      "end": 241.12,
+      "speaker": "PERSON_C",
+      "text": "It should be hesitation regarding the helmet",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그것은 헬멧에 대한 망설임이어야 해",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 241.12,
+      "end": 248.48,
+      "speaker": "PERSON_C",
+      "text": "If that's the case, then the hesitation about the location means they aren't actually against the helmet, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 이것이 만약에 그걸려면. 그러니까 장소에 대한 망설임은 얘들이 헬맷에 대한 반감이 있는 건 아니잖아.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 248.48,
+      "end": 250.86,
+      "speaker": "PERSON_A",
+      "text": "Wait a second, but I think we're misunderstanding each other here",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "어 잠깐만 근데 여기 우리 이해차이가 있는 것 같아.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 250.86,
+      "end": 257.28,
+      "speaker": "PERSON_A",
+      "text": "Whether it's hesitation about the helmet or hesitation about the location I considered them combined as a reason for non-compliance",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "나는 헬멧에 대한 반감이든 장소에 대한 반감이든 합쳐서 미착용 원인으로 본 거고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 257.28,
+      "end": 259.5,
+      "speaker": "PERSON_A",
+      "text": "We said from the beginning that the hypothesis was that they could get the reward.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그거를 보상이 우리가 근데 원래 처음에 가설이 그거였잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 259.5,
+      "end": 262.34,
+      "speaker": "PERSON_A",
+      "text": "We said they could all receive the reward",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 보상을 얘네들 다 먹을 수 있다였잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 262.34,
+      "end": 263.38,
+      "speaker": "PERSON_A",
+      "text": "Money is the best,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 돈은 최고다 이거였잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 263.38,
+      "end": 265.1,
+      "speaker": "PERSON_A",
+      "text": "that's what we originally said",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 우리가 원래",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 265.1,
+      "end": 267.16,
+      "speaker": "PERSON_A",
+      "text": "I didn't distinguish between the two of them",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 난 얘네 둘은 구분 안 했어",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 267.16,
+      "end": 269.5,
+      "speaker": "PERSON_C",
+      "text": "Ah but I Ah",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 아 근데 나는 아",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 269.5,
+      "end": 270.82,
+      "speaker": "PERSON_A",
+      "text": "So that seems like something to discuss later",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 그건 나중에 할 얘기인 것 같아",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 270.82,
+      "end": 275.4,
+      "speaker": "PERSON_A",
+      "text": "That's why I wrote down below whether the reward is related to the distance of the return box, the one you mentioned.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 밑에 적어놓은 게 그래서 보상이 반납함의 거리와 관계가 있는가를 네가 말한 그",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 275.4,
+      "end": 277.56,
+      "speaker": "PERSON_A",
+      "text": "Analyzing it using the weight you mentioned seems like a good idea",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 가중치로 분석하는 건 좋은 것 같고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 277.56,
+      "end": 282.7,
+      "speaker": "PERSON_A",
+      "text": "So then, for the case where it’s worn, if the destination and arrival point are the same, and for the case where they were different, in the case of not wearing it...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 그걸 이제 착용한 경우에 행선지랑 도착지랑 같은 경우 달랐던 경우 미착용의 경우엔",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 282.7,
+      "end": 284.94,
+      "speaker": "PERSON_A",
+      "text": "we just need to analyze how different they were",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 달랐으면 얼마나 달랐는지를 분석하면 되는 거고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 284.94,
+      "end": 287.72,
+      "speaker": "PERSON_A",
+      "text": "the discomfort of wearing it and whether one can tolerate it",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 착용의 불편함이랑 그걸 감수할 수 있는지를",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 287.72,
+      "end": 288.68,
+      "speaker": "PERSON_A",
+      "text": "seem to need to be examined separately",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "다 따로봐야 될 것 같아.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 288.84,
+      "end": 289.94,
+      "speaker": "PERSON_C",
+      "text": "But I was like that.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 나는 그거였거든.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 290.58,
+      "end": 291.72,
+      "speaker": "PERSON_C",
+      "text": "I don't want to wear it",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 쓰기 싫다랑",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 291.72,
+      "end": 299,
+      "speaker": "PERSON_C",
+      "text": "Uh, like, 'there's none' and 'it's inconvenient.'",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 어 뭐 없다 및 뭐 불편한",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 299,
+      "end": 299.92,
+      "speaker": "PERSON_C",
+      "text": "I mean, portability and so on",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그러니까 휴대 등",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 305.02,
+      "end": 307.56,
+      "speaker": "PERSON_C",
+      "text": "These two are different, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "이렇게 이 두 개가 다르잖아.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 307.68,
+      "end": 308.36,
+      "speaker": "PERSON_A",
+      "text": "What do you mean \"there isn't one\"?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 없다가 뭐야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 308.52,
+      "end": 311.66,
+      "speaker": "PERSON_C",
+      "text": "There's no helmet And portability is inconvenient.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "헬멧이 없다 그리고 휴대가 불편하다.",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 313.66,
+      "end": 313.76000000000005,
+      "speaker": "PERSON_A",
+      "text": "We've already solved that for you",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그걸 우리가 해결해 준거잖아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 313.76000000000005,
+      "end": 315.66,
+      "speaker": "PERSON_C",
+      "text": "But we can't solve the fact that they don't want to wear it",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "근데 쓰기 싫다는 건 해결할 수 없잖아",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 315.66,
+      "end": 317.66,
+      "speaker": "PERSON_C",
+      "text": "That's not our current goal",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 우리의 지금 목표가 아니니까",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 317.66,
+      "end": 319.66,
+      "speaker": "PERSON_C",
+      "text": "What I was saying was",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 내가 말했던 거는",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 319.66,
+      "end": 323.66,
+      "speaker": "PERSON_A",
+      "text": "That's the kind of thing like the 'hair gets messed up' item above.",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 저게 머리 망가짐 그런 거지 위에가",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 323.66,
+      "end": 325.66,
+      "speaker": "PERSON_A",
+      "text": "Like when your hair gets messed up, that sort of thing.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 머리 망가지면 뭐 이런 거지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 325.66,
+      "end": 327.66,
+      "speaker": "PERSON_C",
+      "text": "The thing I observed the most was just \"I don't like it\"",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 내가 제일 많이 관찰한 건 그냥 싫다였어",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 327.66,
+      "end": 331.66,
+      "speaker": "PERSON_C",
+      "text": "\"I don't like it\" was the most common  50%",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그냥 싫다가 제일 많았어 50%",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 331.66,
+      "end": 335.66,
+      "speaker": "PERSON_C",
+      "text": "Subjectively, this one is something we can't resolve for them.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 주관적으로 얘는 우리가 해소해줄 수가 없는 거야",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 335.66,
+      "end": 337.66,
+      "speaker": "PERSON_C",
+      "text": "Oh, I meant to resolve it, sorry",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "아 해소래 미안해",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 337.66,
+      "end": 339.66,
+      "speaker": "PERSON_A",
+      "text": "I intended to give compensation but couldn't",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 보상으로 해주려고 했으나 못 한 거지",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 339.66,
+      "end": 342.12,
+      "speaker": "PERSON_C",
+      "text": "It's not that I didn't do it at all",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 못한 것까지는 아니고",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 342.12,
+      "end": 344.94,
+      "speaker": "PERSON_A",
+      "text": "There are those who have succeeded And there are those who haven't",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 된 사람도 있고 안 된 사람도 있고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 344.94,
+      "end": 346.94,
+      "speaker": "PERSON_C",
+      "text": "This one is within the scope of reward",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 얘가 보상의 영역인 거고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 346.94,
+      "end": 348.4,
+      "speaker": "PERSON_C",
+      "text": "This one is not in the realm of reward.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 얘는 보상이 영역이 아닌 거야",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 348.4,
+      "end": 352.46,
+      "speaker": "PERSON_A",
+      "text": "That's right That's why we created the station",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아 그래서 우리가 스테이션을 만든 거잖아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 352.46,
+      "end": 358.92,
+      "speaker": "PERSON_C",
+      "text": "So, about the part we just talked about, I was saying that there’s some hesitation there because of that.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 방금 얘기했던 부분에 어떤 망설임에서 내가 방금 그 얘기를 했잖아",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 358.92,
+      "end": 361.14,
+      "speaker": "PERSON_C",
+      "text": "Hesitation due to location",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "장소에 의한 망설임",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 361.14,
+      "end": 365,
+      "speaker": "PERSON_C",
+      "text": "I’m the one who has hesitation due to location.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "장소에 의한 망설임은 내가",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 365,
+      "end": 370.58,
+      "speaker": "PERSON_C",
+      "text": "hesitation due to discomfort, so I don't want to wear it.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": "불편함에 의한 망설임 그러니까 이 쓰기 싫다.",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 372.82,
+      "end": 374.62,
+      "speaker": "PERSON_C",
+      "text": "This hesitation is different.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "이 망설임이랑 다르다고.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 375.16,
+      "end": 382.02,
+      "speaker": "PERSON_A",
+      "text": "But the reason we originally built the station and introduced the reward was because we thought both of them could take the reward, so we introduced it, you know?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 다른데 우리가 처음에 스테이션을 만들고 보상을 도입한 이유가 보상은 쟤네 둘 다 먹을 수 있다고 생각해서 쟤를 도입했다니까?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 383.9,
+      "end": 385,
+      "speaker": "PERSON_A",
+      "text": "The other part is right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 다른 건 맞아.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 385,
+      "end": 386.7,
+      "speaker": "PERSON_C",
+      "text": "I slightly disagree with that, though.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 나는 조금 비동의할게, 거기에.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 386.7,
+      "end": 389.34,
+      "speaker": "PERSON_A",
+      "text": "So then, you can't bring the location even if you pay money?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 어 그럼 너 장소도 돈을 주면 데려올 수 없다?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 389.34,
+      "end": 390.22,
+      "speaker": "PERSON_A",
+      "text": "What's the location?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 장소는?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 390.22,
+      "end": 393.5,
+      "speaker": "PERSON_C",
+      "text": "I mean, the location... I mean, that's not just yes or no.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그니까 장소.. 그니까 그게 예스 or 노가 아니잖아.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 393.5,
+      "end": 395.44,
+      "speaker": "PERSON_C",
+      "text": "How far is that place?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "장소가 어느 정도 머냐",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 395.44,
+      "end": 397.15,
+      "speaker": "PERSON_A",
+      "text": "It's about different levels of sensitivity.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "민감도가 다르다는 거지.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 397.15,
+      "end": 398.66,
+      "speaker": "PERSON_A",
+      "text": "The sensitivity to money is different.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 돈에 대한 민감도가 다를 거라는 거지.",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 398.66,
+      "end": 400.48,
+      "speaker": "PERSON_A",
+      "text": "Let's discuss that later.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 그거는 다음에 논의하자고.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 400.48,
+      "end": 404.56,
+      "speaker": "PERSON_A",
+      "text": "The fact that it's a different tier seems like something we should discuss later too.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "그 계층이 다르다는 건 다음에 논의해야될 거 같고",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 404.56,
+      "end": 407.2,
+      "speaker": "PERSON_A",
+      "text": "So it's going one level deeper, isn't it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 한 단계 더 들어가잖아, 그거는.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 407.2,
+      "end": 412.2,
+      "speaker": "PERSON_A",
+      "text": "But anyway, do you agree that even if the sensitivity is different, compensation can bring it over?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "근데 어쨌든 민감도가 달라도 보상이 데려올 수 있다에 동의해?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 412.2,
+      "end": 418.2,
+      "speaker": "PERSON_C",
+      "text": "Oh right, right, right. So, for example, if it were 0 won, it would be a flat-out refusal.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 아 그렇지 그렇지 그렇지. 그러니까 예를 들어 0원이었으면은 칼거절인데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 418.2,
+      "end": 422.12,
+      "speaker": "PERSON_C",
+      "text": "Well, if it were 50%, there would be people who would do it, about that much?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "뭐 50% 했으면 할 사람은 있다 이 정도?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 422.12,
+      "end": 437.84,
+      "speaker": "PERSON_A",
+      "text": "Ah! So first, at one level, see whether the reward can offset all those reasons enough to counteract them, and then go one step further: in the case of distance, what is it like, and depending on the distance, how far can someone be brought in?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 어! 그러니까 일단은 그 한층으로 보상이 그 모든 이유를 어느 정도 보상으로 컴뱃을 할 수 있는가를 먼저 보고 그 한 단계 더 들어가서 거리의 경우에는 어떻고 거리에 의하면 어떤 거리까지 데려올 수 있고",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 437.84,
+      "end": 439.66,
+      "speaker": "PERSON_A",
+      "text": "As for wearing discomfort, to what degree can it be brought down?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "착용 불편함의 경우에는 어떤 정도를 데려올 수 있고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 439.66,
+      "end": 440.68,
+      "speaker": "PERSON_A",
+      "text": "Isn't that how it should be divided?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "이렇게 나눠야 되는 거 아니야?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 440.68,
+      "end": 441.72,
+      "speaker": "PERSON_C",
+      "text": "Oh good",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아 좋아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 441.72,
+      "end": 442.12,
+      "speaker": "PERSON_B",
+      "text": "Yes",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 442.12,
+      "end": 442.84,
+      "speaker": "PERSON_A",
+      "text": "That's exactly what I wanted to say",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 그게 내가 하고 싶은 말이었어",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 442.84,
+      "end": 443.44,
+      "speaker": "PERSON_C",
+      "text": "Oh, I agree.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아 동의",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 443.44,
+      "end": 447.6,
+      "speaker": "PERSON_A",
+      "text": "Good, good then Then I'll keep that in mind",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 좋아 좋아 그러면 그러면 그건 근데 keep in mind 하고 있을게",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 447.6,
+      "end": 448.06,
+      "speaker": "PERSON_C",
+      "text": "Oh good",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아 좋아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 448.06,
+      "end": 448.96,
+      "speaker": "PERSON_A",
+      "text": "That's right, it's different",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그게 다르다는 거 맞아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 448.96,
+      "end": 449.56,
+      "speaker": "PERSON_C",
+      "text": "I think it needs to be written down.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 써야 될 것 같아",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 449.56,
+      "end": 450.32,
+      "speaker": "PERSON_A",
+      "text": "It's below",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 밑에 있어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 450.32,
+      "end": 450.82,
+      "speaker": "PERSON_C",
+      "text": "Good",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 좋아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 450.82,
+      "end": 451.82,
+      "speaker": "PERSON_A",
+      "text": "This is the one.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 이게 그",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 451.82,
+      "end": 453.48,
+      "speaker": "PERSON_A",
+      "text": "You're right, that's what you said",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 네가 말한 게 맞지",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 453.48,
+      "end": 456.08,
+      "speaker": "PERSON_C",
+      "text": "But the reason I said I didn’t agree at first was",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 왜 내가 처음에 동의하지 않는다고 얘기했냐면",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 456.08,
+      "end": 458.86,
+      "speaker": "PERSON_C",
+      "text": "I understood it that way",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 나는 그렇게 이해를 했어 이거를",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 458.86,
+      "end": 461.9,
+      "speaker": "PERSON_C",
+      "text": "We talked about hesitation, didn't we",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 우리가 망설임이라는 얘기를 했잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 461.9,
+      "end": 465.94,
+      "speaker": "PERSON_C",
+      "text": "But then you said it was different among these three groups",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그게 이 세 집단에서 달랐다 이 얘기하면서",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 465.94,
+      "end": 469.64,
+      "speaker": "PERSON_C",
+      "text": "Now, talking about Casey's group, there was some hesitation",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "이제 Casey네 집단에서는 뭔가 망설임도 있었다 얘기를 하면서",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 469.64,
+      "end": 471.26,
+      "speaker": "PERSON_C",
+      "text": "But I wasn't completely without hesitation either",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "근데 나도 망설임이 없진 않았는데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 471.26,
+      "end": 474.36,
+      "speaker": "PERSON_C",
+      "text": "My hesitation was mostly about the location, all of it",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "나의 망설임은 주로 다 장소였어 다",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 474.36,
+      "end": 480.66,
+      "speaker": "PERSON_C",
+      "text": "But Casey's hesitation was about the reward, wasn't it",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "근데 Casey의 망설임은 보상에 대한 얘기였잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 480.66,
+      "end": 481.3,
+      "speaker": "PERSON_A",
+      "text": "So you were",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 너는",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 481.3,
+      "end": 489.32,
+      "speaker": "PERSON_C",
+      "text": "I was saying that if you're going to say this one has to be removed, then to say that our hesitation changed from there, my hesitation also had to be removed.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 얘는 빼야 된다고 그 얘기를 할 거면 거기에서 이제 우리의 망설임이 변화했다는 얘기를 하려면 내 망설임도 빼야 되는 게 맞다는 얘기였어.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 489.32,
+      "end": 491,
+      "speaker": "PERSON_C",
+      "text": "So, the change in hesitation, I mean,",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "그니까 망설임의 변, 그러니까",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 491.22,
+      "end": 492.12,
+      "speaker": "PERSON_A",
+      "text": "I understand.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 이해했어.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 492.12,
+      "end": 494.34,
+      "speaker": "PERSON_C",
+      "text": "The nature of the hesitation is changing",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "양상이 변하는 건",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 494.34,
+      "end": 496.04,
+      "speaker": "PERSON_C",
+      "text": "So the nature has changed",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그니까 양상이 변한 건데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 496.04,
+      "end": 498.3,
+      "speaker": "PERSON_C",
+      "text": "Based on a single hesitation, then?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "하나의 망설임을 기준으로 한다면?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 498.3,
+      "end": 504.38,
+      "speaker": "PERSON_A",
+      "text": "But is there really a reason to divide it that way? To divide it like that...",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그렇게 나눌 이유가 그렇게 나누...",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 504.38,
+      "end": 506.78,
+      "speaker": "PERSON_C",
+      "text": "Right, but the meaning becomes a bit ambiguous.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아, 근데 의미가 조금 애매하게",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 506.78,
+      "end": 508.47,
+      "speaker": "PERSON_A",
+      "text": "Because all we can offer at the station is money,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "왜냐면 우리가 스테이션으로 줄 수 있는 건 돈밖에 없잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 508.47,
+      "end": 508.82,
+      "speaker": "PERSON_A",
+      "text": "that's it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그게 다야.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 508.82,
+      "end": 510.76,
+      "speaker": "PERSON_A",
+      "text": "If it's distance, we'd give you a certain amount of money.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 거리면 돈 얼마 드리고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 510.76,
+      "end": 512.88,
+      "speaker": "PERSON_A",
+      "text": "If you don't want to use it, we'd give you some money, but that's not something that can happen, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "쓰기 싫으면 얼마 드릴건데 이럴 수 없는 거잖아.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 513.7,
+      "end": 517.9,
+      "speaker": "PERSON_A",
+      "text": "So from the perspective of this system, we should just group them together and compare the rewards, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그러니까 이 시스템이라는 관점에서는 그냥 한데 뭉쳐서 보상이랑 비교해야 하는 거 아니야?",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 518.74,
+      "end": 520.4,
+      "speaker": "PERSON_B",
+      "text": "Even if they're grouped together...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 한 대에 뭉쳐도..",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 520.4,
+      "end": 522.98,
+      "speaker": "PERSON_A",
+      "text": "Whether it's hesitation due to distance or hesitation due to the helmet...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "거리로 인한 망설임이든, 헬멧에 의한 망설임이든",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 524.56,
+      "end": 526.96,
+      "speaker": "PERSON_B",
+      "text": "Yes, I just want to add something.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아 나는 첨언을 좀 하자면",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 526.96,
+      "end": 532.94,
+      "speaker": "PERSON_B",
+      "text": "We originally introduced rewards to overcome the station’s inherent limitations, so we decided to go with that flow.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "애초에 보상을 도입한 게 스테이션의 본질적 한계를 극복하기 위해서라고 우리가 플로우를 잡기로 했잖아.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 532.94,
+      "end": 533.6,
+      "speaker": "PERSON_A",
+      "text": "Yes.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 533.6,
+      "end": 535.12,
+      "speaker": "PERSON_B",
+      "text": "Our campus...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 우리 교내..",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 535.44,
+      "end": 538.5,
+      "speaker": "PERSON_B",
+      "text": "To overcome the limitations of our station.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "우리 스테이션의 한계를 극복하기 위해서",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 538.5,
+      "end": 540.92,
+      "speaker": "PERSON_C",
+      "text": "The station's limitations mean it can't be installed everywhere.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "스테이션의 한계가 모든 곳에 설치할 수 없다.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 540.92,
+      "end": 542.36,
+      "speaker": "PERSON_B",
+      "text": "Yes, yes.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아, 맞아.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 542.36,
+      "end": 544.56,
+      "speaker": "PERSON_C",
+      "text": "Then we need to add one more plus there.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 아 그러면 거기에 플러스 하나 더 있어야겠네.",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 544.56,
+      "end": 546.4,
+      "speaker": "PERSON_A",
+      "text": "We also need to account for the helmet's discomfort.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 헬멧의 불편함도 있어야 되는 거잖아.",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 546.4,
+      "end": 548.1,
+      "speaker": "PERSON_A",
+      "text": "There are people who don't want to wear it in the first place.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 애초에 쓰기 싫은 사람이 있다.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 548.1,
+      "end": 550.24,
+      "speaker": "PERSON_C",
+      "text": "In fact, we would have reinforced that idea even more.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 사실 우리가 그 생각을 더 강하게 했을 거야.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 550.24,
+      "end": 551.74,
+      "speaker": "PERSON_C",
+      "text": "Even though the conversation went like this,",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 얘기는 이렇게 했겠지만",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 551.74,
+      "end": 559.42,
+      "speaker": "PERSON_C",
+      "text": "as it unfolded, slightly that was the beginning, but now that I think about it, isn't that actually bigger?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 흘러가면서 약간 시작은 그거였는데 지금 생각해보면 사실 그게 더 크지 않아?",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 562.82,
+      "end": 563.97,
+      "speaker": "PERSON_C",
+      "text": "I don't want to wear it...",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 쓰기싫..",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 563.97,
+      "end": 566.8,
+      "speaker": "PERSON_C",
+      "text": "Well, we'll have to compare to see who brought more people.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 아 누구를 더 많이 데리고 왔을까 따져봐야 알긴 하겠다.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 566.8,
+      "end": 567.44,
+      "speaker": "PERSON_A",
+      "text": "Oh, I don't know.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 어 난 모르겠어.",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 567.44,
+      "end": 568.64,
+      "speaker": "PERSON_A",
+      "text": "I just don't have a sense of it.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 나 감이 안 와.",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 568.64,
+      "end": 570.6,
+      "speaker": "PERSON_A",
+      "text": "The weight analysis you mentioned, and",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 그 네가 말한 가중치 분석이랑",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 570.6,
+      "end": 573.8,
+      "speaker": "PERSON_A",
+      "text": "I think we should try that now. So the reason I'm suggesting we do this is",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 지금 그걸 해봐야 될 거 같아. 그러니까 내가 왜 이걸 하자 하냐면",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 573.8,
+      "end": 576.98,
+      "speaker": "PERSON_A",
+      "text": "to divide up the reasons for non-use. Looking at the current situation",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "미착용의 이유를 나누자. 지금 그 양상을 보면서",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 578.64,
+      "end": 581.14,
+      "speaker": "PERSON_A",
+      "text": "Then, a higher level up",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면 더 윗단",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 581.14,
+      "end": 584.3,
+      "speaker": "PERSON_A",
+      "text": "Honestly, just with the reward and wearing it, it's even more now.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 정말 그냥 보상이랑 착용 이것만으로는 더 지금",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 584.88,
+      "end": 585.94,
+      "speaker": "PERSON_A",
+      "text": "There's nothing to figure out?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 알아낼 게 없나?",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 586.98,
+      "end": 589.7,
+      "speaker": "PERSON_B",
+      "text": "I think I need to move on to get a handle on something.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "난 넘어가야 뭔가 갈피가 잡힐 것 같아.",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 589.7,
+      "end": 592.58,
+      "speaker": "PERSON_A",
+      "text": "Then, in terms of something larger than 25",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면 25보다 더 큰 면에서",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 592.58,
+      "end": 596.24,
+      "speaker": "PERSON_A",
+      "text": "we agree that a saturation point will emerge. It's not about presence or absence",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "saturation point가 나온다는 걸 우리가 동의하는 거지. 유무가 중요한 게 아니고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 596.8,
+      "end": 604.6,
+      "speaker": "PERSON_A",
+      "text": "but the percentage—looking at it from this hesitation aspect, it should be larger than 25",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 퍼센트가 중요한데 일단 이 망설임의 측면에서 봤을 때는 25보다는 커야 한다",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 604.6,
+      "end": 606,
+      "speaker": "PERSON_B",
+      "text": "But it's ambiguous",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 애매하다",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 606,
+      "end": 607.8,
+      "speaker": "PERSON_A",
+      "text": "Is that right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그거 맞아?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 607.8,
+      "end": 608.86,
+      "speaker": "PERSON_A",
+      "text": "That's right, but right now",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그거 맞잖아 근데 지금",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 608.86,
+      "end": 613.3,
+      "speaker": "PERSON_B",
+      "text": "If we had asked the same person different percentages, that result could have come up, but",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 동일인에게 퍼센트를 다르게 물어봤다면 그 결과가 나올 수 있지만",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 613.3,
+      "end": 619.9,
+      "speaker": "PERSON_B",
+      "text": "since that didn't happen, it's difficult to conclude that definitively So I'm certain about the presence, but I think the percentage was ambiguous",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "그렇지 않았기 때문에 그렇게 단정짓는 게 어려워 그래서 나는 유무는 확실하게 동의하지만 퍼센트는 애매했다고 생각해",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 619.9,
+      "end": 622.46,
+      "speaker": "PERSON_C",
+      "text": "It would have been fine if the group had been extremely large",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 집단이 엄청 컸으면 되겠지",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 622.46,
+      "end": 628.12,
+      "speaker": "PERSON_C",
+      "text": "If the group had been extremely large, we could have assumed they were all similar people, but",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 집단이 엄청 컸으면 그들이 다 비슷한 사람이라고 칠 수 있었겠지만",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 628.12,
+      "end": 639.58,
+      "speaker": "PERSON_B",
+      "text": "For some people, everyone is seeing this cashback offer for the first time, and it’s standard to assume that 25% don’t know about the existence of the 50% offer.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "어떤 사람 모든 사람이 다 이 어떤 캐시백을 준다는 사실 처음 본 거고 25%는 50%의 존재를 모른다고 가정하는 것이 통상적이잖아",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 643,
+      "end": 643.1,
+      "speaker": "PERSON_C",
+      "text": "How many of us are there?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "우리 몇 몇 이지?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 643.1,
+      "end": 649,
+      "speaker": "PERSON_A",
+      "text": "Are you talking about 0, 25, 50?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "0, 25, 50 말하는거야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 649.44,
+      "end": 649.5400000000001,
+      "speaker": "PERSON_C",
+      "text": "Uh, well...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": "어 그게",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 650.34,
+      "end": 650.44,
+      "speaker": "PERSON_A",
+      "text": "right now...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": "지금...",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 650.44,
+      "end": 652.34,
+      "speaker": "PERSON_B",
+      "text": "19, 38, 50, I think it was",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "19, 38, 50이었던 것 같아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 652.34,
+      "end": 653.34,
+      "speaker": "PERSON_C",
+      "text": " 19?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 19?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 653.34,
+      "end": 654.34,
+      "speaker": "PERSON_B",
+      "text": " 38,50",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 38,50",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 661.34,
+      "end": 665.34,
+      "speaker": "PERSON_A",
+      "text": "But just one thing... can I say something else?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 한 얘기만.. 딴소리 하나 해도 돼?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 665.34,
+      "end": 667.34,
+      "speaker": "PERSON_A",
+      "text": "So when it went one depth deeper",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그니까 한 depth 더 넘어갔을 때",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 668.34,
+      "end": 674.34,
+      "speaker": "PERSON_A",
+      "text": "As far as I remember, in the non-wearing case, the destination and the arrival point are the same, but there isn't any case where it wasn't used.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "내 기억상으로는 미착용의 경우에 행선이랑 도착지가 같은데 안 쓴 경우가 없거든",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 674.34,
+      "end": 675.34,
+      "speaker": "PERSON_B",
+      "text": "I don't have it either",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 나도 없어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 675.34,
+      "end": 677.34,
+      "speaker": "PERSON_A",
+      "text": "Then Taylor's insight is correct",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그러면 Taylor의 인사이트가 맞긴 해",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 677.34,
+      "end": 681.66,
+      "speaker": "PERSON_A",
+      "text": "It's definitely much harder to overcome discomfort",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 불편함을 훨씬 더 극복하기 어렵다가 맞긴 해",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 681.66,
+      "end": 681.92,
+      "speaker": "PERSON_A",
+      "text": "No",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아니",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 681.92,
+      "end": 685.18,
+      "speaker": "PERSON_A",
+      "text": "I'll admit it's hard to overcome the distance",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 거리가 극복하기 어렵다고 맞긴해",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 685.18,
+      "end": 686.28,
+      "speaker": "PERSON_B",
+      "text": "but the important thing is",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 중요한 건",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 686.28,
+      "end": 688.72,
+      "speaker": "PERSON_B",
+      "text": "yeah I'm kind of like that",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아 나는 약간 그런 게",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 688.72,
+      "end": 689.68,
+      "speaker": "PERSON_C",
+      "text": "with money",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 돈으로",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 689.68,
+      "end": 690.36,
+      "speaker": "PERSON_C",
+      "text": "sorry",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 미안해",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 690.36,
+      "end": 691.4,
+      "speaker": "PERSON_B",
+      "text": "the distance is all overcome",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 거리는 다 극복하고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 691.4,
+      "end": 691.64,
+      "speaker": "PERSON_A",
+      "text": "listen",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 듣자",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 691.64,
+      "end": 694.28,
+      "speaker": "PERSON_B",
+      "text": "if the destination and arrival point are different",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 행선지와 도착지가 다르면",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 694.28,
+      "end": 699.96,
+      "speaker": "PERSON_B",
+      "text": "I think the part that weighs the reward against that needs to be a bit more precise.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 보상이랑 그걸 저울질하는 파트가 좀 더 정확하게 돼야 될 것 같은 게",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 699.96,
+      "end": 701.82,
+      "speaker": "PERSON_B",
+      "text": "There seem to be people who do and don't have that",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그런 사람이 있고 아닌 사람이 있는 것 같아서",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 701.82,
+      "end": 703.32,
+      "speaker": "PERSON_A",
+      "text": "What do you mean by \"don't have it\"?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 아닌 사람은 뭔 말이야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 703.68,
+      "end": 704.96,
+      "speaker": "PERSON_B",
+      "text": "Whether or not they get a reward or not",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그냥 보상을 주든 말든",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 704.96,
+      "end": 707.42,
+      "speaker": "PERSON_B",
+      "text": "Because they're different, they don't use it",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 다르기 때문에 안쓰는거야",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 707.42,
+      "end": 709.56,
+      "speaker": "PERSON_A",
+      "text": "Because they're different, they don't use it",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "다르기 때문에 안쓴다",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 709.56,
+      "end": 713.9,
+      "speaker": "PERSON_C",
+      "text": "I didn't understand",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 나 이해를 못했어",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 713.9,
+      "end": 715.2,
+      "speaker": "PERSON_C",
+      "text": "what you're talking about",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 무슨얘기를 하는지",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 715.2,
+      "end": 717.9,
+      "speaker": "PERSON_A",
+      "text": "So the destination and the arrival point are",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 행선지랑 도착지가",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 717.9,
+      "end": 721.28,
+      "speaker": "PERSON_A",
+      "text": "They’re the same, but you’re saying there wasn’t anyone who didn’t use it, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 같은데 안쓴사람은 없었다는거지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 721.28,
+      "end": 721.98,
+      "speaker": "PERSON_B",
+      "text": "No one was left unused.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "안쓴 사람 없었어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 721.98,
+      "end": 724.1,
+      "speaker": "PERSON_B",
+      "text": "Was there 50%?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 50% 있었어?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 724.18,
+      "end": 725.88,
+      "speaker": "PERSON_C",
+      "text": "Same, but someone who didn’t use it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "같은데 안쓴사람?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 726.06,
+      "end": 726.74,
+      "speaker": "PERSON_C",
+      "text": "Dorm-I",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": "Dorm-I",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 726.74,
+      "end": 728.56,
+      "speaker": "PERSON_A",
+      "text": "Ah, was there someone in the same one?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "아 같은데 있었어?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 728.56,
+      "end": 729.56,
+      "speaker": "PERSON_B",
+      "text": "Yes",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 729.56,
+      "end": 734.2,
+      "speaker": "PERSON_B",
+      "text": "When they said there wasn’t much",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 적다고 했을때",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 734.2,
+      "end": 740.86,
+      "speaker": "PERSON_A",
+      "text": "So, as you said, the extent to which rewards overcome distance is lower when sensitivity is lower.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 너 말대로 거리를 보상이 극복하는 정도가 민감도가 더 적다는 거야.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 740.86,
+      "end": 744.16,
+      "speaker": "PERSON_A",
+      "text": "People are very reluctant to travel, even if rewards are offered.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 거리에 사람들은 아무리 보상을 줘도 안 써요가 심하고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 744.16,
+      "end": 746.7,
+      "speaker": "PERSON_B",
+      "text": "Important... important...",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 중요하다는.. 중요한..",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 746.7,
+      "end": 750.96,
+      "speaker": "PERSON_A",
+      "text": "The discomfort of the helmet is something that reward can cover to a large extent.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 헬멧 불편함은 보상 커버할 수 있는 정도가 크다는 거지.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 750.96,
+      "end": 752.12,
+      "speaker": "PERSON_B",
+      "text": "Yes.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 752.12,
+      "end": 755.62,
+      "speaker": "PERSON_A",
+      "text": "If we define sensitivity as the amount that can be covered when the same amount of money is paid,",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "같은 돈을 줬을 때 커버 할 수 있는 양을 민감도로 정의하면",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 755.62,
+      "end": 756.58,
+      "speaker": "PERSON_C",
+      "text": "but then",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그러면",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 756.58,
+      "end": 757.2,
+      "speaker": "PERSON_A",
+      "text": "you understand, right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 이해했지?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 757.2,
+      "end": 759.44,
+      "speaker": "PERSON_C",
+      "text": "But where is the basis for that?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그 근거는 어딨어?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 759.44,
+      "end": 761.78,
+      "speaker": "PERSON_C",
+      "text": "The basis for that discomfort",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그 불편함에 대한 근거",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 761.78,
+      "end": 764.56,
+      "speaker": "PERSON_B",
+      "text": "when it was 0, preference was directly reflected in the choice,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 0일 때는 선호가 그대로 선택에 반영됐지만",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 764.56,
+      "end": 767.14,
+      "speaker": "PERSON_B",
+      "text": "when it was 25 and 50, regarding the helmet,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 25와 50일 때는 헬멧에 대한",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 767.14,
+      "end": 769.26,
+      "speaker": "PERSON_C",
+      "text": "anyway, there is a statistical difference,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 어쨌든 통계차 차이가 있으니까",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 769.26,
+      "end": 776.3,
+      "speaker": "PERSON_C",
+      "text": "But at least that difference isn’t due to the location, so it would be uncomfortable.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그것이 적어도 장소에 의한 차이가 아니니까 그것은 불편함일 것이다",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 776.3,
+      "end": 780.24,
+      "speaker": "PERSON_B",
+      "text": "No, not the location, but the helmet pressing on the head, discomfort in the back, etc.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "아니 장소 말고 헬멧 머리가 눌려서 싫어요 등과 같은",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 780.24,
+      "end": 781.98,
+      "speaker": "PERSON_B",
+      "text": "Factors due to other discomforts",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "기타 불편함에 의한 요소가",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 781.98,
+      "end": 786.58,
+      "speaker": "PERSON_B",
+      "text": "Isn't that why non-use didn't occur in 25 and 50?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 25랑 50에서는 미착용으로 이어지지 않았기 때문인 거 아니야?",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 786.58,
+      "end": 789.38,
+      "speaker": "PERSON_C",
+      "text": "I don't think I have direct evidence regarding that",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 거기에 대해서 난 직접적인 근거는 없다고 생각하고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 789.38,
+      "end": 790.68,
+      "speaker": "PERSON_A",
+      "text": "So I'll organize it once",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 한번 정리해볼게요",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 790.68,
+      "end": 791.52,
+      "speaker": "PERSON_A",
+      "text": "Wait a second.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 잠깐 기다려줘.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 791.52,
+      "end": 792.74,
+      "speaker": "PERSON_A",
+      "text": "Yeah, I'll organize the chart once.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그래 내가 표를 한 번 정리해볼게.",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 792.74,
+      "end": 794.24,
+      "speaker": "PERSON_C",
+      "text": "I think I won't be able to find it.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 나는 못 찾을 거라고 생각해.",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 794.24,
+      "end": 795.78,
+      "speaker": "PERSON_C",
+      "text": "Because I didn't ask.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 왜냐면 안 물어봤어.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 795.78,
+      "end": 797.8,
+      "speaker": "PERSON_A",
+      "text": "But I asked why you weren't using it, didn't I?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 왜 안 쓰는지 물어봤잖아.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 797.8,
+      "end": 798.63,
+      "speaker": "PERSON_C",
+      "text": "They said it was wrong..",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "틀렸다고 하..",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 798.63,
+      "end": 798.8,
+      "speaker": "PERSON_C",
+      "text": "What?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "어?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 798.8,
+      "end": 800.62,
+      "speaker": "PERSON_A",
+      "text": "You must have asked why you weren't using it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 왜 안쓰는지 물어봤을 거 아니야.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 800.62,
+      "end": 801.36,
+      "speaker": "PERSON_B",
+      "text": "I guess that's true.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아 그렇긴 해.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 801.36,
+      "end": 801.86,
+      "speaker": "PERSON_C",
+      "text": "Did you ask everyone too?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "너도 다 물어봤어?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 801.86,
+      "end": 802.44,
+      "speaker": "PERSON_A",
+      "text": "I did ask.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 난 물어봤었어.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 802.44,
+      "end": 802.94,
+      "speaker": "PERSON_C",
+      "text": "Oh really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아 그래?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 802.94,
+      "end": 803.82,
+      "speaker": "PERSON_B",
+      "text": "For me, they were all because they were busy.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "나 다 바빠서 였어.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 804.74,
+      "end": 805.52,
+      "speaker": "PERSON_B",
+      "text": "For me, none of them were really because it was uncomfortable.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "난 막 불편해서는 없었어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 805.52,
+      "end": 807.34,
+      "speaker": "PERSON_A",
+      "text": "Too busy?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "바빠서?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 807.34,
+      "end": 810.14,
+      "speaker": "PERSON_A",
+      "text": "Oh, wait a second. But since I'm busy, let me just quickly go over this.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "아 잠깐만 근데 바빠서 잠깐만 짚고 넘어가자",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 810.14,
+      "end": 810.88,
+      "speaker": "PERSON_B",
+      "text": "Because I'm busy",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "바빠서",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 810.88,
+      "end": 813.22,
+      "speaker": "PERSON_C",
+      "text": "But sorry, I have something I want to say right now.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 미안해 나 지금 하고 싶은 말이 있는데",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 813.22,
+      "end": 816.14,
+      "speaker": "PERSON_C",
+      "text": "For me, that answer of 'because it's uncomfortable' —",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": "난 그거를 그것이 막 그 답변에 불편해서요가",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 816.14,
+      "end": 818.64,
+      "speaker": "PERSON_C",
+      "text": "I think at most, it’s not something that can be proven.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 많아야 증명할 수 있는 건 아니라고 생각을 하는데",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 818.64,
+      "end": 820.28,
+      "speaker": "PERSON_A",
+      "text": "I think it's something internal, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그건 내면일 거라 생각하는 거지?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 820.28,
+      "end": 821.96,
+      "speaker": "PERSON_A",
+      "text": "People probably wouldn't bring it up verbally",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 사람들이 말로 꺼내지 않았을 거다",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 821.96,
+      "end": 824.52,
+      "speaker": "PERSON_C",
+      "text": "But if you argue it that way, it lacks credibility, doesn't it",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그걸 그렇게 주장하면 신빙성이 없잖아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 824.52,
+      "end": 830.12,
+      "speaker": "PERSON_C",
+      "text": "But the distance, like I just said, is small, isn't it?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 거리가 방금 말했던 대로 그건 적잖아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 830.12,
+      "end": 831.72,
+      "speaker": "PERSON_C",
+      "text": "The number is small, isn't it",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 숫자가 적잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 831.72,
+      "end": 838.24,
+      "speaker": "PERSON_C",
+      "text": "The distance is really close",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 거리는 진짜 가까운데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 838.24,
+      "end": 841.08,
+      "speaker": "PERSON_C",
+      "text": "Even though it was the same, there were almost no people who didn’t use it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 동일한데 안 쓰는 사람은 거의 없었다",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 841.08,
+      "end": 841.84,
+      "speaker": "PERSON_A",
+      "text": "I’d say there were almost none.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "난 거의 없었다고 봐",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 841.84,
+      "end": 847.4,
+      "speaker": "PERSON_C",
+      "text": "But when we say our personnel and our group composition are consistent",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 우리의 인원, 우리 집단 구성이 일정하다고 했을 때",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 847.4,
+      "end": 851.36,
+      "speaker": "PERSON_C",
+      "text": "At least in terms of cost, this means the wearing rate went up because of the cost.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 적어도 비용에 의해서 이게 코스트 착용률이 높아졌다는 건",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 851.36,
+      "end": 855.04,
+      "speaker": "PERSON_C",
+      "text": "These people are at a distance",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 이 사람들이 거리가",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 855.04,
+      "end": 859.16,
+      "speaker": "PERSON_C",
+      "text": "At that point, they’re people going to the same place.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그 지점에 같은 곳에 가는 사람들이라고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 859.16,
+      "end": 861.18,
+      "speaker": "PERSON_C",
+      "text": "the probability itself",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 했을 때 확률 자체가",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 861.18,
+      "end": 861.91,
+      "speaker": "PERSON_C",
+      "text": "increases, right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 높아진 거잖아.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 861.91,
+      "end": 863.2,
+      "speaker": "PERSON_C",
+      "text": "So that must be due to another",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그럼 그것은 다른",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 863.2,
+      "end": 864.84,
+      "speaker": "PERSON_C",
+      "text": "external factor, not distance",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "외적 요인인 거잖아 거리가 아닌",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 864.84,
+      "end": 867.04,
+      "speaker": "PERSON_C",
+      "text": "there must be another external factor at play",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 다른 외적요인이 있을 거잖아",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 867.04,
+      "end": 867.84,
+      "speaker": "PERSON_A",
+      "text": "I don't know what you're talking about",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": "너가 뭔말하는지 모르겠어",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 867.84,
+      "end": 870.88,
+      "speaker": "PERSON_B",
+      "text": "an external factor other than distance",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 거리 외의 요인이",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 870.88,
+      "end": 872.3,
+      "speaker": "PERSON_B",
+      "text": "that seems to have a greater influence?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 더 크게 작용할 것 같다고?",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 872.46,
+      "end": 873.26,
+      "speaker": "PERSON_A",
+      "text": "What are you talking about?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 뭔 소리야?",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 877.4,
+      "end": 880.78,
+      "speaker": "PERSON_C",
+      "text": "This isn't logically justified, though?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 이거 근데 근거가 논리적이지 않거든?",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 880.78,
+      "end": 882.5,
+      "speaker": "PERSON_C",
+      "text": "But just go with your gut feeling",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 네 느낌만 가져가봐",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 882.5,
+      "end": 883.46,
+      "speaker": "PERSON_A",
+      "text": "Oh, I see",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 어 알았어",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 885,
+      "end": 886.46,
+      "speaker": "PERSON_C",
+      "text": "The distance is",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 거리가",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 888.62,
+      "end": 889.36,
+      "speaker": "PERSON_C",
+      "text": "That's more",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 그게 더",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 892.62,
+      "end": 894.08,
+      "speaker": "PERSON_A",
+      "text": "But why is that",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그게 왜",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 894.76,
+      "end": 896.78,
+      "speaker": "PERSON_C",
+      "text": "Suppose the staffing composition is all roughly the same.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 인원 구성이 다 비슷하다고 쳐",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 896.78,
+      "end": 910.92,
+      "speaker": "PERSON_C",
+      "text": "For example, but now that money has been given, people started using it more, right? So what matters is whether this money relieved some kind of inconvenience.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 예를 들어서 그런데 지금 돈을 줬는데 사람들이 많이 쓰게 된 거잖아 그럼 이 돈이 어떤 불편함을 릴리브 해줬느냐가 의미가 있는 거잖아.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 910.92,
+      "end": 915.76,
+      "speaker": "PERSON_C",
+      "text": "Because the money relieved some kind of inconvenience, people ended up using it more, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "돈이 어떠한 불편함이든 relieve 해줬으니까 사람들이 더 많이 쓰게 된 거잖아",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 915.76,
+      "end": 919.84,
+      "speaker": "PERSON_C",
+      "text": "But at least if it's not distance, then it must be something else",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 적어도 그게 거리가 아니면 다른 거잖아",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 919.84,
+      "end": 921.66,
+      "speaker": "PERSON_C",
+      "text": "That's something else, right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그거 다른 거라고",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 921.66,
+      "end": 923.34,
+      "speaker": "PERSON_C",
+      "text": "Not that other distance",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그 다른 거리가 아닌",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 923.34,
+      "end": 925.04,
+      "speaker": "PERSON_B",
+      "text": "That's what we were talking about",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그 말이야 우리 그 말을 하고 있었어",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 925.04,
+      "end": 926.92,
+      "speaker": "PERSON_C",
+      "text": "Yeah, that's what I mean",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그래 그 말이",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 926.92,
+      "end": 929.88,
+      "speaker": "PERSON_A",
+      "text": "But this person said that can't be considered discomfort from wearing it",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "근데 얘 말은 그거가 착용의 불편함이라고 할 수 없다는 거지",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 929.88,
+      "end": 930.68,
+      "speaker": "PERSON_A",
+      "text": "Because there are multiple ones",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 여러 개니까",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 930.68,
+      "end": 932.72,
+      "speaker": "PERSON_C",
+      "text": "I was saying it was rather closer to that.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 오히려 그거에 가깝다고 얘기한 건데?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 932.72,
+      "end": 933.96,
+      "speaker": "PERSON_C",
+      "text": "Regarding wearing it...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 착용에 대한...",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 933.96,
+      "end": 935.46,
+      "speaker": "PERSON_A",
+      "text": "But then we got busy, so that’s how the topic came up, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그러다 바빠서 얘기가 나온 거잖아.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 935.46,
+      "end": 937.98,
+      "speaker": "PERSON_A",
+      "text": "So we're talking about being busy because of that.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그래서 바빠서에 대해 얘기하는 거잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 937.98,
+      "end": 939.72,
+      "speaker": "PERSON_C",
+      "text": "Then let's remove the \"busy because\" part",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "그럼 그 바빠서를 빼자 그러면",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 939.72,
+      "end": 940.76,
+      "speaker": "PERSON_A",
+      "text": "You can't leave it out; there are too many.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 빼면 안 돼 너무 많아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 940.76,
+      "end": 942.9,
+      "speaker": "PERSON_B",
+      "text": "But the problem is when we include \"busy because\"",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "근데 바빠서를 넣어서 문제가 되는 거야",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 942.9,
+      "end": 944.66,
+      "speaker": "PERSON_B",
+      "text": "This calculation itself",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 이 계산 자체가",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 944.66,
+      "end": 947.02,
+      "speaker": "PERSON_A",
+      "text": "And from my perspective, let's discuss \"busy because\"",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "그리고 내가 봤을 때 바빠서에 대해서 얘기해보자",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 947.02,
+      "end": 952.9,
+      "speaker": "PERSON_A",
+      "text": "Because what I felt was that there was no time to return it, so returning it was the issue.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 왜냐면 내가 느낀 느낌은 반납할 시간이 없어서 반납이 이슈였어",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 952.9,
+      "end": 954.44,
+      "speaker": "PERSON_A",
+      "text": "That helmet was like...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 그 헬멧이 막",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 954.44,
+      "end": 964.88,
+      "speaker": "PERSON_A",
+      "text": "But then again, in a way Putting on and taking off the helmet I might not have time The feeling I got was that I didn't have the mental energy to go to the return office and return it.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 또 어떻게 보면 헬멧을 쓰고벗고 하는게 시간이 없어요 일 수도 있을 것 같아 내가 받은 느낌은 그거 반납소에 가서 반납하고 그럴 정신이 없어요였어.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 966.38,
+      "end": 968.8,
+      "speaker": "PERSON_B",
+      "text": "It was just an excuse from the Koreans",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 나는 코리안들의 핑계였어",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 968.8,
+      "end": 970.3,
+      "speaker": "PERSON_C",
+      "text": "It felt like a \"I don't want to\" feeling",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 싫다의 느낌이었어",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 970.96,
+      "end": 972.42,
+      "speaker": "PERSON_B",
+      "text": "Isn't that the most common excuse?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 제일 많이 하는 핑계 아니야?",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 972.42,
+      "end": 977.38,
+      "speaker": "PERSON_B",
+      "text": "The easiest way to refuse a Korean's request is being busy",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 코리안의 요청을 거절하는 제일 쉬운 방법이 바빠서고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 977.38,
+      "end": 979.26,
+      "speaker": "PERSON_C",
+      "text": "Because I’m busy? How many people are there, individually?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "바빠서요 몇 명인데 각각?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 979.26,
+      "end": 981.92,
+      "speaker": "PERSON_B",
+      "text": "For my 50% group, everyone I handled.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "난 50% 내가 한 모든 사람",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 981.92,
+      "end": 983.34,
+      "speaker": "PERSON_B",
+      "text": "Everyone else",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그 외에 모든 사람",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 983.34,
+      "end": 986,
+      "speaker": "PERSON_B",
+      "text": "Except for going to Building-C, one person is left out.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Building-C 가는 거 빼고 한 명 빼고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 986,
+      "end": 989,
+      "speaker": "PERSON_A",
+      "text": "But that time was actually a busy time, you know",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그 시간이 실제로 바쁜 시간이긴 했거든",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 989,
+      "end": 990.38,
+      "speaker": "PERSON_A",
+      "text": "Like 55 minutes, something like that?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 막 55분 이렇게?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 990.38,
+      "end": 991.34,
+      "speaker": "PERSON_B",
+      "text": "It's ambiguous, though.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 애매하긴 해.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 991.78,
+      "end": 993.62,
+      "speaker": "PERSON_A",
+      "text": "So I'd say it's closer to returning",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 나는 반납에 가깝다고 봐.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 993.8,
+      "end": 995.74,
+      "speaker": "PERSON_A",
+      "text": "There's no time to go to the return station",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "반납소에 갈 시간이 없는 거야.",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 995.74,
+      "end": 1005.58,
+      "speaker": "PERSON_A",
+      "text": "And there's no time to do one more process, on their own route Even if it's just tossing it into the station right in front of their eyes They don't want to do one more process",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그리고 어떤 한 프로세스를 더 할 시간이 없는거야, 자기의 동선에. 그게 아무리 자기 눈앞에 있는 바로 앞에 스테이션에 던져 넣는 거라 하더라도 하나의 프로세스 더 하고 싶지 않아.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1005.58,
+      "end": 1006.42,
+      "speaker": "PERSON_C",
+      "text": "That's different.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그건 다르지.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1006.42,
+      "end": 1007.54,
+      "speaker": "PERSON_A",
+      "text": "I felt that way too.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 난 그렇게 느꼈어.",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 1009.32,
+      "end": 1011.76,
+      "speaker": "PERSON_C",
+      "text": "Whether it's there or not makes a big difference to those people.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그게 있고 없고 차이가 크지, 그 사람들한테.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1015.3,
+      "end": 1017.6,
+      "speaker": "PERSON_A",
+      "text": "But this one is fundamentally about the station itself.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "근데 얘는 되게 스테이션의 본질적인 거잖아.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1017.6,
+      "end": 1021.2,
+      "speaker": "PERSON_A",
+      "text": "You can't do anything about this—it's the person's responsibility to return it.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 이걸 어떻게 할 수 없잖아. 반납은 그 사람이 해야 하는 액션이잖아.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1021.2,
+      "end": 1023.81,
+      "speaker": "PERSON_C",
+      "text": "This is really a mindset issue.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 이거는 근데 마인드셋의 문제지.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1023.81,
+      "end": 1027.0,
+      "speaker": "PERSON_C",
+      "text": "For example, we do this kind of thing.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 예를 들면 우리가 그런 거잖아.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1027,
+      "end": 1028.64,
+      "speaker": "PERSON_C",
+      "text": "Say you're late for an appointment because of parking.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 주차 약속시간이 늦었어.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1028.64,
+      "end": 1029.76,
+      "speaker": "PERSON_C",
+      "text": "But we still need to park.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 주차를 해야 돼.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1029.76,
+      "end": 1031.78,
+      "speaker": "PERSON_C",
+      "text": "So we don't just park anywhere by the roadside.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 길가에 아무데나 주차하지 않잖아.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1032.7,
+      "end": 1034.81,
+      "speaker": "PERSON_C",
+      "text": "That's the kind of issue it is.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "그런 문제 같은 거야.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1034.81,
+      "end": 1036.38,
+      "speaker": "PERSON_C",
+      "text": "It's a mindset problem.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그거는 마인드셋의 문제인 거야.",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1036.38,
+      "end": 1038.48,
+      "speaker": "PERSON_C",
+      "text": "Parking is at least something where consensus has been reached.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 주차는 적어도 공감대가 형성되어 있는 거야.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1038.92,
+      "end": 1043.36,
+      "speaker": "PERSON_C",
+      "text": "No matter how busy I am, it's right to leave early, taking my busyness into account.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 아무리 내가 바빠도 바쁜 것을 고려해서 일찍 나가는 게 맞는 거잖아,",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1043.36,
+      "end": 1051.48,
+      "speaker": "PERSON_C",
+      "text": "Considering the time required for parking, there's already a shared understanding about car parking.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "주차라는 시간을 고려한다면 자동차의 주차라는 것에 대해서는 적어도 그런 공감대가 이미 형성되어 있는 거야",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1051.48,
+      "end": 1056.74,
+      "speaker": "PERSON_C",
+      "text": "Cars are so expensive, and there can also be taxes and fines.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 차라는게 워낙 비싸기도 하고 세금 벌금 뗄 수도 있고",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 1056.74,
+      "end": 1064.94,
+      "speaker": "PERSON_C",
+      "text": "There's actually this multi-layered pressure that prevents the person from acting recklessly like that",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 진짜 이런 어떤 다층적인 압력이 있는거야 그 사람이 함부로 그렇게 하지 못하게 하는",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1064.94,
+      "end": 1072.1,
+      "speaker": "PERSON_C",
+      "text": "Helmets don’t have that, you know; in fact, what’s needed is a bit more shared consensus.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "헬멧은 그게 없잖아 그것은 사실 공감대의 형성이 좀 더 필요한거지",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 1072.1,
+      "end": 1075.58,
+      "speaker": "PERSON_C",
+      "text": "But we don't have that consensus from the start, so people just don't use them",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 우리는 그게 애초에 그 공감대가 없어서 사람들이 안 쓰니까",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 1075.58,
+      "end": 1077.74,
+      "speaker": "PERSON_C",
+      "text": "So it became, “Let’s just start with one for now.”",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 하나 일단 시작해보자가 이렇게 된 거고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1078.24,
+      "end": 1079.24,
+      "speaker": "PERSON_B",
+      "text": "Right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 1080.64,
+      "end": 1084.98,
+      "speaker": "PERSON_C",
+      "text": "We gave as much relief as we possibly could—we did",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "우리가 최대한 릴리브 해줄 수 있는 만큼 릴리브를 해 준 거야 우리는",
+      "qwen_utterance_type": "Linking Solutions"
+    }
+  ]
+}

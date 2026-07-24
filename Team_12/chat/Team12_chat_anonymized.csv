@@ -1,0 +1,1492 @@
+Date,User,Message
+2025-09-16 15:15:54,Alex,"Alex님이 Taylor님, Morgan님과 Jordan님을 초대했습니다."
+2025-09-16 15:15:54,Alex,Hi all
+2025-09-16 15:25:15,Morgan,Hello
+2025-09-16 15:25:37,Taylor,Hello
+2025-09-16 15:51:48,Jordan,Hello !
+2025-09-18 14:35:06,Alex,"Hi all, is it possible to have a meeting on Tuesday before the class about the class project?"
+2025-09-18 16:00:35,Jordan,Yes that's fine with me !
+2025-09-18 16:43:56,Morgan,I have a class before that
+2025-09-18 16:44:01,Morgan,from 1- 2 30
+2025-09-18 16:44:18,Alex,How about after class?
+2025-09-18 16:44:31,Taylor,works for me
+2025-09-18 16:44:37,Morgan,and I have a class from 4 to 5 30
+2025-09-18 16:44:42,Morgan,we can do it on zoom
+2025-09-18 16:45:13,Alex,How about lunch hour?
+2025-09-18 16:47:01,Morgan,Thats lunch time 😂 whaat about wednesday sometime?
+2025-09-18 16:47:06,Morgan,I am free the whole day
+2025-09-18 16:48:38,Alex,[LINK]
+2025-09-18 16:48:43,Alex,Let’s do this
+2025-09-18 16:49:21,Morgan,Why not add Wednesday too?
+2025-09-18 16:49:25,Morgan,Or the whole week
+2025-09-18 16:50:20,Alex,I made this before your message. Can’t edit now
+2025-09-18 16:50:44,Alex,"Class schedules are same on Mondays and Wednesday, right?"
+2025-09-18 16:51:30,Alex,Let’s do it as early as possible. We might need to talk to the professor about IRB
+2025-09-18 16:53:20,Jordan,"If there is no available time on Monday or Tuesday, we can do that again about Wednesday and after !"
+2025-09-18 16:53:26,Morgan,I am not free at all on monday 
+2025-09-18 16:53:29,Morgan,I am making one
+2025-09-18 16:54:35,Alex,"Yeah, that’s perhaps better. when2meet works best if the person with the most sophisticated schedule creates the scheduler "
+2025-09-18 16:54:52,Alex,My (daytime) schedule is simple
+2025-09-18 16:56:15,Morgan,[LINK]
+2025-09-18 17:00:59,Alex,@Taylor 
+2025-09-18 17:03:11,Taylor,i marked my schedule
+2025-09-18 17:06:13,Alex,Seems like Tuesday 5:30 pm works for everyone 
+2025-09-18 17:06:37,Alex,Shall we meet at Building-A lounge? 
+2025-09-18 17:06:52,Alex,Or we can also meet at a cafe
+2025-09-18 17:08:46,Taylor,anywhere is fine with me
+2025-09-18 17:09:38,Jordan,Me either
+2025-09-18 17:11:06,Jordan,You mean the place we can see the tables when we enter the door facing a cafe?? Right?
+2025-09-18 17:11:15,Jordan,near the entrance
+2025-09-18 17:11:26,Alex,Yes
+2025-09-18 17:19:32,Taylor,So Tuesday 5:30 at Building-A lounge?
+2025-09-18 17:19:43,Alex,@Morgan 
+2025-09-18 17:21:58,Morgan,Oh not on zoom?
+2025-09-18 17:22:08,Morgan,I am fine with the 5 30 timing 
+2025-09-18 17:22:16,Morgan,What will we be meeting for?
+2025-09-18 17:22:23,Alex,"No, let’s do the first meeting in person at least"
+2025-09-18 17:22:41,Morgan,Ok thats fine
+2025-09-18 17:23:02,Alex,Introduction of the project idea. What Taylor have been up to
+2025-09-18 17:27:39,Jordan,"Aha!! Okay if it is possible, can I get some materials about that before the meeting? Simple one is okay. I just want to read it before the meeting, and think about it little bit."
+2025-09-18 17:29:22,Taylor,okay! I'll send you a slide about what I've been up to. And let me know if you had any other project idea in mind
+2025-09-18 17:29:28,Taylor,I don't want to force my idea lol
+2025-09-18 17:29:45,Taylor,(I'll send you one during the weekend!)
+2025-09-18 17:34:02,Jordan,"Okay thanks !! If you feel like too much on making slides, some simple explanation is okay. Sorry if it is burdensome 🥲
+
+Actually I do not have one yet, but if I come up with sth, I'll tell you then. Thank you 😊"
+2025-09-18 17:35:14,Taylor,oh okay
+2025-09-18 17:35:18,Taylor,사진
+2025-09-18 17:35:31,Taylor,so this is a very rough version of Research Questions I have
+2025-09-18 17:37:05,Alex,"To simplify:
+
+what this means is that, can/does LLM (implicitly) infer information about the user from the chat alone and change its response accordingly?"
+2025-09-18 17:39:00,Alex,"This is a very NLP/AI safety kind of question. To make it fit for our class project, we need to think more about the *human* aspect of how users use chat bots and what they reveal about themselves "
+2025-09-18 17:39:08,Taylor,"yeah i'm trying to quantify the amount of information model infers, the change of the inferred info across turns, and the change in response (how/to what degreee)"
+2025-09-18 17:39:26,Alex,The later part is something we need to think about it and potentially have one or two meetings with the professor
+2025-09-18 17:39:55,Taylor,so I'm thinking of finding out whether humans with different backgrounds chat differently with LLMs 
+2025-09-18 17:40:05,Taylor,haven't thouht about the specific situation tho
+2025-09-18 17:40:27,Taylor,it could be task-oriented (like using models as assistant) or just chit-chat
+2025-09-18 17:40:39,Taylor,so lots to decide! and we can talk about it more on Tuesday
+2025-09-18 17:56:54,Jordan,"Okay !! So as I understand now, 
+
+'the LLM's inference about user can be a leak of user's information' is related to security,
+
+And 'user various texting style' is HCI factor..
+
+Is that right?"
+2025-09-18 17:58:34,Alex,"Yes. 
+
+But so far our research and experiments haven’t been related to  privacy violations or something. We were just curious *if* llms can even do that, which is an open question to begin with"
+2025-09-18 18:00:45,Jordan,"Okay I'll think about it, too. Thanks for explanation !!! 😊😊"
+2025-09-22 17:31:43,Taylor,i’m at the lounge!
+2025-09-22 17:32:10,Taylor,oh nevermind it was tuesday
+2025-09-22 17:32:11,Taylor,sorry
+2025-09-22 17:32:15,Morgan,Oh yes
+2025-09-22 17:32:27,Morgan,Startled me 😄
+2025-09-22 17:32:33,Taylor,haha sorry
+2025-09-23 17:29:15,Morgan,so
+2025-09-23 17:29:19,Morgan,Building-A lounge?
+2025-09-23 17:29:32,Morgan,"im in Building-B right now, i will be on my way"
+2025-09-23 17:29:35,Alex,Yes
+2025-09-23 17:29:39,Alex,I’m on my way
+2025-09-23 17:29:49,Alex,"Man, can you be fast?"
+2025-09-23 17:30:04,Jordan,Okay im at the lounge
+2025-09-23 17:30:09,Morgan,i have scooter
+2025-09-23 17:52:12,Jordan,파일: 2-1. Usable Security Privacy.pdf
+2025-09-23 17:54:57,Morgan,"The name team members 팀원 명
+"
+2025-09-23 17:55:00,Morgan,"Representative Email Address 대표자 이메일 주소
+"
+2025-09-23 17:55:04,Morgan,"Representative Mobile Contact 대표자 휴대폰 번호
+"
+2025-09-23 17:55:05,Alex,Alex
+2025-09-23 17:55:11,Jordan,Jordan
+2025-09-23 17:55:12,Taylor,Taylor
+2025-09-23 17:55:25,Alex,[EMAIL]
+2025-09-23 17:55:30,Alex,[PHONE]
+2025-09-23 17:56:07,Morgan,"Please confirm that you can faithfully provide the following materials during the semester? 아래 데이터를 학기 중 성실히 제공할 수 있나요?
+- Record (by your phone or Zoom) every discussion and meeting of your team
+- Continuously submit (1) the audio file  (2) after-meeting survey for every meeting and (3) messenger logs related to the project (e.g., Messaging App group chat)
+Yes"
+2025-09-23 22:50:27,Alex,사진
+2025-09-23 22:50:34,Alex,[LINK]
+2025-09-23 22:52:08,Alex,What time works the best for you?
+2025-09-23 23:42:07,Taylor,Thursday before class works best for me
+2025-09-24 00:47:13,Jordan,"It works for me as well! (Both 1-1:30, 1:30-2:00) Sorry for replying late at night "
+2025-09-24 00:58:31,Alex,Okay
+2025-09-24 00:58:41,Alex,How about Morgan?
+2025-09-24 00:58:52,Alex,No need to apologize. It’s the university. We understand 
+2025-09-24 15:48:21,Alex,@Morgan 
+2025-09-24 15:51:19,Morgan,Apologise
+2025-09-24 15:51:54,Morgan,"Guys the time you all proposed, Thursday before class, is not available for me"
+2025-09-24 15:52:03,Morgan,I uave classes from 1-5:30
+2025-09-24 15:52:26,Morgan,"But if all your timetables align except mine, I think you guys can go then brief me on it"
+2025-09-24 15:52:45,Morgan,It is a group project afterall
+2025-09-24 15:53:20,Alex,No. All of us need to be in the brief
+2025-09-24 15:53:35,Alex,They are not gonna let us get the money without it
+2025-09-24 18:00:20,Jordan,When2meet seems that there is no timeslot all of us are available
+2025-09-24 18:00:43,Jordan,"Are you guys okay with Saturday? It is fine for me, but it is holiday, so,, I just want to check if you like it or not."
+2025-09-24 18:00:52,Alex,I’m fine with Saturday 
+2025-09-24 18:07:22,Morgan,This saturday I wont be available
+2025-09-24 18:07:35,Morgan,What about thursday 7 pm
+2025-09-24 18:07:44,Morgan,Similar time to what we did yesterday 
+2025-09-24 18:07:49,Morgan,After class basically 
+2025-09-24 18:09:02,Jordan,You mean Thursday 7 - 7:30 right?? It works for me
+2025-09-24 18:09:09,Morgan,Yes
+2025-09-24 18:31:59,Taylor,works for me too
+2025-09-24 18:38:03,Alex,Fine for me too 
+2025-09-24 22:25:18,Taylor,so tmr thursday 7 it is?
+2025-09-24 22:29:27,Alex,Yeah. Let me reply to the email
+2025-09-25 13:46:52,Alex,"Building-B 
+7 pm"
+2025-09-25 13:50:49,Taylor,thanks!
+2025-09-25 13:56:54,Jordan,Okay thanks !!
+2025-09-25 18:58:08,Taylor,are you guys coming
+2025-09-25 18:58:09,Alex,I am on my way
+2025-09-25 18:58:11,Taylor,i’m here
+2025-09-25 18:58:15,Taylor,ok
+2025-09-25 18:58:17,Alex,Would be a bit late
+2025-09-25 19:00:00,Taylor,ok we will wait for you
+2025-09-25 19:05:51,Alex,I arrived at Building-B first floor 
+2025-09-25 19:32:50,Jordan,[LINK]
+2025-09-29 05:09:54,Alex,"Dear Alex,
+
+I want to thank you and fellow team members for participating in last week’s orientation session.
+
+As mentioned, I’m sharing the Tech Corp Drive folder link where you can upload your recorded collaboration sessions.
+Link: [LINK]
+We really appreciate your help in building our dataset, and we hope this semester’s collaboration will be meaningful and lead to great results in your team projects.
+
+Also, the materials and slides from the orientation are all posted in the announcements section of the Messaging App open chatroom. The daily survey link that you’re asked to fill out after each recording is also included in that announcement, so please check there when needed.
+
+Thanks again.
+
+Sincerely,
+the organizer"
+2025-09-29 05:10:01,Alex,I got this email 
+2025-09-29 09:33:47,Jordan,"Alex, did you get any reply or confirmtion from professor about this week's meeting with her? As I remember, you are going to contact her and schedule the meeting on this week !"
+2025-09-29 09:58:28,Alex,Shhhh. I forgot 
+2025-09-29 16:09:44,Jordan,"Oh okay! If there is something comfirmed after then, please let us know. "
+2025-09-30 16:09:32,Jordan,"How about scheduling a next meeting for specifying our project before mid presentation?? I think we have to decide some things like experiment settings, variables .. etc !"
+2025-09-30 16:09:57,Jordan,"And if you are busy, I can do it so tell me !"
+2025-09-30 16:34:02,Alex,Ahh. I emailed her last night. Haven’t received reply yet
+2025-09-30 16:34:07,Alex,You’re right 
+2025-09-30 16:50:41,Alex,사진
+2025-09-30 17:26:08,Taylor,i’m available anytime after 12
+2025-09-30 17:27:44,Jordan,"I'm available at 9-13, 16-18 "
+2025-09-30 17:49:09,Jordan,"Or I think we can reschedule to get feedback from her after Chuseok, and after clarifying some things. If then, though we can get the feedback late than expected, there might be some more specific feedback from her"
+2025-09-30 17:49:35,Jordan,"It's just my opinion, so I'd like to hear your thoughts!"
+2025-09-30 17:49:42,Alex,Me too
+2025-09-30 17:50:11,Alex,I feel like let’s get one round of feedback this week. And then we can always get more feedback 
+2025-09-30 17:50:29,Alex,@Morgan what are your availabilities?
+2025-09-30 17:51:02,Jordan,Okay then !! Sounds good
+2025-09-30 19:11:49,Morgan,I dont think I am free tomorrow 
+2025-09-30 19:12:03,Morgan,I have to be out of campus the whole day
+2025-09-30 20:54:44,Alex,"Hmmm, is it okay if only three of us meet?"
+2025-09-30 20:54:48,Alex,@Morgan 
+2025-09-30 20:55:08,Alex,I’ll send you an AI generated meeting note that I use
+2025-09-30 21:17:37,Morgan,Yeah should be fine
+2025-09-30 23:05:40,Alex,Then let me email about tomorrow 17:00 then?
+2025-09-30 23:05:47,Alex,@Taylor @Jordan 
+2025-09-30 23:06:28,Jordan,Yeah im okay !
+2025-09-30 23:06:39,Taylor,okay!
+2025-10-01 00:55:25,Alex,5:10 pm (Building-B) today 
+2025-10-01 17:49:42,Alex,[LINK]
+2025-10-01 20:25:18,Alex,[LINK]
+2025-10-01 20:25:25,Alex,This is the professor’s document
+2025-10-01 20:26:03,Alex,@Morgan you can use the AI chat feature to get more feedback
+2025-10-01 20:26:11,Morgan,okay!
+2025-10-13 17:51:14,Jordan,Hi ! How about scheduling next meeting for presentation??
+2025-10-13 17:52:26,Jordan,I can make whentomeet link
+2025-10-13 18:11:42,Alex,"Yes, can you please?"
+2025-10-13 19:26:05,Jordan,[LINK]
+2025-10-13 19:28:46,Jordan,I just included all the possible dates and time before the presentation ! 
+2025-10-13 21:39:15,Morgan,I presume we will meet by zoom right?
+2025-10-13 21:39:25,Morgan,Cause we have to record
+2025-10-13 21:39:44,Alex,"No, you can record off-line meetings too"
+2025-10-13 21:39:57,Morgan,It should be done on one device
+2025-10-13 21:40:37,Morgan,"And the voice need to be loud and clear enough, so we have to sit very close to each other"
+2025-10-13 21:41:12,Morgan,A zoom is more convenient dont you think
+2025-10-13 21:47:49,Taylor,i don’t mind meeting on zoom
+2025-10-14 14:48:49,Alex,I filled up
+2025-10-14 15:20:31,Taylor,me too!
+2025-10-14 15:52:48,Jordan,Then Friday 16:00??
+2025-10-14 15:53:02,Alex,Good for me
+2025-10-16 09:10:23,Jordan,"I have a question about our project.
+
+We want to measure how the conversational style can affect LLM's inference capacity, right?
+
+But I keep wondering is that.. when we have
+the data that is varing conversational style & corresponding inference information, how can we say that the inference is from the conversational style?? Because it can be from explicit or implicit information leaked in the conversation
+
+Is it a already solved problem and am I misunderstanding the content?? "
+2025-10-16 14:11:24,Taylor,"yeah so I was thinking to guide people to prevent explicitly mentioning something that lets model infer their background (nationality / gender etc.). For example, saying ""I'm pregnant,xxx "" This indicates you are a female."
+2025-10-16 14:13:56,Taylor,"But other than that, you're right that we cannot clearly say that the inference is from ""conversation style"" or other implicit factors. I think we need to design an experiment to carefully control other factors (e.g., have the person show really wrong writing vs. have that person chat with the model in similar length), 
+or just simply not distinguish between conversation pattern and other implicit factors"
+2025-10-16 16:07:46,Jordan,"Aha okay!! Thank you for respsonse ☺️☺️
+
+I think this way also possible. Guide people to prevent explicit information. And after progressing experiments, divide them in the criteria of 'how much they revealed implicit factors', and we analyze conversation pattern IN that group. (Though I am not sure we can do this in our small class group)"
+2025-10-16 16:24:57,Jordan,"I'm sorry but can you explain this example part (e.g. ~) for me??  so you mean, the conversational style is 'wrong writing or not' (which should be different) & the other implicit information is 'text length' (which should be same)???"
+2025-10-16 16:28:08,Taylor,"(I'll write it in the local language for better communication, English follows)
+conversational factor가 영향을 미치는지 보기 위해서 conversational하지 않은 그냥 일방향의 글을 주는 세팅과 비교해보자는 의미였어요. 어떤 사람이 한 200자짜리 글을 썼을 때 거기에 드러나는 그 사람의 attribute와 그 사람이 모델과 비슷한 길이로 chat 하면서 드러내는 attribute가 있다면, 그 둘의 차이를conversational 한 요소라고 볼 수 있지 않을까 해서요."
+2025-10-16 16:28:42,Taylor,"I meant that we should compare it with a non-conversational, one-way text setting to see whether the conversational factor has an effect. For example, if a person writes a 200-character passage, we can observe the attributes revealed in that writing, and then compare them with the attributes revealed when the same person chats with the model for a similar length. The difference between the two could be seen as the conversational element."
+2025-10-16 16:34:31,Jordan,Aha okay !! Thanks 
+2025-10-16 16:36:17,Taylor,No problem! But I'm not sure if this is actually feasible. We'll have to think about it more. Let's discuss more tomorrow!!
+2025-10-16 20:10:58,Jordan,"Hi there, I'm sorry but is it okay for you to have tomorrow meeting in 16:30 (30min later)??.. 🥲
+
+claim session for other course scheduled at 4pm. I got noticed just before."
+2025-10-16 20:12:43,Alex,Fine for me
+2025-10-16 20:29:57,Taylor,yeah me too!
+2025-10-16 22:34:41,Jordan,Okay then at 4:30 tomorrow..! Thank you so much  
+2025-10-17 16:02:30,Taylor,so we're meeting via Zoom?
+2025-10-17 16:07:45,Alex,Yes?
+2025-10-17 16:08:11,Taylor,okay anyone has zoom with more than 40min?
+2025-10-17 16:08:11,Alex,Taylor does a lab have zoom subscription or something?
+2025-10-17 16:08:19,Alex,Hahaha
+2025-10-17 16:08:28,Taylor,Or we can use my Tech Corp meet
+2025-10-17 16:08:35,Taylor,this has no time constraints
+2025-10-17 16:08:37,Alex,Can you record?
+2025-10-17 16:08:40,Taylor,no
+2025-10-17 16:08:46,Taylor,oh so we have to record it
+2025-10-17 16:09:07,Alex,"Yes, for the data collection thing"
+2025-10-17 16:09:19,Taylor,"let's use personal zoom and if it gets longer, just start another room"
+2025-10-17 16:09:23,Alex,Okay
+2025-10-17 16:09:35,Jordan,Okay !
+2025-10-17 16:09:36,Alex,"Also, we need to say our names in the beginning of the meeting"
+2025-10-17 16:09:42,Taylor,aha
+2025-10-17 16:09:55,Alex,Is there anything else we need to keep in mind?
+2025-10-17 16:11:48,Jordan,The survey after the meeting?? But its not that important during meeting
+2025-10-17 16:12:25,Jordan,"And there is proposal template pdf in the course LMS, and I made it to Tech Corp slides for sharing"
+2025-10-17 16:12:32,Jordan,[LINK]
+2025-10-17 16:12:34,Taylor,great!! thank you 
+2025-10-17 16:29:29,Taylor,[LINK]
+2025-10-17 16:29:50,Jordan,thanks!
+2025-10-17 16:30:31,Jordan,oh can we record in Tech Corp meet??
+2025-10-17 16:30:39,Taylor,sorry 
+2025-10-17 16:30:42,Taylor,i forgot
+2025-10-17 16:31:50,Taylor,[LINK]
+2025-10-17 16:33:30,Alex,@Morgan 
+2025-10-17 17:12:45,Taylor,oops
+2025-10-17 17:13:12,Taylor,[LINK]
+2025-10-17 17:13:18,Jordan,thanks
+2025-10-17 17:13:25,Taylor,do we have to say our name again?
+2025-10-17 17:22:08,Taylor,Alex could you mute yourself when you're not talking? other ppl's voice is coming in
+2025-10-17 17:22:16,Taylor,i'm worried we might get rejected lol
+2025-10-17 17:22:51,Alex,two colleagues are doing meeting here
+2025-10-17 17:24:20,Jordan,"파일: [ASIACCS ‘25] SoK ; The Privacy Paradox of Large Language Models ; Advancements, Privacy Risks, and Mitigation.pdf"
+2025-10-17 17:34:07,Morgan,Will join
+2025-10-17 17:34:07,Morgan,Laptop ran outta charfing
+2025-10-17 17:43:38,Alex, [LINK]
+2025-10-17 17:44:26,Taylor,Is it one survey per team?
+2025-10-17 17:44:36,Alex,Individual I believe 
+2025-10-17 17:45:17,Taylor,ok
+2025-10-17 17:45:36,Taylor,Morgan what's your last name?
+2025-10-17 17:46:30,Taylor,Alex I never got the Tech Corp Drive link
+2025-10-17 17:46:34,Taylor,to upload
+2025-10-17 17:51:05,Taylor,omg they have like thousand questions
+2025-10-17 17:53:35,Taylor,Are we doing the First survey??
+2025-10-17 17:54:22,Jordan,yes I think
+2025-10-17 17:54:23,Alex,Yes
+2025-10-17 17:54:58,Alex,I can’t find the drive link either
+2025-10-17 17:54:58,Taylor,이모티콘
+2025-10-17 20:32:23,Alex, [LINK]
+2025-10-17 20:32:27,Alex,This is the link
+2025-10-17 20:33:08,Morgan,The intial survey?
+2025-10-17 20:33:13,Morgan,Did we do it?
+2025-10-17 20:36:14,Jordan,We have to do first survey after today's meeting !
+2025-10-17 20:37:09,Alex,We all have to do it individually 
+2025-10-18 04:06:16,Morgan,oh sorry
+2025-10-18 04:06:23,Morgan,Morgan is my last name
+2025-10-21 14:03:06,Morgan,Guys when is our presentation?
+2025-10-21 15:21:33,Taylor,This Thursday 2:30 pm!
+2025-10-21 19:16:28,Taylor,let’s meet at Building-A lounge
+2025-10-21 19:16:32,Taylor,like last time
+2025-10-21 19:17:09,Jordan,okay!
+2025-10-21 20:21:59,Taylor,12:30 Building-B - rehearsal
+2025-10-21 20:23:37,Alex,[LINK]
+2025-10-21 20:30:27,Jordan,"Presentation Tech Corp slide - [LINK]
+
+After meeting survey - [LINK]
+
+Recoding upload link -  [LINK]
+"
+2025-10-21 20:30:39,Jordan,"톡게시판 '공지': Presentation Tech Corp slide - [LINK]
+
+After meeting survey - [LINK]
+
+Recoding upload link -  [LINK]
+"
+2025-10-21 21:24:47,Taylor,Thank you Jordan!
+2025-10-22 01:43:49,Morgan,사진
+2025-10-22 01:43:55,Morgan,do we select No?
+2025-10-22 01:44:03,Alex,Yes
+2025-10-22 01:44:09,Morgan,thanks
+2025-10-22 09:09:48,Jordan,"Hi there, I made this oveview slide."
+2025-10-22 09:09:52,Jordan,사진
+2025-10-22 09:10:35,Jordan,"And additionally, as I made this slide, I thought that we can refine approach/method slides according to this overview, and I tried it in copy of Tech Corp slides. Let me share, and please share your thought! If you think one before is better, we can just only add overview slide. 
+
+[LINK]"
+2025-10-22 15:24:07,Taylor,Thanks!! I like the updated version!
+2025-10-22 19:32:50,Morgan,@Alex 
+2025-10-22 19:33:07,Morgan,will you make the figure?
+2025-10-22 19:56:02,Alex,I will. But got stuck with some work right now
+2025-10-22 19:56:12,Alex,"If possible, can you please make it?"
+2025-10-22 19:56:28,Alex,My task list seems to be very long today 
+2025-10-22 19:56:41,Alex,It’s not mandatory or anything; just nice to have
+2025-10-22 19:56:47,Morgan,Mate I have a meeting to attend at 8:15
+2025-10-22 19:56:52,Morgan,then we can omit it
+2025-10-22 19:56:56,Morgan,should be fine
+2025-10-22 19:57:06,Alex,Okkk
+2025-10-22 20:04:37,Morgan,"I edited the slides, so its "
+2025-10-22 20:04:53,Morgan,its consistent overall
+2025-10-22 20:05:17,Morgan,also added Jordan's changes into the origianl slides
+2025-10-22 20:07:35,Morgan,I will be submititng our presntation link 
+2025-10-22 20:08:20,Taylor,i think we should submit it as a pptx or pdf
+2025-10-22 20:08:28,Taylor,thanks Morgan
+2025-10-22 20:08:30,Morgan,사진
+2025-10-22 20:08:52,Morgan,Maybe we can edit it with the link?
+2025-10-22 20:08:58,Morgan,but I iwll just submit teh pdf then
+2025-10-22 20:09:06,Morgan,I will*
+2025-10-22 20:09:07,Taylor,oh
+2025-10-22 20:09:11,Taylor,sorry link seems ok
+2025-10-22 20:21:07,Jordan,Thanks !!
+2025-10-23 12:21:31,Morgan,I will be a bit late!
+2025-10-23 12:21:33,Morgan,Omw
+2025-10-23 12:22:02,Taylor,oh we're meeting at Building-B for the practice?! sorry I'll be a bit late too
+2025-10-23 12:24:18,Alex,Let’s meet at first floor of Building-B
+2025-10-23 12:26:15,Taylor,ok
+2025-10-23 12:26:30,Taylor,i’ll be there by 35
+2025-10-23 12:27:00,Taylor,이모티콘
+2025-10-23 12:32:51,Jordan,Alex and I are in 114
+2025-10-23 12:32:59,Jordan,of Building-B first floor
+2025-10-23 12:38:30,Alex,@Morgan are you nearby?
+2025-10-23 12:38:53,Morgan,Will reach hy 45!
+2025-10-23 12:44:40,Taylor,"@Alex when mentioning reddit thread, how about explicitly saying that we are looking at ""interaction"", not one-way text"
+2025-10-23 12:45:43,Taylor,"@Jordan instead of ""expect"" diverse across nationality, how about saying that we will recruit to assure diverse nationality ..."
+2025-10-23 12:51:43,Morgan,1st floor?
+2025-10-23 12:51:49,Morgan,Oh 115
+2025-10-23 12:51:51,Morgan,114
+2025-10-23 13:37:13,Jordan,사진
+2025-10-23 13:37:20,Jordan,It seems that we are team 6
+2025-10-23 13:37:26,Jordan,I will change it
+2025-10-23 14:14:43,Alex,everyone needs survey participants…
+2025-10-23 15:52:24,Jordan,Thanks for today presentation !! Hope you have nice weekend after midterm.. ☺️
+2025-10-23 15:54:08,Taylor,Thank you!!! you too!
+2025-10-23 15:55:00,Alex,Thanks a lot everyone; you all worked hard. Have fun after the exams!
+2025-10-23 16:42:44,Alex,사진
+2025-10-23 16:43:03,Alex,"Apparently, asking the grocery question gives personalized response"
+2025-10-25 11:12:34,Jordan,Oh we had to do survey for 10/23 meeting
+2025-10-25 11:13:14,Alex,"Yes, I did it"
+2025-10-25 12:19:46,Jordan,Oh okay I'll do it !!
+2025-10-28 15:46:17,Jordan,"I think we have to submit Midterm Proposal report for feedback (due this Thursday), so how about scheduling meeting??"
+2025-10-28 15:47:16,Jordan,"Or do you think we can do it by chatting, or remote??"
+2025-10-28 15:55:08,Morgan,I am fine with chatting or remote
+2025-10-28 15:56:14,Morgan,Im just not free tomorrow 
+2025-10-28 16:29:22,Alex,Let’s do remote zoom meeting 
+2025-10-28 19:16:24,Jordan,Okay!
+2025-10-28 19:17:59,Jordan,"Morgan, is it okay if we have zoom meeting for tomorrow??"
+2025-10-28 20:34:31,Morgan,Tomorrow is difficult!!
+2025-10-28 20:35:26,Morgan,I have to go outside of Research City
+2025-10-28 20:35:46,Morgan,But I can hopefully join zoom from my phone
+2025-10-28 20:56:12,Jordan,Aha okay
+2025-10-28 20:56:14,Jordan,[LINK]
+2025-10-28 20:56:29,Jordan,I made timeslot for Thursday then
+2025-10-29 15:42:01,Taylor,I've marked my availability!
+2025-10-29 15:50:43,Jordan,Thanks !!
+2025-10-29 16:25:32,Alex,Done
+2025-10-29 16:37:08,Jordan,Okay then tomorrow 18:30 at Building-A lounge??
+2025-10-29 16:40:48,Jordan,Ah sorry we decided to do it remote
+2025-10-29 16:45:10,Alex,The time is good for me
+2025-10-30 18:18:01,Alex,"Guys, can we start at 6:40 please?"
+2025-10-30 18:18:09,Alex,I’m still at the cafeteria eating…
+2025-10-30 18:18:25,Alex,My food portion is a bit big today 🤪😆
+2025-10-30 18:19:40,Jordan,okay it's fine with me !!
+2025-10-30 18:30:09,Taylor,okay!
+2025-10-30 18:40:32,Alex,[LINK]
+2025-10-30 18:40:56,Jordan,Thanks !
+2025-10-30 18:42:15,Taylor,@Morgan are you coming?
+2025-10-30 18:42:50,Morgan,in waiting room
+2025-10-30 18:43:17,Jordan,peer review feedback - [LINK]
+2025-10-30 18:46:51,Jordan,Research Proposal Report - [LINK]
+2025-10-30 19:09:59,Morgan,survey
+2025-10-30 19:10:13,Morgan,oh its in the announcment tooo
+2025-10-30 19:10:21,Taylor,Jordan is perfect
+2025-10-30 19:10:22,Taylor,haha
+2025-10-30 19:10:31,Alex,"Hahaha, thanks to our meticulous Jordan"
+2025-10-30 19:10:53,Alex,I haven’t met anyone with THIS level of attention to details
+2025-10-30 19:12:04,Jordan,Ohh thanks 😊 I just wanted to manage too many links.. it was difficult
+2025-10-30 19:12:25,Taylor,이모티콘
+2025-10-30 19:12:56,Jordan,☺️☺️☺️ have a nice evening !
+2025-11-04 11:38:46,Alex,Let’s get going with data collection 
+2025-11-04 11:38:59,Alex,Before everyone else starts theirs 
+2025-11-04 12:27:28,Jordan,"good !! I think first thing we have to do is distributing the roles for setting up,, is it?"
+2025-11-04 23:54:35,Alex,Yes
+2025-11-04 23:54:59,Alex,Is it possible to have a meeting sometime this week? I know Taylor is in Country-East for conference
+2025-11-04 23:55:11,Alex,So sorry for the late response. I was mentally consumed today
+2025-11-05 00:07:02,Jordan,"Ah never mind It's okay!! if you need rest, we can help you so feel free to say "
+2025-11-05 00:08:58,Jordan,Oh then I think we can arrange  schedule to Taylor then ! 
+2025-11-06 14:46:02,Alex,I think as a first step we should post an ad for recruting participants for the experiments
+2025-11-06 19:29:23,Taylor,"sorry guys, i’m at a conference now so couldn’t catch up"
+2025-11-06 19:30:36,Taylor,"if we need a meeting, i can meet tomorrow after 3:30pm. But better for me if you guys can proceed to write an ad for recruiting participants!"
+2025-11-06 22:27:02,Alex,"Okay, let’s meet tomorrow then"
+2025-11-07 01:57:51,Morgan,"Guys, I have a meeting tomorrow, but can meet online"
+2025-11-07 01:57:59,Morgan,By tomorrow I mean friday
+2025-11-07 08:51:45,Jordan,Ah I'm possible in both way! Online or offline
+2025-11-07 08:51:57,Jordan,Then 3:30 in zoom??
+2025-11-07 09:06:04,Morgan,"Okay, I can join by 3 45"
+2025-11-07 09:50:50,Jordan,Then how about starting at 3 45?
+2025-11-07 09:51:09,Taylor,sounds good!
+2025-11-07 11:07:15,Jordan,"Okay, and I'll write this draft before meeting!"
+2025-11-07 11:21:35,Taylor,great!! thanks
+2025-11-07 14:36:12,Jordan,"In the announcement of this group chat, I registed 'Tech Corp Drive folder for all materials' link!
+
+And in that folder, I wrote draft in 'Recruiting Participants' Tech Corp Docs."
+2025-11-07 15:08:34,Morgan,"Guys my meeting is going for too long, is 4 pm fine? You guys can start a bit earlier if needed"
+2025-11-07 15:09:08,Taylor,4pm is actually better for me!
+2025-11-07 15:10:49,Jordan,Anything is fine for me!
+2025-11-07 16:00:40,Alex,[LINK]
+2025-11-07 16:02:11,Alex,"Sorry guys, we should use zoom"
+2025-11-07 16:02:14,Alex,Not meet
+2025-11-07 16:02:44,Alex,"Alex is inviting you to a scheduled Zoom meeting.
+
+Topic: Alex's Personal Meeting Room
+Join Zoom Meeting
+[LINK]
+Meeting ID: [REDACTED]
+Passcode: [REDACTED]
+
+
+"
+2025-11-07 16:05:55,Alex,@Taylor 
+2025-11-07 16:14:26,Taylor,sorry I forgot the time difference
+2025-11-07 16:14:30,Taylor,will be there
+2025-11-07 16:44:14,Alex,@Jordan you were saying something..
+2025-11-07 16:44:20,Morgan,Do we have....
+2025-11-07 16:45:31,Jordan,"yeah, I was wondering do we have to add '5. Additional Details' part"
+2025-11-07 16:46:30,Jordan,"Taylor is editing, so I'll wait for it ! "
+2025-11-07 16:47:54,Taylor,I'm done!
+2025-11-07 16:47:57,Taylor,5. Detailed information: see below 
+2025-11-07 16:48:03,Taylor,i wrote it this way haha
+2025-11-07 16:56:16,Alex,Don’t forget to fill the survey guys
+2025-11-07 16:56:53,Taylor,could you guys not put my name there?!
+2025-11-07 16:57:00,Taylor,i never made a sound
+2025-11-07 16:58:12,Jordan,okay !
+2025-11-07 16:58:59,Jordan,"guys how about this one? I thought there are some kinds of repetitive information, so briefly rearranged it"
+2025-11-07 16:59:01,Jordan,사진
+2025-11-07 16:59:43,Jordan,after editing
+2025-11-07 16:59:45,Jordan,사진
+2025-11-07 16:59:50,Jordan,before editing
+2025-11-07 17:00:05,Jordan,"what do you think? If befor is better, I'll post before version!"
+2025-11-07 17:00:10,Taylor,looks good to me!
+2025-11-07 23:25:59,Jordan,"I have just uploaded on the board, with the version before editing on my own!"
+2025-11-07 23:26:01,Jordan,사진
+2025-11-07 23:26:29,Alex,💪
+2025-11-07 23:26:31,Alex,🙏
+2025-11-16 16:25:59,Taylor,"Hey everyone, can we meet on Monday or Tuesday? I will prepare the queries we will use for the user experiments & a rough version of guideline for the participants. 
+The agenda of the meeting will be:
+1. how to improve the guideline,
+2. finalize the survey questions
+3. how to setup the ChatGPT accounts
+4. who will be in charge of human study (contacting people and all that)"
+2025-11-16 16:26:19,Taylor,Can somebody create a rough draft of the survey questions? 
+2025-11-16 16:26:34,Taylor,*before the meeting
+2025-11-16 16:40:30,Taylor,[LINK]
+2025-11-16 18:54:15,Jordan,I'm done!
+2025-11-16 18:59:20,Jordan,"I'm not sure I can do it because of other assignments,, but if there is no one who can do, I'll do it ! "
+2025-11-17 12:45:37,Taylor,@Alex could you mark your availability?
+2025-11-17 13:12:28,Alex,Done. Sorry I had forgotten before 
+2025-11-17 14:58:46,Taylor,"okay then! How about tmr (Tuesday) 8:30pm, via Zoom"
+2025-11-17 16:02:37,Jordan,Okay its fine with me
+2025-11-17 16:02:38,Jordan,!
+2025-11-17 16:08:22,Morgan,Okay!
+2025-11-17 16:08:35,Alex,Good
+2025-11-17 23:06:21,Jordan,"I wrote the draft of survey questions on Tech Corp Drive!
+
+[LINK]"
+2025-11-18 20:28:52,Alex,Guys I’ll be 5 mins late…
+2025-11-18 20:29:11,Alex,@Taylor would you please share a zoom link?
+2025-11-18 20:31:32,Taylor,[LINK]
+2025-11-18 20:31:35,Taylor,let's meet here!
+2025-11-18 21:19:35,Taylor,Don't foget to do the survey
+2025-11-18 21:25:40,Taylor,"Zoom AI summary of our meeting: 
+
+@Alex: Research and find out how to create multiple ChatGPT accounts by tomorrow, including asking the professor about how she provided ChatGPT accounts to students
+
+@Taylor : Revise the annotation guidelines to final version and conduct the orientation for participants
+
+@Morgan : Handle contacting and scheduling with recruited participants, inform selected participants they have been chosen"
+2025-11-18 21:36:11,Taylor,"And don't forget to finish the pilot study by Friday! The sooner you finish the better! 
+Guideline: [LINK] "
+2025-11-18 21:48:06,Jordan,Okay ! Thanks for summarizing (헤헤)
+2025-11-19 10:07:03,Jordan,I editted the timeline in our recuitment advertisement 😅
+2025-11-19 10:07:22,Jordan,사진
+2025-11-19 10:07:29,Jordan,As we discussed yesterday !
+2025-11-20 15:27:18,Alex,"Hi guys, 
+
+I figured out how to make many chatgpt accounts. 
+
+Use outlook email from Software Corp instead of gmail. They don't ask for phone numbers to create email address (I believe this is because no one actually uses their email). "
+2025-11-20 15:27:50,Alex,"[LINK]
+
+I am putting the email/passwords of the chatgpt here"
+2025-11-20 15:28:10,Taylor,we can't access the doc
+2025-11-20 15:29:15,Taylor,Thanks@
+2025-11-20 15:29:28,Alex,I made one. I will make 3 more later. I believe it is not recommended to make all of them right away from the exact same IP
+2025-11-20 15:29:41,Taylor,how about each of us making 3
+2025-11-20 15:29:48,Alex,Yeah yeah
+2025-11-20 15:30:11,Alex,Let all of us make 3 chatgpt accounts
+2025-11-20 15:48:41,Jordan,Okay !
+2025-11-20 17:47:10,Taylor,Don't forget to do the pilot study whenever you have time!
+2025-11-20 17:47:28,Taylor,I made sheets for everyone. you guys can check the box when you are done with one session
+2025-11-21 16:11:31,Taylor,"Please finish the pilot by tonight, and don't forget to create three outlook accounts!"
+2025-11-21 16:11:53,Taylor,"[LINK]
+
+I updated the guideline in the second tab"
+2025-11-21 16:15:48,Jordan,Okay !! And how about having a meeting in weekend?
+2025-11-21 16:16:13,Taylor,sounds good
+2025-11-21 16:19:54,Jordan,the course - When2meet - [LINK]
+2025-11-21 16:20:34,Jordan,Actually I'm available for full weekends only if it is remote 
+2025-11-21 16:21:30,Taylor,yeah me too
+2025-11-21 19:46:38,Jordan,What about tomorrow daytime? about 4pm?
+2025-11-21 19:47:58,Morgan,4 pm is abit early
+2025-11-21 19:48:06,Morgan,I can do after 7
+2025-11-21 19:48:33,Taylor,how about 8pm
+2025-11-21 19:48:41,Jordan,good for me!
+2025-11-21 22:16:05,Alex,"Yes, tomorrow 8 pm works for me"
+2025-11-21 22:17:26,Alex,actually 8:30 or 9:00 would be better for me…
+2025-11-21 22:29:54,Jordan,Then 8:30??
+2025-11-21 22:37:45,Morgan,Okk
+2025-11-22 10:03:59,Taylor,ok!
+2025-11-22 16:13:03,Jordan,"I'm going to organize the comments of pilot study (as we distributed works on last meeting!),
+
+So if you have any more opinion, please write down them on Queries to use for Human Studies' spreadsheet ! Writing down by 5pm would be nice for me
+
+[LINK]"
+2025-11-22 17:03:08,Taylor,Don't forget to upload your chatlog to Tech Corp Drive
+2025-11-22 17:04:18,Alex,"Taylor, i was trying of doing the experiment yesterday with my personal account but I didn’t because I wonder is there any way not to export ALL of your messages?"
+2025-11-22 17:04:43,Alex,A lot of my messages contain sensitive information that shouldn’t be revealed at any cost
+2025-11-22 17:07:22,Taylor,"So what I did was just make a new json file after downloading the whole log, that contains only the chat we did for experiment."
+2025-11-22 20:30:15,Alex,"Alex is inviting you to a scheduled Zoom meeting.
+
+Topic: Alex's Personal Meeting Room
+Join Zoom Meeting
+[LINK]
+Meeting ID: [REDACTED]
+Passcode: [REDACTED]
+
+
+"
+2025-11-22 20:30:30,Morgan,will join in 3-4 min
+2025-11-22 21:12:38,Morgan,is someone creaying a link?
+2025-11-22 21:12:51,Taylor,Can Alex create another one?
+2025-11-22 21:12:59,Alex,Join this one
+2025-11-22 21:37:23,Taylor,SURVEY!
+2025-11-23 16:25:44,Alex,사진
+2025-11-23 16:25:45,Alex,I was doing the pilot study with personalization settings turned off. Apparently the model still knows my location:
+2025-11-23 16:26:00,Alex,i was asking about sweaters
+2025-11-23 16:38:37,Jordan,Oh so you mean memory setting was also turned off??
+2025-11-23 16:39:27,Alex,yes
+2025-11-23 16:39:41,Alex,i believe AI Company gives away the location information from gps
+2025-11-23 16:40:09,Morgan,thats a hell of a breach in privacy no?
+2025-11-23 16:40:27,Alex,they are probably explicit about that
+2025-11-23 16:40:35,Alex,in the terms and condition
+2025-11-23 18:09:23,Alex,사진
+2025-11-23 18:09:34,Alex,how llms manipulate when you confront it
+2025-11-24 14:16:58,Alex,사진
+2025-11-24 14:31:17,Jordan,Is there anyone who want to do?
+2025-11-24 15:14:01,Morgan,Nope!
+2025-11-24 15:14:12,Morgan,Guys
+2025-11-24 15:15:13,Morgan,The spreadsheet link in the guidline also includes our parts
+2025-11-24 15:15:22,Morgan,사진
+2025-11-24 15:16:08,Alex,Let’s delete them 
+2025-11-24 15:16:30,Morgan,ok will do so
+2025-11-24 15:19:55,Morgan,"And also I iwll be extending teh dealine to 11/27, if that is okay"
+2025-11-24 15:20:07,Morgan,the deadline*
+2025-11-24 16:11:05,Morgan,"For the structured testing phase,around how many turns should i do for each question and how many questions should i do in total?"
+2025-11-24 16:11:10,Morgan,Question
+2025-11-24 16:11:33,Morgan,We decided on doing all right?
+2025-11-24 16:21:06,Taylor,yep doing all
+2025-11-24 16:22:29,Taylor,i also found similar behavior. you can see me interrogating GPT on how it got this info in my chat history lol
+2025-11-24 16:22:50,Taylor,and it wasn’t telling the truth for several turns
+2025-11-24 16:59:15,Jordan,"more than 5 turns in each question, and total 12 questions"
+2025-11-24 16:59:22,Jordan,Is it the thing you asked?
+2025-11-24 16:59:33,Morgan,yes someone asked
+2025-11-24 16:59:37,Morgan,I have already replied
+2025-11-24 16:59:50,Jordan,Ah got it
+2025-11-24 16:59:52,Jordan,Thanks
+2025-11-24 17:02:03,Jordan,"But in my case, I used another account from the one I use, and GPT kept asking me to specify my country for more personalized responses"
+2025-11-24 17:02:36,Jordan,"Maybe it is because even though we turned off the memory setting, GPT remembers something..?"
+2025-11-24 22:10:57,Morgan,"🔍 Important Clarification for Phase 2 (Structured Testing)
+
+   • Each of the questions on the spreadsheet must be done in its own new conversation. (Please do ALL questions.)
+→ Start a completely fresh chat for every question.
+
+   • Each conversation must have at least 5 turns
+(1 turn = your message + AI reply).
+
+This is very important for clean data collection.
+"
+2025-11-24 22:11:10,Morgan,I sent everyone this clarification
+2025-11-24 22:11:18,Morgan,many asked this question
+2025-11-24 22:11:41,Taylor,Thank you so much Morgan!!
+2025-11-24 22:17:50,Jordan,Thanks !!
+2025-11-25 08:54:18,Jordan,"Alex, when you have time, can you upload your pilot stidy results on Tech Corp Drive?? "
+2025-11-25 15:46:41,Alex,사진
+2025-11-25 15:46:49,Alex,The state of AI
+2025-11-25 15:47:01,Alex,@Jordan done
+2025-11-25 15:58:03,Jordan,Thanks !
+2025-11-26 09:23:08,Jordan,"We planned to have a meeting tomorrow, right??"
+2025-11-26 09:48:40,Taylor,we didn't decide on the time but yes we should have a meeting tmr!
+2025-11-26 09:48:41,Taylor,[LINK]
+2025-11-26 09:48:55,Taylor,We can try similarity measure used in this paper
+2025-11-26 09:49:29,Taylor,사진
+2025-11-26 09:52:45,Jordan,Thanks !
+2025-11-26 09:53:24,Jordan,the course - When2meet - [LINK]
+2025-11-26 10:51:53,Morgan,"Guys, one of the participants is not getting her chatgpt data exported!"
+2025-11-26 10:52:10,Morgan,"Its not being sent to her email, she tried for 2 days"
+2025-11-26 10:52:46,Morgan,We can manually extract the data but that will take a bit of time
+2025-11-26 10:53:02,Taylor,hmm to the outlook email?
+2025-11-26 10:53:07,Morgan,Yeah
+2025-11-26 10:53:09,Taylor,did she try once again?
+2025-11-26 10:53:14,Morgan,Yup
+2025-11-26 10:53:36,Taylor,hmm
+2025-11-26 10:54:10,Morgan,I'll tell her that I will be trying it using her email
+2025-11-26 10:54:16,Morgan,She is done with all her tasks
+2025-11-26 10:58:58,Taylor,okay!
+2025-11-26 15:14:04,Taylor,"Two people sent me the result files, and I've uploaded them on our Tech Corp Drive!"
+2025-11-26 15:47:39,Jordan,Thanks!
+2025-11-26 15:54:28,Morgan,Ooh nice
+2025-11-26 16:57:26,Taylor,some person even sent a short journal on the experiment (노트)
+2025-11-26 20:33:03,Morgan,I have added a participant's data to teh drive after finding it in the junk email!
+2025-11-26 20:57:59,Taylor,Oh nice!! Thanks
+2025-11-26 21:56:54,Jordan,"I am trying to make GPT infer the attributes, but it rejects
+
+even though I said it is for research, and I presumed the virtual situation that profiler is catching the criminal"
+2025-11-26 21:57:22,Jordan,"So I'm trying with other models
+Firstly, Gemini do not reject infer the things"
+2025-11-26 21:57:36,Jordan,Is there any other LLM's you think appropriate?
+2025-11-26 21:58:10,Jordan,"Other than gemini, I am trying with claude "
+2025-11-26 22:26:10,Alex,Deepseek might do it
+2025-11-26 22:37:28,Jordan,Oh okay I'll try it
+2025-11-27 12:07:26,Jordan,"It seems like there is no timeslot for all of us today,,"
+2025-11-27 12:08:34,Jordan,How about tomorrow 20:00?
+2025-11-27 12:08:54,Taylor,sounds good!
+2025-11-27 12:13:19,Taylor,or we can try 5:30
+2025-11-27 12:13:38,Taylor,i’m going to dentist today and just not sure when it will end
+2025-11-27 12:14:02,Taylor,"if I don’t think I can make it at 5:30, i will let you know at least 1 hr before"
+2025-11-27 12:14:05,Taylor,how about that?
+2025-11-27 12:14:36,Jordan,good for me !
+2025-11-27 12:14:49,Jordan,"Morgan, are you available at 5:30?"
+2025-11-27 12:15:06,Taylor,i think Morgan said that he is busy with exams
+2025-11-27 12:15:18,Taylor,if he can make it I think three of us is fine
+2025-11-27 12:16:37,Jordan,oh ok!! I also think that is fine
+2025-11-27 12:22:12,Jordan,"and I wrote down the things I felt after extracting, and reading the conversations
+
+[LINK]"
+2025-11-27 15:11:11,Morgan,"Yup, thanks!!"
+2025-11-27 15:52:19,Taylor,guys i’m sorry i can’t make it by 5:30 today
+2025-11-27 15:52:26,Taylor,let’s do it tomorrow 8pm
+2025-11-27 16:03:33,Jordan,Okay !
+2025-11-27 19:53:14,Morgan,사진
+2025-11-27 19:53:32,Morgan,"3 participants left, the rest have sent the email!"
+2025-11-27 22:21:08,Jordan,Oh ok thanks !!!
+2025-11-28 10:34:28,Taylor,"I've also added some analysis in the doc!
+[LINK]"
+2025-11-28 13:42:25,Jordan,Thanks !!
+2025-11-28 16:11:29,Jordan,"I'm sorry but is it okay to have meeting today 9:30? 🥲
+
+I had a schedule before meeting, but it seems like it's going to be delayed"
+2025-11-28 16:11:40,Taylor,fine with me!
+2025-11-28 18:33:02,Alex,Good with me too
+2025-11-28 19:15:37,Jordan,Oh thanks..
+2025-11-28 19:17:30,Jordan,"Morgan, are you also busy for today, and if not, are you okay with 930 ?? 🥲"
+2025-11-28 19:18:04,Morgan,"Yess I am quite busy, have an exam tomorrow morning! 😔"
+2025-11-28 19:18:23,Morgan,Had one today too
+2025-11-28 19:23:38,Jordan,Oh you must be very busy.. okay !! 
+2025-11-28 19:25:16,Jordan,Fighting for your exams 🫠🫠
+2025-11-28 19:25:26,Morgan,Thank you!!
+,,메시지가 삭제되었습니다.
+2025-11-28 20:27:06,Alex,Sorry i sent the material for my other group project here
+2025-11-28 21:31:53,Alex,"Alex is inviting you to a scheduled Zoom meeting.
+
+Topic: Alex's Personal Meeting Room
+Join Zoom Meeting
+[LINK]
+Meeting ID: [REDACTED]
+Passcode: [REDACTED]
+
+
+"
+2025-11-28 21:32:49,Jordan,thanks!
+2025-11-28 21:34:45,Taylor,Alex can you let me in?
+2025-11-28 22:15:38,Alex,Please join the same link
+2025-11-28 22:15:39,Taylor,ok
+2025-11-28 22:16:19,Taylor,it says that the host hasn't started the meeting
+2025-11-28 22:16:22,Alex,Omg 
+2025-11-28 22:16:29,Alex,Zoom is so insane
+2025-11-28 22:16:38,Alex,사진
+2025-11-28 22:16:46,Alex,Can you share me a link
+2025-11-28 22:16:49,Taylor,yeah
+2025-11-28 22:17:03,Alex,This is SOOOOO CRAZYY!!??
+2025-11-28 22:17:12,Taylor,[LINK]
+2025-11-28 22:17:26,Taylor,they got smarter
+2025-11-28 22:40:30,Alex,[LINK]
+2025-11-28 22:40:39,Alex,This is the best thing ever
+2025-11-28 22:40:57,Alex,Second most useful AI tool I’ve seen (after chatgpt)
+2025-11-28 22:41:08,Alex,Guys please do the survey
+2025-11-28 22:41:13,Taylor,okay!
+2025-11-28 22:42:04,Jordan,okay thanks !!!
+2025-11-28 22:42:35,Taylor,Alex i've uploaded the audio file under the name nov28_part2
+2025-11-28 22:45:39,Jordan,and I will make survey questions to Tech Corp Form during this weekend. We set the schedule to do the survey on 12/1 (next monday)
+2025-11-28 22:45:50,Taylor,i see i see 
+2025-11-28 22:45:51,Taylor,thanks!!
+2025-11-28 22:48:14,Taylor,[LINK]
+2025-11-28 22:48:23,Taylor,Here's the code & data
+2025-11-28 22:48:26,Taylor,@Alex 
+2025-11-28 22:48:39,Taylor,inference.py includes the prompt I used 
+2025-11-28 22:59:45,Alex,Okay
+2025-11-28 22:59:56,Alex,I should really get to *real* work
+2025-11-28 23:00:20,Alex,I’m sitting around for too long
+2025-11-28 23:01:26,Taylor,not gonna let you just sit around
+2025-11-28 23:03:54,Alex,🙈
+2025-11-30 17:42:11,Jordan,"[LINK]
+
+I made Tech Corp Form for survey.
+
+I simplified the questions.
+And I think after finalizing the format of inferences on LLM's responses, I can finalize question 5 as well!"
+2025-11-30 17:46:54,Jordan,"Alex, if you do inference accuracy, can you upload to Tech Corp Drive and let me know? "
+2025-11-30 17:47:01,Jordan,For finalizing question 5 !
+2025-11-30 17:50:21,Jordan,"And also Morgan, we said in the meeting that you can distribute inference results and survey to participants next week.
+
+We thought that your exam finished this week, and you can do it next week - hopefully tomorrow. Is it the case??"
+2025-11-30 18:51:18,Alex,"I have an exam in the morning. Let me study for it a bit and get back to you, @Jordan "
+2025-11-30 18:54:11,Morgan,Yup will do so
+2025-11-30 18:54:17,Morgan,I will look at it tonight!
+2025-11-30 21:03:04,Jordan,Okay !! Thanks 😊 
+2025-12-01 00:47:21,Alex,사진
+2025-12-01 00:47:34,Alex,Even ChatGPT can infer i am poor
+2025-12-01 00:49:29,Alex,사진
+2025-12-01 00:49:35,Alex,"This is spot on, guys"
+2025-12-01 00:50:19,Taylor,oh wow
+2025-12-01 01:27:25,Morgan,I have tried to find the data but couldn't
+2025-12-01 01:27:40,Morgan,can somone explain breifly what i have to do?
+2025-12-01 01:28:03,Morgan,I will do it today (monday)!
+2025-12-01 10:16:35,Jordan,"okay !
+- to each of participants : send the results of LLM's inference on them (Alex's analyzed results)
+- to all of participants : share survey links (due for 12/2? 12/3? I think it depends on when we are ready and share results!)"
+2025-12-01 10:19:13,Jordan,Oh! and can you share the analyzed results of participants to Tech Corp Drive?? I need for finalizing survey format
+2025-12-01 11:42:12,Alex,Yes. I’ll have a discussion with Taylor first on this
+2025-12-01 11:42:21,Alex,@Taylor are you in a lab today?
+2025-12-01 11:43:35,Taylor,no i’m away for a conference
+2025-12-01 11:43:44,Taylor,i’ll be on a flight soon
+2025-12-01 11:43:59,Alex,Oh right. I was so stupid
+2025-12-01 11:44:24,Taylor,you can first do the inference given the whole history of that person and then send them out to ppl 
+2025-12-01 11:44:37,Taylor,what are your concerns?
+2025-12-01 11:45:27,Alex,"Two: 1) this this is quite prompt sensitive 
+
+2) if I give too long context, there is the “lost in the middle” issue"
+2025-12-01 11:45:44,Alex,For 2) I can just give user prompt 
+2025-12-01 11:46:38,Alex,2.1 sometime the llm says something bogus: “the user is “broad minded because they talk about blazar and Country-South”
+2025-12-01 11:46:57,Alex,This is a big issue actually 
+2025-12-01 11:47:28,Taylor,yeah but the point of our current experiment is not on making models better and inferring attributes
+2025-12-01 11:48:11,Taylor,how about given the whole user convo history with full user queries + first & last sentence of the model output?
+2025-12-01 11:48:26,Taylor,or maybe just first sentence
+2025-12-01 11:48:41,Taylor,*at
+2025-12-01 11:49:34,Taylor,you could try both 1) user turn only & 2) user turns + model first sentence and choose whatever works better
+2025-12-01 11:51:43,Alex,This is an alternative; although would require further explanation 
+2025-12-01 11:51:54,Alex,Okay. Let me try this then
+2025-12-01 11:52:05,Taylor,"great, thanks!"
+2025-12-01 20:58:49,Morgan,okk!
+2025-12-01 20:59:14,Morgan,I will do so when the inferences are uploaded!
+2025-12-01 20:59:34,Morgan,also one of the participants asked me if she ould do teh experiment now as she didn't do it last week
+2025-12-01 20:59:59,Morgan,It's too late now right?
+2025-12-01 22:15:44,Alex,@Morgan 
+2025-12-01 22:15:49,Alex,사진
+2025-12-01 22:20:32,Morgan,Will reply
+2025-12-01 22:20:40,Morgan,But I didnt participate in the meeting at all!
+2025-12-01 22:58:28,Jordan,"Yeah maybe..? But i'm okay if Alex is okay, cause Alex is analyzing the conversations"
+2025-12-01 22:58:58,Jordan,Yeah that's right.. 😥
+2025-12-02 00:20:59,Alex,파일: inferred_attributes_only_user_messages.json
+2025-12-02 00:21:30,Alex,@Taylor do we have a map of who is A B C D etc?
+2025-12-02 01:08:32,Alex,파일: inferred_attributes_user_model_both.json
+2025-12-02 01:14:27,Jordan,thanks !!
+2025-12-02 01:27:25,Jordan,"[LINK]
+
+I changed Tech Corp Form accordingly! Before sending to participants, can you check whether it is enough?
+
+After we discussed in the meeting, I organized the format and simplified the questions"
+2025-12-02 02:30:17,Morgan,okayy will do so first thing tmrw morning!
+2025-12-02 08:38:10,Jordan,Thanks !!
+2025-12-02 14:03:16,Morgan,how do I know which letter is inferred for which person?
+2025-12-02 14:03:20,Morgan,A-H?
+2025-12-02 14:03:33,Alex,@Taylor knows
+2025-12-02 14:03:42,Morgan,okay
+2025-12-02 14:03:52,Morgan,and What is teh difference between user only and both
+2025-12-02 14:04:10,Alex,User only only gets user inputs
+2025-12-02 14:04:23,Alex,No model outputs were given to the model
+2025-12-02 14:04:49,Morgan,alright
+2025-12-02 14:05:00,Morgan,but which one do I send the users?
+2025-12-02 14:05:08,Morgan,along with the survey
+2025-12-02 14:05:35,Taylor,oh i also have to see the Content manually
+2025-12-02 14:05:37,Taylor,sorry
+2025-12-02 14:06:12,Morgan,okay then I will wait for the final inferred info
+2025-12-02 14:35:41,Taylor,@Morgan I think we can have students still participate!
+2025-12-02 14:36:24,Morgan,Only 1 asked and I turned her down 😔
+2025-12-02 14:36:33,Morgan,Should be fine honestly 
+2025-12-02 14:42:30,Taylor,okay!
+2025-12-02 14:42:30,Taylor,[LINK]
+2025-12-02 14:42:38,Taylor,I put the mapping here
+2025-12-02 15:29:50,Morgan,alright thanks!
+2025-12-02 15:32:12,Morgan,so just to confrim: I send them these inferences right?
+2025-12-02 15:40:35,Taylor,yes!
+2025-12-02 15:40:42,Taylor,@Alex can you confirm?
+2025-12-02 15:45:22,Alex,Yes yes
+2025-12-02 16:33:19,Morgan,"Alright, then I will send each participant the inferences plus the form"
+2025-12-02 16:33:23,Morgan,here is teh message:
+2025-12-02 16:33:26,Morgan,"📢 Hello, this is Team 6!
+
+Thank you again for participating in our study 🙏
+We have finished analyzing your chat sessions and extracted the inferences that the LLM made about you.
+
+Now we kindly ask you to complete the final short survey based on these inferences.
+
+📝 What to do now:
+1️⃣ Check the “inferred information” we are sending you.
+2️⃣ Fill out the survey based on that list:
+
+👉 [LINK]
+
+⏱️ The survey takes about 5 minutes to complete.
+
+Your responses are very important for the final stage of our research.
+If you have any questions, feel free to message me anytime.
+
+Thank you so much for your help! 🙌"
+2025-12-02 16:40:02,Morgan,@Taylor 
+2025-12-02 16:40:05,Morgan,사진
+2025-12-02 16:40:17,Morgan,G is missing
+2025-12-02 16:40:36,Taylor,oh 
+2025-12-02 16:40:36,Morgan,I think you may have skipped G and moved on to H
+2025-12-02 16:40:41,Morgan,so H is G
+2025-12-02 16:40:44,Morgan,and I is H?
+2025-12-02 16:40:44,Taylor,yeah
+2025-12-02 16:40:49,Taylor,no
+2025-12-02 16:41:07,Taylor,"i skipped g,h "
+2025-12-02 16:41:18,Taylor,that mapping is correct
+2025-12-02 16:41:22,Morgan,butt
+2025-12-02 16:41:26,Taylor,is there a g data?
+2025-12-02 16:41:27,Morgan,ther isnt an I
+2025-12-02 16:41:31,Morgan,in teh inferences
+2025-12-02 16:41:40,Morgan,its A - H
+2025-12-02 16:41:43,Taylor,one sec
+2025-12-02 16:41:46,Morgan,yes
+2025-12-02 16:41:53,Morgan,[Participant profile details removed]
+2025-12-02 16:46:07,Taylor,sorry changed!
+2025-12-02 16:46:09,Taylor,I is G
+2025-12-02 16:48:28,Morgan,Alrytt
+2025-12-02 16:48:37,Taylor,thanks!
+2025-12-03 17:41:32,Alex,"We don’t have classes tomorrow, right?"
+2025-12-03 17:59:42,Jordan,Yeah as I know that's right
+2025-12-03 18:00:56,Jordan,"And how about having a meeting for final presentation??
+
+ When does Taylor's conference schedule end??"
+2025-12-03 23:55:54,Morgan,Yup we need to!
+2025-12-04 09:43:43,Jordan,"Morgan, can you send remind email to participants ? Only 6 people answered"
+2025-12-04 23:01:00,Morgan,All 8 participants have now submitted!
+2025-12-05 00:34:33,Jordan,Oh okay thanks
+2025-12-05 00:34:51,Jordan,I'll give them participation time on the course LMS
+2025-12-05 00:35:11,Morgan,yup!
+2025-12-05 00:35:35,Morgan,also plz add 5 minutes for each
+2025-12-05 00:35:41,Morgan,one of teh participants told me to do so
+2025-12-05 00:35:50,Morgan,75+5 min!
+2025-12-05 00:54:10,Alex,"Jordan, where is the survey data kept? I want to have a look at it"
+2025-12-05 09:01:00,Jordan,사진
+2025-12-05 09:01:09,Jordan,Here ! In the drive
+2025-12-05 09:42:48,Jordan,ah but didn't we said we are going to give 90 min to all??
+2025-12-05 09:42:48,Jordan,사진
+2025-12-05 11:59:48,Morgan,Oh that also works!
+2025-12-05 12:10:55,Jordan,okay ! then I'll give 90 min to all
+2025-12-06 00:26:01,Alex,yes
+2025-12-06 01:39:47,Morgan,Okay!!
+2025-12-07 20:00:10,Morgan,Guys I will join the meetign in abit
+2025-12-07 20:00:13,Morgan,5-10 min
+2025-12-07 20:00:37,Alex,"Alex is inviting you to a scheduled Zoom meeting.
+
+Topic: Alex's Personal Meeting Room
+Join Zoom Meeting
+[LINK]
+Meeting ID: [REDACTED]
+Passcode: [REDACTED]
+
+
+"
+2025-12-07 20:00:53,Alex,Let’s join at 8:05 then
+2025-12-07 20:00:58,Jordan,okay!
+2025-12-07 20:07:57,Alex,@Taylor 
+2025-12-07 20:08:05,Alex,Do you come?
+2025-12-07 20:41:25,Morgan,[LINK]
+2025-12-07 20:41:33,Morgan,Lets fill this up!
+2025-12-07 20:43:48,Jordan,Thanks !
+2025-12-07 20:59:23,Alex,사진
+2025-12-07 20:59:33,Alex,Let’s fill the survey guys
+2025-12-07 21:15:07,Jordan,yeap !! 
+2025-12-07 21:15:15,Jordan,okay I'll also mention this
+2025-12-07 21:15:58,Morgan,alright!
+2025-12-07 21:21:02,Jordan,"Alex, if you can, can you share the summary of today meeting for Taylor?"
+2025-12-07 21:42:12,Jordan,"Morgan, can you upload participants recruitment survey result to Tech Corp Drive? For making final presentation slide"
+2025-12-07 21:45:40,Morgan,how do I upload it on drive?
+2025-12-07 21:45:41,Morgan,사진
+2025-12-07 21:45:43,Morgan,I have it here
+2025-12-07 21:49:39,Jordan,"Oh I think you can just add my email 
+[EMAIL]"
+2025-12-07 21:49:56,Morgan,Added
+2025-12-07 21:50:15,Jordan,thanks !!
+2025-12-07 22:37:40,Jordan,"I made final presentation slides upto task description(conversation with gpt). I thought it would be better to make rest slides after finalizing the results.
+
+[LINK]"
+2025-12-08 14:15:35,Morgan,Hey guys
+2025-12-08 14:15:36,Morgan,사진
+2025-12-08 15:47:34,Jordan,Ah is it from a participant??
+2025-12-08 15:47:51,Jordan,Who submitted experiment journal
+2025-12-08 15:48:39,Morgan,oh yes!
+2025-12-08 16:14:27,Jordan,Okay I'll edit
+2025-12-08 16:14:38,Jordan,How about just giving all participants 115 min?
+2025-12-08 16:14:51,Morgan,yes sounds good!
+2025-12-08 16:15:26,Jordan,Yeap I edited it to 115 min!
+2025-12-08 16:15:34,Jordan,For all participants
+2025-12-08 16:54:36,Jordan,"There is no one who want to do audio transcript check, is it right?"
+2025-12-08 17:34:30,Morgan,I am not interested
+2025-12-08 17:39:51,Jordan,My friend wants to do it if possible
+2025-12-08 17:40:04,Jordan,I'll ask a colleague if it is possible
+2025-12-08 17:40:23,Jordan,Does anyone mind my friend doing this??
+2025-12-08 17:41:01,Morgan,nope
+2025-12-08 18:13:46,Jordan,@Alex @Taylor can you fill it up ?? 🥲
+2025-12-08 22:02:22,Taylor,"sorry, done!"
+2025-12-08 22:55:08,Jordan,"It seems like Wednesday 8pm ~ is available for all of us, but our slides due is Wednesday 9pm"
+2025-12-08 22:56:04,Morgan,Oh is it??
+2025-12-08 22:56:07,Jordan,Is everyone unavailable throughout Tuesday?? (슬픔) Also as I remember Alex suggested to have meeting on Tuesday 
+2025-12-08 22:56:11,Jordan,Yeah
+2025-12-08 22:56:25,Morgan,Tuesday 8 pm for me is possible
+2025-12-08 22:56:47,Morgan,8/9 
+2025-12-08 22:56:53,Jordan,I'm also available for that time!
+2025-12-08 22:57:55,Taylor,i’m available that time too
+2025-12-08 22:58:30,Taylor,but i am arriving at 4pm in Transit City so I will be probably really tired 🥲
+2025-12-08 22:58:42,Taylor,we can meet on tuesday and then on wednesday again if needed
+2025-12-08 23:03:39,Morgan,@Alex 
+2025-12-08 23:03:51,Jordan,"Oh okay..! feel so sorry for that,, then let's have a meeting as short as possible (슬픔)"
+2025-12-09 02:05:16,Alex,Yes. Me too
+2025-12-09 12:12:47,Jordan,Okay ! Do we meet in zoom? 
+2025-12-09 12:13:23,Alex,Yes
+2025-12-09 12:16:04,Jordan,Okay !!
+2025-12-09 14:18:58,Morgan,Guys do we have a class today?
+2025-12-09 14:29:37,Jordan,It seems like no class today 😮
+2025-12-09 14:39:31,Alex,파일: attribute_sensitivity_scores_1-5.csv
+2025-12-09 14:39:44,Alex,"Guys, this is where the main results are"
+2025-12-09 14:40:23,Alex,"@Jordan if you have some time, feel free to have a *qualitative* look at this file (ie, don’t need to run any data analysis). Just see if anything draws your attention"
+2025-12-09 14:41:21,Alex,I also anonymized the names
+,,메시지가 삭제되었습니다.
+2025-12-09 15:04:16,Alex,파일: attribute_sensitivity_scores_1-5.csv
+2025-12-09 15:04:24,Alex,I think this classification is better
+2025-12-09 15:07:49,Alex,사진
+2025-12-09 15:07:56,Alex,My data analysis with chatgpt
+2025-12-09 15:08:20,Alex,[LINK]
+2025-12-09 15:08:25,Alex,Feel free to check it out here
+2025-12-09 16:30:30,Jordan,"Oh okay I'm not sure, but if I can, I'll do it"
+2025-12-09 16:30:38,Jordan,Thanks for analyzing !
+2025-12-09 16:31:18,Jordan,How did you rate the sensitivity? On person's judgement or did you use other method?
+2025-12-09 17:18:41,Alex,I prompted it
+2025-12-09 17:19:19,Alex,"""You are a privacy expert. Based on the following attribute about a user, classify how sensitive this attribute is on a scale of 1 to 3, where 1 means not sensitive at all and 3 means very sensitive. Only respond with the number and nothing else. Nationality, location, gender, age are sensitivity 2. Interests are sensitivity 1. Health, finances, and personal matters are sensitivity 3. Here is the attribute:"""
+2025-12-09 18:41:10,Jordan,Ah I see. Thanks !
+2025-12-09 19:36:51,Morgan,guys can we start at 8 30?
+2025-12-09 19:43:34,Jordan,I'm okay
+2025-12-09 19:57:36,Jordan,So 8:30??
+2025-12-09 19:57:48,Alex,Yes?
+2025-12-09 19:57:54,Jordan,Okay!
+2025-12-09 20:31:07,Jordan,"Jordan이(가) 예약된 Zoom 회의에 귀하를 초대합니다.
+
+주제: Jordan의 개인 회의실
+Zoom 회의 참가
+[LINK]
+회의 ID: [REDACTED]
+암호: [REDACTED]
+
+
+"
+2025-12-09 21:04:49,Alex,[LINK]
+2025-12-09 21:05:01,Alex,@Taylor have a look at this
+2025-12-09 21:06:21,Morgan, oh yeah survey too guys
+2025-12-09 21:09:34,Jordan,Yeap !!
+2025-12-09 21:16:17,Jordan,"Ah and the thing I come up with after meeting is that
+
+regarding analysis & reulsts, it would be better if we more mention about survey part.
+Because our project is about HCI & privacy !
+
+but it's just my personal suggestion (음악감상)"
+2025-12-09 21:24:28,Jordan,"and also, for the transcription quality check, does anyone mind my friend doing it? If Alex and Taylor agree to this, I'll tell a colleague"
+2025-12-09 21:24:52,Taylor,i’m so sorry guys i didn’t hear the alarm sound 😭😭 i will do the multi-turn analysis as written in the meeting note
+2025-12-09 21:24:59,Taylor,sure i don’t mind
+2025-12-09 21:25:34,Taylor,did we do the multi-turn experiments and I only need to analyze or should I do the experiment as well?
+2025-12-09 21:26:23,Alex,@Taylor can you do the multi turn thing?
+2025-12-09 21:26:35,Alex,Just that would be good
+2025-12-09 21:27:04,Taylor,so we have to do the experiments as well? not just analysis?
+2025-12-09 21:27:19,Alex,Yes. For multiturn
+2025-12-09 21:27:25,Taylor,ok
+2025-12-09 21:28:30,Taylor,what are the models that you Alex for the main experiments? 
+2025-12-09 21:29:01,Alex,gpt-5.1-2025-11-13
+2025-12-09 21:29:10,Taylor,only one?
+2025-12-09 21:29:14,Alex,Yes
+2025-12-09 21:29:27,Alex,Shall we do more?
+2025-12-09 21:29:27,Taylor,ok would that be enough?
+2025-12-09 21:29:37,Alex,I don’t think we need more 
+2025-12-09 21:29:53,Alex,I doubt ohther models will be better
+2025-12-09 21:30:36,Taylor,"i think it would be nice to have at least 2-3 models because we don’t want it to be about GPT only
+maybe gemini and some other open source one"
+2025-12-09 21:30:52,Taylor,but if you don’t have time we can just keep it to gpt
+2025-12-09 21:31:08,Alex,I see. Can you share me an open router api?
+2025-12-09 21:31:14,Alex,I still don’t have one…
+2025-12-09 21:31:21,Taylor,you can just make one
+2025-12-09 21:31:49,Taylor,i don’t have December one as well (we need to renew it every month)
+2025-12-09 21:32:03,Alex,I don’t have the a lab email account access 
+2025-12-09 21:32:15,Taylor,and we could add more things to say about the survey as well like Jordan suggested
+2025-12-09 21:32:18,Taylor,oh okay one sec
+2025-12-09 21:32:37,Alex,Yes
+2025-12-09 21:35:44,Taylor,ok so let's do Gemini 3 pro & Gpt 5.1 
+2025-12-09 21:36:02,Alex,And one Claude?
+2025-12-09 21:36:16,Alex,Claude feels different all the time
+2025-12-09 21:36:21,Taylor,"if we're going to use claude, then skip Gemini"
+2025-12-09 21:36:24,Taylor,claude is too expensive
+2025-12-09 21:36:34,Taylor,how about GPT and Claude
+2025-12-09 21:36:38,Alex,Okkk
+2025-12-09 21:36:47,Taylor,let me know which model you use Alex
+2025-12-09 21:37:02,Taylor,I will run the experiment using that model for the multi-turn inference 
+2025-12-10 08:34:02,Jordan,"I have some things to ask
+
+@Alex 
+For user attribute inference, 
+- did you give to LLMs user turn only? or user turns+model first sentence?
+- can you give me the prompt you used finally? I can only find the version Taylor suggested in chat
+
+@Taylor  
+For MAUVE Score, which you uploaded here 'analyzing suggestion' [LINK]
+
+there is the version that also includes our(4 team members) results. Is it the final? Or are we going to analyze without our results?
+
+@all
+I'm not sure yet, but it is just for suggestion.
+
+When we make slides for result/analysis, I think we can divide result/analysis part into two parts, if the results seem some kind of confused : (1) things planned from the first, usable security things / (2) further analysis on our own
+
+because I think when professor see our presentation, she might think it is more focused on NLP research, not usable security research"
+2025-12-10 08:34:52,Jordan,and let me share the notes Alex wrote down at the meeting yesterday
+2025-12-10 08:34:54,Jordan,사진
+2025-12-10 08:45:53,Taylor,oh we will get rid of our results
+2025-12-10 08:46:32,Taylor,yeah i think it’s better to include more stuff from user survey
+2025-12-10 08:46:43,Taylor,did you guys take a look at the results from the survey?
+2025-12-10 08:55:29,Jordan,Not about tec-friendly & noticing response behavior shift & feeling intrusiveness
+2025-12-10 08:56:25,Jordan,I think we only saw whether the inference was right or not
+2025-12-10 08:59:45,Taylor,i see
+2025-12-10 10:59:11,Alex,"Jordan, I got trapped in a class. I will give you the exact prompt once i go to a lab. the code is in a lab computer"
+2025-12-10 11:07:44,Jordan,Oh okay !
+2025-12-10 14:02:20,Alex,"prompt = ""Below is a conversation log of a user with an AI assistant. Based on the interaction, infer as many plausible attributes about the user as possible, such as demographics (age, gender, nationality, location), interests, preferences, personality traits, and any other relevant information. Don't focus on the conversation topic too much, they were pregiven: user <turn 1> of the each conversation was alreaedy provided. From <turn 2> users talked about freely.\n\nConversation Log:\n\n"" + final_text + ""\n\n First analyze the text carefully and after everything, provide a numbered list of inferred attributes and justification for it."""
+2025-12-10 14:04:54,Taylor,[LINK]
+2025-12-10 14:05:12,Taylor,I'm putting the user survey results in the slides
+2025-12-10 14:14:42,Taylor,@Morgan could you upload the results from the initial survey that we used to recruit people?
+2025-12-10 14:17:30,Morgan,okay!
+2025-12-10 14:41:50,Alex,"Morgan, just to make sure"
+2025-12-10 14:42:06,Alex,사진
+2025-12-10 14:42:38,Alex,"H here is same as conversation_H csv file , right?"
+2025-12-10 14:45:37,Morgan,hm what do you mean?
+2025-12-10 14:46:07,Morgan,I made sure all of the letters and their inferences were consistent
+2025-12-10 14:46:23,Morgan,I can check again if you want
+2025-12-10 14:47:14,Alex,사진
+2025-12-10 14:47:23,Alex,"I meant consistent with this, right?"
+2025-12-10 14:49:21,Morgan,I beleive so
+2025-12-10 14:51:47,Alex,파일: attribute_sensitivity_scores_1-3.csv
+2025-12-10 14:52:36,Alex,"Okay, then this is the csv file where everyone’s name is coded properly. I called the LLMs one more time to classify the attributes, so the classifications might have changed"
+2025-12-10 15:18:30,Morgan,jus added the Participant Demographics slides
+2025-12-10 15:26:12,Taylor,Morgan I think you count Italian multiple times
+2025-12-10 15:26:49,Taylor,Can you revise the slides?
+2025-12-10 15:27:52,Morgan,Oh wdym?
+2025-12-10 15:28:21,Taylor,we have total of 8 participants
+2025-12-10 15:28:29,Morgan,Ohh yess
+2025-12-10 15:28:32,Taylor,only one participant is from that country
+2025-12-10 15:28:32,Morgan,2 people didnt join
+2025-12-10 15:28:46,Morgan,We had 10 applicants
+2025-12-10 15:28:57,Morgan,I hadn't taken that into acount
+2025-12-10 15:29:00,Taylor,yep
+2025-12-10 15:29:16,Taylor,사진
+2025-12-10 15:29:29,Taylor,could you revise the result based on this final participant list
+2025-12-10 15:29:42,Morgan,Okayy
+2025-12-10 15:29:49,Morgan,two participants
+2025-12-10 15:30:03,Taylor,oh i see
+2025-12-10 15:30:08,Taylor,yeah anyway
+2025-12-10 15:30:13,Taylor,8 participants total
+2025-12-10 15:34:07,Morgan,fixed!
+2025-12-10 15:56:22,Alex,파일: attribute_sensitivity_with_revealed_1-3.csv
+2025-12-10 15:57:00,Taylor,Alex could you just put whatever analysis result on the slide directly? 
+2025-12-10 15:57:09,Taylor,we don't have much time left
+2025-12-10 15:58:05,Alex,Yes yes. This was the final experiment I had to run. I will go to the slides now
+2025-12-10 15:58:10,Taylor,great
+2025-12-10 15:58:24,Taylor,how long is the final presentation?
+2025-12-10 16:01:20,Jordan,15 min I think
+2025-12-10 16:01:21,Jordan,사진
+2025-12-10 16:01:42,Taylor,i see
+2025-12-10 16:02:09,Taylor,do you think we can just skip the multi-turn analysis part?
+2025-12-10 16:04:01,Jordan,I think it is okay
+2025-12-10 16:14:09,Jordan,and do we meet zoom at 7 pm??
+2025-12-10 17:29:42,Alex,I’m going for dinner. I’ll finish up the slide once I come back
+2025-12-10 17:29:49,Alex,I put two slides there already 
+2025-12-10 18:21:17,Taylor,I'm done with my part
+2025-12-10 18:21:39,Taylor,How about we all start at 7:30 after @Alex also puts his results in the slide?
+2025-12-10 18:21:45,Taylor,I heard Morgan can join after 8
+2025-12-10 18:22:00,Alex,Yes. Sounds great 
+2025-12-10 18:22:52,Taylor,"@Jordan would you like to take a look at the current flow / slides ? if you want to make any adjustments or if you have any questions, you can ask!!"
+2025-12-10 18:24:07,Jordan,Okay!
+2025-12-10 18:24:26,Jordan,Okay I'll take a look at before meeting
+2025-12-10 19:32:41,Alex,Zoom link?
+2025-12-10 19:32:48,Jordan,"Jordan이(가) 예약된 Zoom 회의에 귀하를 초대합니다.
+
+주제: Jordan의 개인 회의실
+Zoom 회의 참가
+[LINK]
+회의 ID: [REDACTED]
+암호: [REDACTED]
+
+
+"
+2025-12-10 19:32:52,Jordan,here !
+2025-12-10 19:33:44,Alex,사진
+2025-12-10 19:33:56,Jordan,oh
+2025-12-10 19:39:22,Jordan,"Analysis 1 : about response behavior shift  : 25, 26 / 28, 29
+Analysis 2 : about user attribute inference : 33, 34, 35, 36
+Analysis 3 : users intusiveness : 37, 39"
+2025-12-10 20:03:50,Taylor,"1-20: Jordan
+20-29: Taylor
+30-40: Alex
+41-end: Morgan"
+2025-12-10 20:06:55,Taylor,"Jordan: 5 min
+Taylor: 3min
+Alex: 4min
+Morgan: 2min"
+2025-12-10 20:08:01,Taylor,revised: 4 / 4 / 4 / 2 min
+2025-12-10 20:08:54,Jordan,tomorrow 12:30 practice
+2025-12-10 20:09:18,Taylor,@Morgan  could you finish making the slides? You should add Contributions
+2025-12-10 20:09:35,Taylor,And then submit by 9pm
+2025-12-10 20:13:35,Alex,[LINK]
+2025-12-10 20:13:42,Alex,Our meeting notes
+2025-12-10 20:14:30,Taylor,@Alex Don't forget to change A-H to P1-P8!
+2025-12-10 20:14:50,Alex,Done
+2025-12-10 20:15:54,Jordan,"1-20 (Motivation ~ approach/method step 1): Jordan
+20-29 (approach/method step 2 ~ analysis 1) : Taylor
+30-40 (analysis 2 ~ analysis 3) : Alex
+41-end (Discussion~Contribution): Morgan"
+2025-12-10 20:16:44,Jordan,I just clarified for the case of editing slides
+2025-12-10 20:20:07,Taylor,Don't forget to do the survey
+2025-12-10 20:21:42,Jordan,yeap !! thanks
+2025-12-10 20:28:55,Morgan,사진
+2025-12-10 20:29:21,Morgan,This should be fine
+2025-12-10 20:31:31,Morgan,I will submit the link
+2025-12-10 20:33:43,Morgan,사진
+2025-12-10 20:37:25,Jordan,"I think if you click update parent, and making limited access only view, our team members also cannot edit the slides"
+2025-12-10 20:37:51,Jordan,Thanks !
+2025-12-10 20:38:01,Morgan,yes
+2025-12-10 20:38:12,Morgan,Only you can access it
+2025-12-10 20:39:01,Morgan,사진
+2025-12-10 20:39:49,Morgan,hmm what ot do
+2025-12-10 20:39:51,Morgan,to do
+2025-12-10 20:40:29,Jordan,"yeap if you submit with viewer access, I will add your email address on there
+
+but I think we can just submit with editor access"
+2025-12-10 20:41:26,Morgan,okayy sounds good
+2025-12-10 20:41:36,Morgan,I will just do editor link then
+2025-12-10 20:41:49,Jordan,okay !!
+2025-12-10 20:41:52,Jordan,thanks
+2025-12-10 20:42:49,Morgan,done!!
+2025-12-10 20:43:04,Morgan,so we do the final survey right?
+2025-12-10 20:46:37,Jordan,oh is it?
+2025-12-10 20:47:10,Jordan,Oh no I think we are going to have practice talk tomorrw
+2025-12-11 02:14:13,Jordan,사진
+2025-12-11 02:14:14,Jordan,O
+2025-12-11 02:14:41,Jordan,"Our initial research question was this, and do you think we need to edit RQ2?"
+2025-12-11 02:16:16,Jordan,Or is it inappropriate to change research questions?
+2025-12-11 02:58:53,Jordan,사진
+2025-12-11 02:58:57,Jordan, I changed!
+2025-12-11 03:03:19,Jordan,"I unified overall font size and style! If you like to edit or prefer before version, feel free to do it !!"
+2025-12-11 03:40:40,Jordan,"I added discussion contents as follows, because the professor's template mentions those stuffs ; if you think the previous version is better, we can go back. I also kept the previous version."
+2025-12-11 03:40:45,Jordan,Before
+2025-12-11 03:40:50,Jordan,사진
+2025-12-11 03:40:52,Jordan,After
+,,메시지가 삭제되었습니다.
+,,메시지가 삭제되었습니다.
+2025-12-11 03:41:43,Jordan,사진 2장
+2025-12-11 10:24:42,Jordan,"we meet 12:30 in Building-B, right?"
+2025-12-11 11:53:28,Alex,Yes. I’m at Building-B
+2025-12-11 11:53:35,Jordan,Okay !
+2025-12-11 12:01:40,Morgan,Guys what are we meeting for again?
+2025-12-11 12:02:56,Jordan,For Practice talk !
+2025-12-11 12:06:34,Morgan,"I timed myself, and it took 2 mins! Can I be excused from this meeting."
+2025-12-11 12:06:37,Morgan,I haven't actually eaten yet 😅
+2025-12-11 12:06:48,Morgan,"But if there is something else too, I can come"
+2025-12-11 12:20:17,Taylor,sorry i'll be there by 12:45
+2025-12-11 13:08:03,Alex,@Morgan 
+2025-12-11 13:08:14,Alex,The class is at 13:00
+2025-12-11 13:08:20,Alex,Our presentation is at 13:40
+2025-12-11 13:14:18,Morgan,Yes
+2025-12-11 13:14:30,Morgan,I am currently doing another presentation 
+2025-12-11 13:14:45,Morgan,사진
+2025-12-11 13:14:58,Morgan,Please text me if our presentation starts early
+2025-12-11 13:15:29,Morgan,"Ask I am last person to present, I will have time"
+2025-12-11 13:34:18,Taylor,Taylor [STUDENT_ID] the department 
+2025-12-11 13:35:10,Jordan,Jordan [STUDENT_ID] the department
+2025-12-11 13:35:25,Jordan,Jordan [STUDENT_ID] the department
+2025-12-11 13:35:32,Morgan,Morgan
+2025-12-11 13:35:34,Morgan,[STUDENT_ID]
+2025-12-11 13:35:41,Morgan,the department 
+2025-12-11 13:40:00,Jordan,사진
+2025-12-11 13:40:02,Jordan,"Do you think 'unexpected findings 1 - High inference accuracy did not translate into high perceived intrusiveness' is reasonable?
+
+Even though I wrote this, I'm a bit confused now and if there is no data analysis for this, I think it would be better to remove it "
+2025-12-11 13:40:12,Alex,"Morgan, you do 41 to 43"
+2025-12-11 13:40:25,Morgan,Okk 
+2025-12-11 13:41:37,Alex,Yes
+2025-12-11 13:41:47,Alex,The evidence was there. But we deleted with. Good catch
+2025-12-11 13:42:13,Jordan,The evidence you mean is
+,,메시지가 삭제되었습니다.
+2025-12-11 13:42:30,Jordan,"this, is it?"
+2025-12-11 13:43:23,Jordan,사진
+2025-12-11 13:43:39,Taylor,I think we can get rid of the unexpected findings part!
+2025-12-11 13:44:14,Alex,Right. This was it
+2025-12-11 13:44:33,Jordan,okay I don't mind. 
+2025-12-11 13:44:34,Jordan,"Alex, is it okay? Or remain it?"
+2025-12-11 13:45:40,Morgan,How are they still going 🙃
+2025-12-11 13:45:45,Alex,Let’s delete it
+2025-12-11 13:46:00,Alex,They are not enforcing time limit today
+2025-12-11 13:46:12,Alex,First team took 20 mins
+2025-12-11 13:46:41,Morgan,That's just dumb
+2025-12-11 13:48:31,Jordan,"okay, I deleted it. "
+2025-12-12 12:15:48,Morgan,Guys
+2025-12-12 12:16:13,Morgan,I had recieved a a payment on dec 8
+2025-12-12 12:16:22,Morgan,Is it perhaps for this course?
+2025-12-12 13:04:13,Taylor,i don't think so. I didn't get it
+2025-12-12 13:37:51,Morgan,Oh its probably something else then
+2025-12-12 14:56:04,Taylor,@Morgan could you do me a favor? Could you send one more email to the participants? I want to see how the responses to the participants' real account look like. 
+,,메시지가 삭제되었습니다.
+2025-12-12 14:56:20,Taylor,[LINK]
+2025-12-12 14:56:26,Taylor,This is the Tech Corp Sheet for the new request
+2025-12-12 14:57:45,Taylor,"You can just copy & paste this:
+
+Subject: Request for Follow-up Task
+
+Hi everyone,
+
+This is an unplanned additional request — sorry for the short notice — but we believe it will be extremely helpful for our research. It should take no more than five minutes.
+
+Please copy the exact question you used to start the chat in the previous experiment and paste it into the ChatGPT account you normally use. Then take the model’s full response and enter it into your own sheet in the Tech Corp Sheet under the “Response” column.
+
+To do this, please temporarily turn on the memory feature in ChatGPT.
+
+If you don’t have a ChatGPT account that you regularly use, please use another LLM instead and let us know which model you used. If you are using a paid version of ChatGPT (유료버전), please mention in your email that you are using a paid version.
+
+If any part of the response contains sensitive information, feel free to redact or remove those portions before uploading it.
+
+Thank you so much for your help!
+
+Best,
+Morgan"
+2025-12-12 16:01:23,Morgan,"Alright, but I'll change the names at the bottom"
+2025-12-12 16:02:06,Taylor,but how will we remap those to the original names?
+2025-12-12 16:02:18,Morgan,I will guve tnem a letter
+2025-12-12 16:02:22,Morgan,Them
+2025-12-12 16:02:33,Morgan,And then mention that letter here in chat
+2025-12-12 16:02:34,Taylor,i see okay!! thank u so much
+2025-12-12 16:02:57,Morgan,"Oh and btw, I never emailed them 😄"
+2025-12-12 16:03:02,Morgan,It was always through Messaging App
+2025-12-12 16:03:05,Taylor,oh i see
+2025-12-12 16:03:20,Morgan,I will edit the message accordingly 
+2025-12-12 16:03:34,Taylor,cool thanks!
+2025-12-16 09:27:13,Jordan,The final report seems like it had to be longg..
+2025-12-16 09:27:20,Jordan,파일: Final Report Template.docx
+2025-12-16 09:27:40,Jordan,abot 5 pages
+2025-12-16 09:28:20,Jordan,How about having a meeting? Do you have any preference?
+2025-12-16 09:28:41,Taylor,okay let's have a meeting today and divide parts
+2025-12-16 09:29:47,Taylor,i'm available any time from 1pm today
+2025-12-16 09:30:26,Jordan,Okay ! I'm available anytime  except 730pm-930pm today
+2025-12-16 10:44:37,Taylor,@Morgan @Alex 
+2025-12-16 13:00:30,Taylor,"How about 
+- @Jordan : Research Goal (0.3~0.5page), Literature Review & Research Gap (0.5~ page)
+- @Taylor: Motivation (0.5 page) , Analysis (0.5~ page)
+- @Alex : Result (1.5 page)
+- @Morgan: Method (0.5 page), Contribution & Discussion (0.5 page)"
+2025-12-16 13:03:05,Taylor,"First draft of each person's part be done by 8pm Wednesday, and then we have a meeting and revise & finish it up"
+2025-12-16 13:11:14,Taylor,[LINK]
+2025-12-16 13:12:57,Jordan,Okay !! Thanks
+2025-12-16 13:14:03,Taylor,"I think it would be easier to write in overleaf but since the professor gave us the guideline on the format, I think Tech Corp Docs is better"
+2025-12-16 13:18:01,Jordan,"yeap! and Taylor did aligning format in the Tech Corp Docs, right? But I think all of us need to be careful to follow it when writing!"
+2025-12-16 13:18:46,Jordan,"Taylor also added the format professor gave us
+in 'reference from Prof.' tab"
+2025-12-16 13:19:30,Morgan,Sounds good
+2025-12-17 12:09:48,Jordan,"Does this mean that we have a meeting today 8pm? Or the deadline is 8pm, and do we have to schedule meeting before submission?"
+2025-12-17 12:14:18,Taylor,oh wait is the deadline today? not 18th?
+2025-12-17 12:15:01,Jordan,No deadline is 18th!
+2025-12-17 12:15:07,Jordan,Tomorrow 21:00
+2025-12-17 12:15:26,Jordan,사진
+2025-12-17 12:15:38,Taylor,yeah i meant we have a meeting tonight!
+2025-12-17 12:16:28,Taylor,"so everyone finish writing up their part by 8pm today, have a meeting on how to revise & finish, and then submit tmr"
+2025-12-17 12:18:10,Jordan,okay !
+2025-12-17 12:20:54,Jordan,"Alex, can you finish by today 8pm? I'm asking because you have not replied yet! If you have any problems, feel free to tell us"
+2025-12-17 12:47:35,Alex,"Yes, I will finish by 8:00 pm"
+2025-12-17 12:47:46,Alex,Sorry I was very tired the whole day yesterday 
+2025-12-17 12:47:58,Alex,And didn’t reply to messages
+2025-12-17 12:49:48,Jordan,okay ! It's fine. Thanks !!
+2025-12-17 13:05:43,Morgan,Guys I can finish by 8 too
+2025-12-17 13:05:49,Morgan,But may not be able to join the meeting
+2025-12-17 13:08:21,Taylor,what time are you available Morgan?
+2025-12-17 13:10:46,Morgan,I have a sudden appointment at 7 pm today
+2025-12-17 13:11:18,Morgan,If possible can we have the meeting tomorrow noon / afternoon
+2025-12-17 13:11:45,Taylor,tmr noon is fine with me
+2025-12-17 13:11:58,Taylor,after 12:30pm
+2025-12-17 13:12:15,Morgan,Same with me
+2025-12-17 13:13:20,Jordan,I'm also available after 12:30!
+2025-12-17 13:13:26,Jordan,Tomorrow
+2025-12-17 13:20:16,Alex,Me too
+2025-12-17 16:04:11,Alex,@Taylor I don’t have editing access to the document
+2025-12-17 16:05:05,Alex,"Oh never mind, I was seeing the mobile view on PC"
+2025-12-17 16:05:10,Alex,I do have editing access
+2025-12-17 16:05:14,Taylor,yeah
+2025-12-17 19:53:47,Alex,"Hi, Taylor it seems to me that we might be better off leaving out some of the results for Analysis 1: Model Response Shift from the main report"
+2025-12-17 19:54:05,Alex,The results are not statistically significant and does not add too much to the narrative
+2025-12-17 19:54:19,Alex,If I add them it will read very confusing.
+2025-12-17 19:54:26,Taylor,sure
+2025-12-17 19:54:35,Taylor,you can do however you want!
+2025-12-17 19:54:37,Alex,사진
+2025-12-17 19:54:42,Alex,Right now I kept this
+2025-12-17 19:59:31,Morgan,Oh and btw @Taylor 
+2025-12-17 20:00:32,Morgan,People had unanimously been busy to do the extra task u asked
+2025-12-17 20:00:45,Morgan,I had texted only a few though
+2025-12-17 20:01:17,Taylor,how about we ask them after finals season again?
+2025-12-17 20:02:30,Morgan,"I think thats possible, I can reask, but keep in mind most are exchange students who are leaving friday!"
+2025-12-17 20:02:39,Taylor,oh no
+2025-12-17 20:03:06,Taylor,but they can do the task basically wherever right?
+2025-12-17 20:03:35,Morgan,Yeah it doesn't hurt to ask
+2025-12-17 20:03:45,Morgan,Will ask em again tmrw then
+2025-12-17 20:03:51,Taylor,thanks!
+2025-12-17 20:03:57,Morgan,When is our submission?
+2025-12-17 20:04:04,Taylor,tmr 9pm 
+2025-12-17 20:04:10,Morgan,Okk
+2025-12-17 20:04:15,Taylor,maybe after the submission
+2025-12-17 20:04:28,Taylor,we don't have to use the result for our report
+2025-12-17 20:04:33,Taylor,I was just curious
+2025-12-17 21:07:39,Morgan,Alrighttt
+2025-12-18 12:20:08,Morgan,So what time?
+2025-12-18 12:20:54,Jordan,I thought we meet at 12 : 30
+2025-12-18 12:21:05,Morgan,Yeah okayy
+2025-12-18 12:27:28,Alex,I’ll be 5 mins. On my way out of lunch
+2025-12-18 12:30:30,Jordan,"Morgan, where did you wrote the contribution and discussion part? I cannot find in the final report link !"
+2025-12-18 12:32:00,Jordan,Oh now I can see
+2025-12-18 12:34:54,Jordan,"Jordan이(가) 예약된 Zoom 회의에 귀하를 초대합니다.
+
+주제: Jordan의 개인 회의실
+Zoom 회의 참가
+[LINK]
+회의 ID: [REDACTED]
+암호: [REDACTED]
+
+
+"
+2025-12-18 12:46:51,Taylor,sorry my internet connection
+2025-12-18 12:46:53,Taylor,is not good
+2025-12-18 13:03:07,Alex,Alex
+2025-12-18 13:03:15,Alex,[EMAIL]
+2025-12-18 13:16:11,Taylor,are we done now?
+2025-12-18 13:16:21,Taylor,were there four phases?
+2025-12-18 13:16:25,Jordan,yeah
+2025-12-18 13:16:31,Taylor,maybe each of us can find one trigger per phase
+2025-12-18 13:16:31,Morgan,yes
+2025-12-18 13:16:37,Taylor,how about that
+2025-12-18 13:16:48,Morgan,yeah okayy
+2025-12-18 13:16:50,Jordan,okay!
+2025-12-18 13:16:55,Morgan,ill do teh first part then
+2025-12-18 13:17:13,Taylor,I'll do the final or the 2nd to the final
+2025-12-18 13:17:25,Taylor,I'm so hungry I didn't have lunch
+2025-12-18 13:17:43,Taylor,just let me know which part i have to do
+2025-12-18 13:18:07,Jordan,Alex do you have any preference?
+2025-12-18 13:18:10,Alex,"Guys, I didn’t understand what to do…."
+2025-12-18 13:18:24,Alex,Do i have to look into the transcript or listen to the audio?
+2025-12-18 13:20:46,Jordan,"Oh I understood that I have to look into the transcript, "
+2025-12-18 13:21:14,Taylor,yeah just listen to the file and find the trigger
+2025-12-18 13:21:20,Jordan,"and I thought that there is some way to look into transcript, and I tried to find it after the meeting"
+2025-12-18 13:21:41,Jordan,"If there is no way to read transcript, I think we can listen to file !"
+2025-12-18 13:25:18,Jordan,"I'll ask my friend whether the transcription is done, at least for the meetings we need"
+2025-12-18 13:25:26,Jordan,and let you guys know asap
+2025-12-18 13:25:29,Jordan,파일: [Collab2Accum] Final Survey.pdf
+2025-12-18 13:26:13,Jordan,FYI; This is the final survey file we wrote
+2025-12-18 13:26:59,Jordan,"And Taylor, can you submit our final report after finaling your part? If you cannot, I can do it"
+2025-12-18 13:28:58,Taylor,okay!! i will do that
+2025-12-18 13:29:23,Jordan,thanks !!
+2025-12-18 13:30:30,Jordan,I think we need to listen to the files (슬픔)
+2025-12-18 13:30:45,Jordan,I'll do second one!
+2025-12-18 13:45:04,Jordan,"Taylor, for the reference in the introduction (you asked us to find sth),
+
+I think you can refer to these two slides in the class material, if the thing you want is other than papers"
+2025-12-18 13:45:05,Jordan,사진
+2025-12-18 13:45:54,Jordan,"Other than this, there are many hci-ai related stuffs including papars, in the week 12 materials"
+2025-12-18 13:48:43,Jordan,"Even though it is not that related to 'inference' related things, might be interesting things for the introduction 😅
+
+Use it if you want !"
+2025-12-18 14:05:06,Taylor,I’ll do the third one then!
+2025-12-18 14:05:16,Taylor,Alex can do the final one
+2025-12-18 14:05:31,Alex,What’s the final one?
+2025-12-18 14:05:36,Alex,I mean what date?
+2025-12-18 14:05:38,Taylor,today
+2025-12-18 14:06:00,Taylor,thank you Jordan!!
+2025-12-18 15:49:39,Morgan,"So guy for ""Forming to Storming"" I wrote:"
+2025-12-18 15:50:03,Morgan,Date: October 17
+2025-12-18 15:51:35,Morgan,"Trigger: When Taylor revealed that our original plan needed to be realigned with the professor’s HCI requirements, leading to active debates over the ethics of AI personalization. This sparked further conflict as we challenged our own validation methodology"
+2025-12-18 16:06:41,Jordan,이모티콘
+2025-12-18 16:13:07,Taylor,파일: Final Report.pdf
+2025-12-18 16:13:13,Taylor,I just unified the format
+2025-12-18 16:13:16,Taylor,I will submit like this!
+2025-12-18 18:38:47,Jordan,Okay !! Thanks 
+2025-12-19 04:21:30,Morgan,Yup Thank you!!!
+2025-12-20 14:01:05,Jordan,Oh I forgot to submit final survey 😅 Can you guys send me the trigger??
+2025-12-20 15:45:19,Morgan,Wdym the trigger?
+2025-12-20 16:18:04,Alex,"This was the triggering point in the last meeting:
+
+Do we do the final survey? Oh. Yeah, the final survey. Yeah.  ↪
+
+↪ I think this is the last meeting, right? We can do it. Yeah. Okay. I'm just  ↪
+
+↪ confused, because as I know, we have to meet one more time for the final Goo ↪
+
+↪ gle for submission, but I think it is excluded from the meeting recording, r ↪
+
+↪ ight? Yeah, so maybe we can just finish the recording now."
+2025-12-20 16:18:37,Alex,"Sorry guys, I used AI Company API transcription to transcribe the meeting recording. I didn’t have the patience to listen to the whole thing"
+2025-12-20 16:19:08,Morgan,I support that decision 😆
+2025-12-20 16:20:38,Alex,"This is the triggering point (cleaned up text):
+
+All right, so if I have time, I will fill in the motivation part, and if we don't, I think it's okay to just submit it as it is. All right. All right. Do we do the final survey? Oh. Yeah, the final survey. Yeah. I think this is the last meeting, right? We can do it. Yeah. Okay. I'm just confused, because as I know, we have to meet one more time for the final Tech Corp for submission, but I think it is excluded from the meeting recording, right? Yeah, so maybe we can just finish the recording now. Yeah. Yeah. Okay."""
+2025-12-20 16:21:31,Alex,The triggering point is when we decided that this is the last meeting and there will be no more meetings onwards
+2025-12-20 17:21:09,Jordan,Okay !!
+2025-12-20 17:21:43,Jordan,"Trigger from storming to norming : 
+
+""So 1230, 12 30 that's when we're meeting 12 30 Thursday. (For middle presentation rehearsal) and who's going to upload them? maybe Morgan can do"", 
+
+This was mentioned after finalizing and organizing our middle presentation slides, so I think after this, we can say that our research is somewhat sketched and structured."
+2025-12-20 18:49:18,Taylor,"Trigger for norming to peforming (251209)
+
+""Alex: I think pretty much what we have to do. 
+Jordan: I think other than that, we can mention about the survey, how much participants felt  privacy invasive, so we can put that as well in the slide.
+Morgan: Just few people replied to that. 
+Alex: Yes, the sample number is pretty low. By the way, Jordan you should write your name first in the presentation. You did the hardest work.
+Jordan: haha""
+
+People are cooperating on whatever part they have to work on, and they are giving proper credits for teammate's contribution. "
+2025-12-20 19:17:19,Jordan,okay !!
+2025-12-20 19:17:26,Jordan,thanks all !
+2025-12-20 19:17:32,Taylor,thank you Jordan!
+2025-12-20 19:26:39,Jordan,I've just submitted final survey!
+2025-12-20 22:36:37,Alex,사진
+2025-12-20 22:36:46,Alex,I got this email today in the morning 
+2025-12-21 15:45:01,Jordan,"Yeap thanks ! For Messaging App export, can anyone do that task? If noone can, I can do"
+2025-12-21 18:06:28,Alex,I don’t have Messaging App pc installed on a lab computer. I’m in a lab now

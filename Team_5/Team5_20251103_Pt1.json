@@ -1,0 +1,1148 @@
+{
+  "segments": [
+    {
+      "start": 16.94,
+      "end": 20.94,
+      "speaker": "PERSON_E",
+      "text": " Okay, alright, let's make a start I guess.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 25.94,
+      "end": 33.94,
+      "speaker": "PERSON_C",
+      "text": " So yeah. Do you guys think that we should still develop both the two ideas?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 33.94,
+      "end": 51.62,
+      "speaker": "PERSON_D",
+      "text": "I tried to think about the magic sphere but I think I couldn't find  more like better  development  about the physical interaction",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 51.62,
+      "end": 54.8,
+      "speaker": "PERSON_E",
+      "text": "yeah  about other people",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 54.8,
+      "end": 109.06,
+      "speaker": "PERSON_C",
+      "text": "yeah I also thought about the oracle sphere and maybe it's difficult to make it so good in the sense that it integrates both the physical part and the AI enough to meet the requirements for this course whereas the hanger or closet fashion idea better already incorporates all the aspects that need to be incorporated by the course requirements so I was thinking maybe we should just focus on the fashion project and pick that instead of like taking too much time to perfect the oracle idea and make it better for the course since it seems at least from my point of view that we might not pick the oracle option",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 109.06,
+      "end": 110.72,
+      "speaker": "PERSON_B",
+      "text": "for this I agree",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 110.72,
+      "end": 112.48,
+      "speaker": "PERSON_B",
+      "text": "yeah I also agree",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 112.48,
+      "end": 125.22,
+      "speaker": "PERSON_B",
+      "text": "I tried to develop it but I couldn't think of like a very interesting way to make it better but um Morgan what do you think",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 125.22,
+      "end": 133.9,
+      "speaker": "PERSON_A",
+      "text": "I thought about that idea too and I think about making  AI fortune cookie like making some printing to give some message so i thought about that",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 149.9,
+      "end": 161.38,
+      "speaker": "PERSON_B",
+      "text": "if we make it like a fortune cookie and then we put a sensor in there. And then every time you like, you know, crack it up because fortune cookies you crack it off.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 162.06,
+      "end": 167.82,
+      "speaker": "PERSON_B",
+      "text": "When the sensor notices difference, maybe I don't know, like I don't know",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 167.82,
+      "end": 174.18,
+      "speaker": "PERSON_B",
+      "text": "if you're going to display or if you're going to use a speaker on the fortune cookie, but maybe it can tell like random words.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 176.22,
+      "end": 182.04,
+      "speaker": "PERSON_B",
+      "text": "So in that case, we'll be using like maybe some sort of sensor to indicate that the fortune cookie is open",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 182.04,
+      "end": 186.98,
+      "speaker": "PERSON_B",
+      "text": "um yeah i don't know if there's a sensor",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 186.98,
+      "end": 189.7,
+      "speaker": "PERSON_B",
+      "text": "i don't think that's it",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 189.7,
+      "end": 196.12,
+      "speaker": "PERSON_B",
+      "text": "yeah um and maybe to uh like led to make it prettier",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 197.16,
+      "end": 206.04,
+      "speaker": "PERSON_D",
+      "text": " yeah yeah what kind of physical interaction did you like think of for the first fortune cookie",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 210.28,
+      "end": 211.61,
+      "speaker": "PERSON_A",
+      "text": "Can I share my notion?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 211.61,
+      "end": 212.28,
+      "speaker": "PERSON_A",
+      "text": "Yeah, sure.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 220.28,
+      "end": 222.26,
+      "speaker": "PERSON_D",
+      "text": "How does it work?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 222.26,
+      "end": 225.28,
+      "speaker": "PERSON_D",
+      "text": "I think I allowed it to...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 240.48,
+      "end": 245.52,
+      "speaker": "PERSON_A",
+      "text": "I'm just thought about making printing not fortune cookie cracking.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 245.52,
+      "end": 247.32,
+      "speaker": "PERSON_A",
+      "text": "In the notion you can...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 247.32,
+      "end": 248.3,
+      "speaker": "PERSON_A",
+      "text": "I'm sorry,",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 248.3,
+      "end": 250.16,
+      "speaker": "PERSON_A",
+      "text": "there is not image.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 250.16,
+      "end": 251.14,
+      "speaker": "PERSON_A",
+      "text": "I'll edit.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 262.72,
+      "end": 265.3,
+      "speaker": "PERSON_A",
+      "text": " Can you see AI fortune cookie?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 269.56,
+      "end": 270.06,
+      "speaker": "PERSON_E",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 270.06,
+      "end": 270.56,
+      "speaker": "PERSON_C",
+      "text": " Oh yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 270.56,
+      "end": 271.06,
+      "speaker": "PERSON_B",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 271.06,
+      "end": 277.28,
+      "speaker": "PERSON_A",
+      "text": " I thought about that kind of thing, just giving some paper",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 277.32,
+      "end": 306.82,
+      "speaker": "PERSON_E",
+      "text": "yeah yeah that might be hard to do like the like text printing I don't think that's like possible for for this project I don' t think um so like I think like a speaker is like the basically the only option because like screens are also expensive yeah so um",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 306.82,
+      "end": 310.06,
+      "speaker": "PERSON_B",
+      "text": "I agree I think if we",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 310.06,
+      "end": 312.68,
+      "speaker": "PERSON_B",
+      "text": " the fortune cookie should tell",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 312.68,
+      "end": 315.34,
+      "speaker": "PERSON_B",
+      "text": " through speaker",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 315.34,
+      "end": 323.22,
+      "speaker": "PERSON_D",
+      "text": " it looks really cute",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 323.22,
+      "end": 326.2,
+      "speaker": "PERSON_C",
+      "text": "yeah I like the design",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 326.2,
+      "end": 327.66,
+      "speaker": "PERSON_E",
+      "text": " yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 331.82,
+      "end": 344.46,
+      "speaker": "PERSON_C",
+      "text": "so for this there would only be an emotion as the user input",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 344.46,
+      "end": 348.02,
+      "speaker": "PERSON_A",
+      "text": " yes",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 348.02,
+      "end": 357.43,
+      "speaker": "PERSON_A",
+      "text": "last meeting we talk about that range of question",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 357.43,
+      "end": 360.12,
+      "speaker": "PERSON_A",
+      "text": "it is too wide",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 360.12,
+      "end": 362.22,
+      "speaker": "PERSON_A",
+      "text": " if people first",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 362.22,
+      "end": 368.36,
+      "speaker": "PERSON_A",
+      "text": "ask a question to Sphere so I thought about",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 368.36,
+      "end": 381.84,
+      "speaker": "PERSON_A",
+      "text": "AI first give some question like how are you feeling today and the user just give answer and make some answer",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 381.84,
+      "end": 385.98,
+      "speaker": "PERSON_A",
+      "text": "mixing of birth date name and",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 385.98,
+      "end": 397.5,
+      "speaker": "PERSON_A",
+      "text": "the user's answer but but I think I think AI closet is a better idea",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 397.5,
+      "end": 407.24,
+      "speaker": "PERSON_A",
+      "text": "so we can go to that idea I just thought about it more yeah yeah",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 407.24,
+      "end": 413.84,
+      "speaker": "PERSON_C",
+      "text": " I like the cookie idea as well",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 413.84,
+      "end": 415.38,
+      "speaker": "PERSON_E",
+      "text": " yeah yeah it's",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 415.38,
+      "end": 422.38,
+      "speaker": "PERSON_C",
+      "text": "cool but maybe in terms of like having more of the physical side.",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "human"
+    },
+    {
+      "start": 422.58,
+      "end": 422.98,
+      "speaker": "PERSON_E",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 423.18,
+      "end": 426.26,
+      "speaker": "PERSON_C",
+      "text": " And also the input for the weather and the schedule.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 427.38,
+      "end": 432.44,
+      "speaker": "PERSON_C",
+      "text": " The fashion project is more wide in terms of what it entails.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 437.62,
+      "end": 442.76,
+      "speaker": "PERSON_D",
+      "text": "Let's make slides for the smart LOCATION_36",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 442.76,
+      "end": 443.36,
+      "speaker": "PERSON_D",
+      "text": "Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 443.36,
+      "end": 445.33,
+      "speaker": "PERSON_E",
+      "text": "Yep.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 445.33,
+      "end": 447.8,
+      "speaker": "PERSON_E",
+      "text": "Okay.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 449.58,
+      "end": 454.5,
+      "speaker": "PERSON_D",
+      "text": "What should be the content?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 454.5,
+      "end": 468.0,
+      "speaker": "PERSON_D",
+      "text": "Why don't we like make the content in words and then move to slide, right?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 468,
+      "end": 470.11,
+      "speaker": "PERSON_E",
+      "text": "Sure, yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 470.11,
+      "end": 472.41,
+      "speaker": "PERSON_E",
+      "text": "Sounds good.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 472.41,
+      "end": 482.0,
+      "speaker": "PERSON_E",
+      "text": "So do we use the same document we have been using?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 482,
+      "end": 487,
+      "speaker": "PERSON_B",
+      "text": " I think we can go directly onto Figma and right there.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 487,
+      "end": 489,
+      "speaker": "PERSON_E",
+      "text": " Oh yeah, alright.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 489,
+      "end": 496,
+      "speaker": "PERSON_C",
+      "text": " I can't open Figma on my computer so I need to do something.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 496,
+      "end": 498,
+      "speaker": "PERSON_E",
+      "text": " Yeah, you should like...",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 498,
+      "end": 500.17,
+      "speaker": "PERSON_B",
+      "text": "You might have to log in.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 500.17,
+      "end": 504.0,
+      "speaker": "PERSON_B",
+      "text": "It only lets you start writing if you log in",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 504,
+      "end": 508,
+      "speaker": "PERSON_C",
+      "text": " It says that my browser doesn't support WebGL",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "human"
+    },
+    {
+      "start": 508,
+      "end": 515,
+      "speaker": "PERSON_E",
+      "text": "Yeah I'll try with Safari",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 525,
+      "end": 526.71,
+      "speaker": "PERSON_C",
+      "text": "Okay.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 526.71,
+      "end": 539.0,
+      "speaker": "PERSON_C",
+      "text": "Okay, yeah I got it to work as well.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 545,
+      "end": 578.96,
+      "speaker": "PERSON_B",
+      "text": "I don't know if weight sensor is a thing so let me just search it up",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 578.96,
+      "end": 588.78,
+      "speaker": "PERSON_E",
+      "text": "I guess like we could also do it with the physical button like",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 588.78,
+      "end": 591.06,
+      "speaker": "PERSON_E",
+      "text": " oh well",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 591.06,
+      "end": 597.44,
+      "speaker": "PERSON_E",
+      "text": "we would have like it depends what we want to do with the weight",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 597.44,
+      "end": 615.6,
+      "speaker": "PERSON_E",
+      "text": "but if we only want to see, if the clothes is there, or not like we could just use a button that presses to the the the closet uh stick or the",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 618.08,
+      "end": 625.36,
+      "speaker": "PERSON_C",
+      "text": " yeah yeah but isn't that weight plate page weight based as well yeah but but just like",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 625.36,
+      "end": 630.72,
+      "speaker": "PERSON_E",
+      "text": " a button that is like like binary it's like closed or not",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human"
+    },
+    {
+      "start": 634,
+      "end": 642.24,
+      "speaker": "PERSON_C",
+      "text": "like just wait like we would need to manually push the button",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 642.24,
+      "end": 660.08,
+      "speaker": "PERSON_E",
+      "text": "no no it's it's like a button but it's in underneath the LOCATION_36 hook so that if the cloth is there it presses the uh the the weight of the cloud presses the the the button down",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 661.28,
+      "end": 664.3,
+      "speaker": "PERSON_C",
+      "text": "but the LOCATION_36 weight doesn't",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 664.3,
+      "end": 666.96,
+      "speaker": "PERSON_C",
+      "text": "yeah that could be a fine line",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 666.96,
+      "end": 673.79,
+      "speaker": "PERSON_C",
+      "text": "yeah but yet that that is the only idea that we can use if there's no weights",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 673.79,
+      "end": 675.12,
+      "speaker": "PERSON_C",
+      "text": "yeah but like i",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 680.12,
+      "end": 700.44,
+      "speaker": "PERSON_E",
+      "text": " I guess like weight sensor is a thing, but...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 702.56,
+      "end": 703.48,
+      "speaker": "PERSON_B",
+      "text": " Oh, I like this one.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 710.32,
+      "end": 711.21,
+      "speaker": "PERSON_D",
+      "text": "I thought about the data.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 711.21,
+      "end": 711.32,
+      "speaker": "PERSON_D",
+      "text": "So.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 711.32,
+      "end": 728.08,
+      "speaker": "PERSON_B",
+      "text": " Casey, could you read out loud what you think about the Dataflow?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 728.08,
+      "end": 736.32,
+      "speaker": "PERSON_D",
+      "text": "Oh, first I want to make it bigger but I'm not used to Figma",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 736.32,
+      "end": 741.2,
+      "speaker": "PERSON_B",
+      "text": " Oh, I'll make it big.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 746.4,
+      "end": 754.16,
+      "speaker": "PERSON_D",
+      "text": "So the first, the client downloads today's schedule via STT so",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 763.28,
+      "end": 765.1,
+      "speaker": "PERSON_D",
+      "text": "So the backend extracts and parses the text, tagging activities such as meetings, experiments, or outdoor events.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human"
+    },
+    {
+      "start": 765.1,
+      "end": 784.9,
+      "speaker": "PERSON_D",
+      "text": "And then the back-end retrieves weather data from an API, processes perceived temperature, precipitation, and wind information.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 784.9,
+      "end": 798.9,
+      "speaker": "PERSON_D",
+      "text": "And then using those two informations, the back end calculates acceptable range of the key point is the warmth and before formality from each weather and the schedule date. So",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "human"
+    },
+    {
+      "start": 798.9,
+      "end": 811.41,
+      "speaker": "PERSON_D",
+      "text": "The each outfit databases are composed with several components.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 811.41,
+      "end": 821.74,
+      "speaker": "PERSON_D",
+      "text": "And those includes the warmth and formality degrees.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 821.74,
+      "end": 823.54,
+      "speaker": "PERSON_D",
+      "text": "And also, yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 823.54,
+      "end": 839.91,
+      "speaker": "PERSON_D",
+      "text": "So by calculating the adding those warmth and formality, we can decide each combination's warmth and formality.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 839.91,
+      "end": 852.44,
+      "speaker": "PERSON_D",
+      "text": "So those two things will decide the minimum level of the warmth and formality values.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 852.44,
+      "end": 870.86,
+      "speaker": "PERSON_D",
+      "text": "So in the end of calculating combinations, you can get rid of the combinations that do not suit these values.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 870.86,
+      "end": 894.22,
+      "speaker": "PERSON_D",
+      "text": "and then uh i think like this can be uh in the in the future like some uh fashion store can sell the smart LOCATION_36 with their clothes so like just 가정하는게 뭐죠?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 899.66,
+      "end": 899.76,
+      "speaker": "PERSON_B",
+      "text": "Assume?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 907.94,
+      "end": 912.37,
+      "speaker": "PERSON_D",
+      "text": "just assuming that kind of production already exists.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 912.37,
+      "end": 923.72,
+      "speaker": "PERSON_D",
+      "text": "So we can just say that the user did not have to hard-code their close information, but it's already given when they buy from somewhere.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 923.72,
+      "end": 942.94,
+      "speaker": "PERSON_D",
+      "text": "So those and also the LOCATION_36 is only like each LOCATION_36 has the like 고유한 ID.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 942.94,
+      "end": 945.28,
+      "speaker": "PERSON_B",
+      "text": " Specific ID.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 945.28,
+      "end": 951.78,
+      "speaker": "PERSON_D",
+      "text": "Yeah, so those hangers have each closed information.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 951.78,
+      "end": 976.28,
+      "speaker": "PERSON_D",
+      "text": "And then. Just we by using those informations, we just tried to make GPT-AI to calculate the combination or give it based on given rules. So and then we just showed the result.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 992.58,
+      "end": 1014.08,
+      "speaker": "PERSON_E",
+      "text": "Yeah, maybe we should add to the data flow that like not just the use case but also like adding the clothes to the system which is not what the user does but like we as developers do so maybe that we should add that to the data flow as a like separate thing so like um i have",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1014.08,
+      "end": 1058.4,
+      "speaker": "PERSON_E",
+      "text": "no idea how to use figma but okay uh yeah so So like this, maybe some may be we should like have data flow as a title and then like have during usage here and then like configuration or something like that in here so",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1067.12,
+      "end": 1083.08,
+      "speaker": "PERSON_B",
+      "text": "wait guys um it's a different thing but i'm i'm wondering so right now",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 1083.08,
+      "end": 1096.88,
+      "speaker": "PERSON_B",
+      "text": "it's about the experiment that we're participating i'm getting um your voices to my earphone um but does this recording still record all of your voices have you guys tried this before",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1096.88,
+      "end": 1106.44,
+      "speaker": "PERSON_B",
+      "text": "like if you ever hear from your airpods and record the zoom meeting does it record all of your voices too",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1106.44,
+      "end": 1111.04,
+      "speaker": "PERSON_B",
+      "text": "I'm suddenly getting worried yeah",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1111.04,
+      "end": 1119.62,
+      "speaker": "PERSON_C",
+      "text": "I think it should unless there's some setting somewhere that like demands it",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1119.62,
+      "end": 1126.18,
+      "speaker": "PERSON_E",
+      "text": "but I think it works, it should work",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1126.18,
+      "end": 1133.12,
+      "speaker": "PERSON_E",
+      "text": "if it doesn't it's not like our fault",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1133.12,
+      "end": 1137.78,
+      "speaker": "PERSON_C",
+      "text": "so yeah because it could also be so that it doesn't record our voices even if you didn't have your earphones",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1137.78,
+      "end": 1139.34,
+      "speaker": "PERSON_C",
+      "text": "that has happened to me as well yeah",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1139.34,
+      "end": 1142.52,
+      "speaker": "PERSON_D",
+      "text": "should we like stop the recording and check and restart",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1142.52,
+      "end": 1151.24,
+      "speaker": "PERSON_B",
+      "text": "so in that case we have to open up another zoom because the only way i can check is by leaving stoping",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1151.24,
+      "end": 1164.16,
+      "speaker": "PERSON_C",
+      "text": "yeah i think it's fine this way yeah in case it doesn't record then we just like send a message that it didn't record and it should be fine since we'll have many meetings",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1164.16,
+      "end": 1179.2,
+      "speaker": "PERSON_C",
+      "text": "and we will probably be exceeding the five hour that like not deadline but limit anyway that we will have enough discussions and so I think it shouldn't be a problem.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1179.66,
+      "end": 1182.5,
+      "speaker": "PERSON_C",
+      "text": "But I hope that it works.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 1183.64,
+      "end": 1184.32,
+      "speaker": "PERSON_B",
+      "text": "Let me, Google.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 1184.32,
+      "end": 1194.08,
+      "speaker": "PERSON_C",
+      "text": "I think Zoom is better than the Teams in this sense that it records even if you have-",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1194.08,
+      "end": 1201.68,
+      "speaker": "PERSON_D",
+      "text": " Well, my Zoom is about to end in 10 minutes.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1208.64,
+      "end": 1208.74,
+      "speaker": "PERSON_B",
+      "text": "why don't we just switch now",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1208.74,
+      "end": 1226.16,
+      "speaker": "PERSON_C",
+      "text": "yeah yeah we can switch yeah let's do that okay",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1231.68,
+      "end": 1241.3,
+      "speaker": "PERSON_B",
+      "text": "Morgan, can you do it? Because I think Viano is typing something on our Figma and I have to check the recording.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 1241.3,
+      "end": 1251.34,
+      "speaker": "PERSON_B",
+      "text": "And I think Sohyun used that for this one. Thanks. Thank you.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    }
+  ]
+}

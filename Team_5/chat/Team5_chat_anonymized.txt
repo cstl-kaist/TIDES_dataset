@@ -1,0 +1,546 @@
+[Team 1] AI Interaction 님과 카카오톡 대화
+저장한 날짜 : 2025-12-23 17:45:22
+
+--------------- 2025년 10월 22일 수요일 ---------------
+Casey님이 Riley님, Jordan님, Dakota님, Morgan님을 초대했습니다.
+[Casey] [오전 11:42] Hello!
+[Riley] [오전 11:46] Hi!
+[Jordan] [오전 11:46] hi!
+[Morgan] [오전 11:46] Hi!!
+[Riley] [오전 11:47] If you have any ideas for the project, lets share them and we can vote for the best one
+[Riley] [오전 11:51] We could also meet up next week to discuss the project. I'll create a calendar system for everyone to mark their availabilities
+[Riley] [오전 11:59] [LINK]
+[Riley] [오후 12:01] I also put the following weeks monday as an option so thats on the next page in the calendar
+[Casey] [오후 12:16] Thank u so much!
+[Riley] [오후 4:06] Seems like next tuesday 10/28 is ok for everyone 4:30 - 6:00. Ill reserve us a room from the Library
+[Casey] [오후 5:52] thank u!
+--------------- 2025년 10월 27일 월요일 ---------------
+[Dakota] [오후 2:58] I was going to email <Group collaborative conservation data> manager. But before that, i just wanted to make sure  that @Riley @Jordan both currently don't have Korean bank account and also don't have plan to create new one!
+[Dakota] [오후 2:58] Cause in the requirements, there were condition that all members should have Korean bank account to recevie compensation
+[Dakota] [오후 2:58] 사진
+[Jordan] [오후 3:02] I'm trying to open an account, but I don't think Riley is able to open one since he does not have a phone number that is linked to his arc...
+[Dakota] [오후 3:04] oh ok!
+--------------- 2025년 10월 28일 화요일 ---------------
+[Jordan] [오후 2:32] Hi! For today's meeting Riley reserved room 2A from the main Library. Let's meet there at 16.30^^
+[Casey] [오후 2:41] see u guys soon!
+[Dakota] [오후 4:32] [EMAIL]
+[Morgan] [오후 4:32] [EMAIL]
+[Casey] [오후 4:33] [EMAIL]
+--------------- 2025년 10월 29일 수요일 ---------------
+[Riley] [오전 9:33] [LINK]
+[Riley] [오전 9:33] Heres scheduling for the next meeting
+[Riley] [오전 10:40] 사진
+[Riley] [오전 10:40] It works!
+[Casey] [오전 11:07] nice!!
+[Morgan] [오후 12:20] I’m sorry I miss the class today🥲 Can you share the feedback from professor??
+[Dakota] [오후 1:12] He said, regard with the magic sphere, it's lack of physical interaction. Only the led vibration output are not enough, so physical input interaction seems to be added.
+Am I right??
+[Morgan] [오후 1:25] Thank you! I'm also curious about feedback about interaction closet and pocketmon! Was there a specific idea he liked? 
+[Riley] [오후 1:50] He said that pokemon is too mechanically hard to do with hardware and too simple with its interactions. He seemed to like the smart hanger tho
+[Morgan] [오후 2:43] Thank you :)
+[Casey] [오후 3:16] Also @Morgan for the magic sphere idea the professor wanted more physical interaction something more then led and vibration so by next meeting we need to bring ideas of how we can develop the physical aspect of the 2nd idea
+[Dakota] [오후 3:55] to develop the smart hanger, he also suggested that we can add weight sensor on the hanger and check whether the clothes are in the laundry which are unavailable
+[Dakota] [오후 4:02] so we are all available on monday 6-9pm. 6 or 7 which one is better?
+[Dakota] [오후 4:04] And also, are we going to prepare developed ideas about only 2 topics??; magic sphere and smart hanger. I didn't understand exactly whether we choosed to reject pocketmon idea
+[Riley] [오후 4:04] I think we should reject that since the professor said it was not as good as the other ones
+[Dakota] [오후 4:04] oh okay!!
+[Jordan] [오후 4:05] 6 is better!
+[Jordan] [오후 6:31] We reserved room 3A from the Library for 18-20 o'clock next Monday (aim is to finish in 1 hour, but we reserved it for 2 in case we need more time). 
+
+The goal of the meeting is to refine the hanger and orb ideas and then to make the PPT slides for Wednesday's class. 💻📝
+[Morgan] [오후 6:46] Thank you :) See you then!
+--------------- 2025년 10월 30일 목요일 ---------------
+[Morgan] [오후 1:54] I'm sorry I forgot having another zoom meeting on 6:30 next monday… Is it okay to change meeting time to 7:00~9:00??
+[Morgan] [오후 1:55] It means 19:00-21:00!
+[Riley] [오후 2:55] Its okay, maybe we could have the whole meeting in zoom
+[Casey] [오후 4:16] Works for me too
+--------------- 2025년 11월 1일 토요일 ---------------
+[Dakota] [오후 4:22] So are we going to meet in the Library? Or was it the zoom?
+[Casey] [오후 4:27] Hmm I think it was zoom
+[Dakota] [오후 4:28] Okay!! See you on monday!
+--------------- 2025년 11월 3일 월요일 ---------------
+[Dakota] [오전 10:00] Can you guys send me full English name?
+[Casey] [오전 10:03] Casey
+[Morgan] [오전 10:04] Morgan
+[Jordan] [오전 10:56] Jordan
+[Riley] [오전 10:57] Riley
+[Dakota] [오전 10:58] 안녕하세요!
+전산학부 석사과정 Lennox이라고 합니다.
+
+저희 실험에 관심을 가져주셔서 감사합니다.
+OT 세션을 시작으로 녹음을 진행하려고 합니다.
+아래 스프레드시트에 접속하셔서 최대한 많은 팀 멤버가 참여할 수 있는 시간 슬롯에 이름과 이메일을 적어주시길 바랍니다! (온라인으로 진행될 예정이며, 약 15분 간 진행될 예정입니다) 확인 후 메일로 줌 링크 전달드리겠습니다.
+[LINK]
+
+또한, 모든 팀원 분께서 첨부드린 2가지 Consent form 제출을 부탁드립니다. 전자서명, 혹은 출력 후 스캔해서 전달해주셔도 됩니다!
+
+감사합니다.
+Lennox 올림
+[Dakota] [오전 10:59] Thank you for your interest in our experiment. We plan to begin the recording with the OT session. Please access the spreadsheet below and write your name and email in a time slot that allows as many team members as possible to participate! (This will be conducted online and is expected to take about 15 minutes.) Once confirmed, we will send the Zoom link via email.
+[Casey] [오전 10:59] Let's decide on the time in today's meeting
+[Dakota] [오전 11:12] I asked him to do the 15min OT in the beginning of our meeting at 7pm today!
+[Casey] [오전 11:57] Ohh nice!
+[Casey] [오전 11:57] Thank u for organizing!
+[Jordan] [오후 12:02] Thank you! 
+[Dakota] [오후 1:25] 파일: [Tech University_IRB_Form_23]Consent Form for Payment (1).docx
+[Dakota] [오후 1:25] 파일: 04. (Collection) 인간대상연구피험자동의서(Prof. Drew_Lennox) (Collab2Accum) (1).hwp
+[Dakota] [오후 1:26] Also, we kindly ask all team members to submit the two attached consent forms. You can either sign them electronically or print them out, sign, and then scan them back to us!
+[Dakota] [오후 1:27] please upload those two consents on this group chat!
+[Casey] [오후 1:37] [LINK]
+메시지가 삭제되었습니다.
+[Casey] [오후 1:38] lets make the ppt here tonight!
+[Morgan] [오후 2:51] 파일: 인간대상연구피험자동의서_Morgan.hwp
+[Morgan] [오후 2:55] 파일: [Tech University_IRB_Form_23]Consent for Payment _Morgan.docx
+[Dakota] [오후 6:53] Zoom 회의 참가
+[LINK]
+
+회의 ID: 884 2960 4357
+암호: 688940
+[Riley] [오후 7:19] Do we continue in the same zoom call or different one
+[Casey] [오후 7:19] 파일: [Tech University_IRB_Form_23]Consent Form for Payment (1).pdf
+[Dakota] [오후 7:19] let's do the different one
+[Dakota] [오후 7:19] but
+[Dakota] [오후 7:19] we have to fill out the googleform
+[Dakota] [오후 7:19] for the first meeting so whydon't we start at
+[Dakota] [오후 7:19] 7:25?
+[Dakota] [오후 7:28]  [LINK]
+[Dakota] [오후 7:33] google drive: [LINK]
+survey: [LINK]
+[Dakota] [오후 7:33] 톡게시판 '공지': google drive: [LINK]
+survey: [LINK]
+[Morgan] [오후 8:01] [LINK]
+[Casey] [오후 8:42] see you guys on wednesday!
+[Casey] [오후 8:42] also dont forget the survey
+[Dakota] [오후 8:42] Oh thanks! I almost forgot
+[Casey] [오후 8:42] 파일: 04. (Collection) 인간대상연구피험자동의서(Prof. Drew_Lennox) (Collab2Accum) (1).hwp
+[Casey] [오후 8:43] Dakota here is file 1
+[Casey] [오후 8:43] and file 2
+[Casey] [오후 8:43] sorry for sending it seperately
+[Dakota] [오후 8:46] It's ok!
+[Riley] [오후 8:47] We should do the survey again for this meeting!
+[Riley] [오후 8:47] Ah didnt see this
+[Dakota] [오후 8:49] Actually I wanted to visualize the hardware that I  explained. Is that would be too much??
+[Jordan] [오후 8:50] [LINK]
+Here is a link for scheduling the next meeting. It would be good to start setting up the coding for the project then, so maybe an in person meet would be best.
+[Jordan] [오후 8:52] 사진
+[Jordan] [오후 8:53] Riley is doing a 3d model sketch of the hangers
+[Casey] [오후 8:54] wowwww
+[Casey] [오후 8:54] you are so fast!!!
+[Dakota] [오후 8:54] Yeah
+[Dakota] [오후 8:54] That's really great
+[Casey] [오후 8:54] do u have a lot of experience with 3d modeling ??
+[Dakota] [오후 8:54] Actually im trying to do the mechanism part
+[Dakota] [오후 8:55] 사진
+[Dakota] [오후 8:55] hanger using the spring mechanism
+[Casey] [오후 8:56] Interesting
+[Casey] [오후 8:56] Is it to make it stretch?
+[Dakota] [오후 8:59] yes, when it is 눌리면(smaller) then switch is turned on
+[Casey] [오후 9:00] Wow that sounds interesting!
+[Dakota] [오후 9:46] 사진
+[Dakota] [오후 9:46] i did the rought modeling
+[Dakota] [오후 9:47] 사진
+[Dakota] [오후 9:48] and the main mechanism of the switch button is like this
+[Dakota] [오후 9:48] i'm not sure these modeling images are suitable for the wednesday presentation
+[Dakota] [오후 9:53] 사진
+[Dakota] [오후 9:55] also it will be quite difficult to make unbulky 
+[Jordan] [오후 10:04] That seems really cool! We can talk to the professor on Wednesday about our different ideas of how to make the the project work seamlessly and hopefully he can help.
+[Dakota] [오후 10:06] Should I add the image in the slide or just leave it as a additional reference image?
+[Riley] [오후 10:40] You can add it, more visuals the better
+[Casey] [오후 11:28] Riley! ur 3d modeling looks so good that it looks like u copied from the internet lol
+[Casey] [오후 11:28] when we present lets make sure to mention that u 3d printed it
+[Casey] [오후 11:29] *modeled
+--------------- 2025년 11월 5일 수요일 ---------------
+[Jordan] [오전 8:54] Could everyone answer this so we could agree on when to have the next meeting?
+[Morgan] [오전 9:25] I have a personal meeting this afternoon to fix the schedule in the future, so I think I can answer it after 4 p.m. after the meeting. Is that okay? I'm sorry..
+[Riley] [오전 9:35] I think that wiresless communication is oretty hard to pull off within the scope of this course, amd would cost much. I have been developing the idea i had about using electric circuits to detect the hangers.
+
+This would require only one arduino and each hanger would close a circuit from its own pin to its own analog/digital pin. We can put the leds to the hangers so that it can be lit up. 
+
+In addition we could use resistors to identify each hanger. Each hanger could have a different resistor and when the circuit is close, the analog/digital pins will be able to know which hanger is which.
+
+This would allow rearranging the hangers, and it wouldnt be as strict to the placement as in my original idea. The hangers not in use, could be put to the side of the main rack, so the system would know what cloth is missing
+[Casey] [오전 10:07] i uploaded the ppt!
+[Dakota] [오전 10:07] oh that makes sense! maybe arduino with lots of analog pins will work
+[Casey] [오전 10:08] yeah i would like to listen to it in more detail when we get team meeting time!
+[Jordan] [오전 10:15] that's exactly what me and Riley were thinking!
+[Dakota] [오전 10:21] can somebody confident in english do the presentation??
+[Riley] [오전 10:22] Me and Jordan can speak but if anyone wants to join of course
+[Dakota] [오전 10:35] are we going to come up all together??
+[Casey] [오전 10:37] I think that is a good idea
+[Casey] [오전 10:52] i think we are off to a good start!
+[Casey] [오전 10:53] also i think using switch can make the project much similar!
+[Casey] [오전 10:53] simpler*
+[Riley] [오전 10:59] I think circuit is the simplest idea, since with switch the placement of the hanger is very strict
+--------------- 2025년 11월 6일 목요일 ---------------
+[Morgan] [오전 12:50] I'm sorry for checking late. I think we can have meeting on next Monday 7-9 P.M.!! What about having meeting at 414 in the Department of Industrial Design?
+[Jordan] [오전 8:39] Sounds good!
+--------------- 2025년 11월 10일 월요일 ---------------
+[Dakota] [오후 7:44] https://www.coupang.com/vp/products/6671710790?itemId=15352148096&vendorItemId=82572378652&pickType=COU_PICK&q=%ED%94%8C%EB%9D%BC%EC%8A%A4%ED%8B%B1+%EC%98%B7%EA%B1%B8%EC%9D%B4&searchId=d22358a25777558&sourceType=search&itemsCount=36&searchRank=7&rank=7&traceId=mht0l2hq
+[Casey] [오후 8:14] https://www.coupang.com/vp/products/1676362802?itemId=2856014459&vendorItemId=85803393820&pickType=COU_PICK&q=%EC%98%B7%EA%B1%B8%EC%9D%B4+%ED%96%89%EA%B1%B0&searchId=4cf511474336655&sourceType=search&itemsCount=36&searchRank=2&rank=2&traceId=mht0fc2o
+[Jordan] [오후 8:28] What Riley talked about at the end of the meeting were uml diagrams and object oriented programming.
+[Riley] [오후 9:08] Remember the form!
+--------------- 2025년 11월 11일 화요일 ---------------
+[Dakota] [오전 9:10] plz send me 7100won for each person!
+[Jordan] [오전 9:12] wasn't it 3550won per one person? 😅
+[Dakota] [오전 9:35] ㅐoh
+[Dakota] [오전 9:35] My mistake😂😂
+[Casey] [오후 6:02] 사진
+[Casey] [오후 6:02] They came!
+[Casey] [오후 6:02] It's so noticeable
+[Dakota] [오후 6:12] ㅋㅋㅋ yeah
+[Dakota] [오후 6:12] 2 of them both came
+--------------- 2025년 11월 12일 수요일 ---------------
+[Dakota] [오전 11:31] I'm sorry, I have an urgent assignment so it will be difficult to attend to pick up the materials. I will prepare the cs part as best as I can until the Friday cs zoom meeting. Sorry again🥲🥲
+--------------- 2025년 11월 15일 토요일 ---------------
+[Casey] [오전 10:29] Join Zoom Meeting
+[LINK]
+
+Meeting ID:  843 2423 4993
+Passcode: mX5BVC
+
+
+
+
+[Casey] [오전 10:29] this is for @Dakota @Morgan 
+[Dakota] [오전 10:36] git config --global user.name "Your Name"
+git config --global user.email "[EMAIL]"
+
+--------------- 2025년 11월 17일 월요일 ---------------
+[Riley] [오후 4:22] What is the safety video we need to watch to use the lab? We tried to do new member education but its not abailable to us for some reason
+[Casey] [오후 4:32] https://safety.kaist.ac.kr/portal/main.do
+[Casey] [오후 4:33] 사진
+[Casey] [오후 4:33] go into the top blue button "lab safety management system"
+[Casey] [오후 4:35] 사진
+[Casey] [오후 4:35] go to lab safety eduaction tab and onlone education and select/watch 3 videos!
+[Jordan] [오후 5:03] thank you!
+[Riley] [오후 5:18] @Casey do you know what is the voltage drop of the neopixels we'll use? We need that to calculate the resistors properly
+[Casey] [오후 5:40] It needs 5V!
+--------------- 2025년 11월 18일 화요일 ---------------
+[Morgan] [오후 4:03] Casey and I are at 215!
+[Dakota] [오후 4:03] I'm on the first floor! Sorry
+[Jordan] [오후 6:06] remember to fill the survey!
+--------------- 2025년 11월 19일 수요일 ---------------
+[Riley] [오후 1:41] So yeah i think right now we have two options:
+
+Option 1: Using neopixel
+So right now we are using two arduinos for detecting the hangers. Using neopixels would top this to three arduinos, since we'll need one for controlling arduino and where the node 16 is running. The problem is making the codes talk with each other using internal server. Another problem is that this way we CANNOT put the neopixels to the hanger itself, because then it would need five contact points with different wires. I dont think this is realistic.
+
+Option 2: Using LED
+Using led is significantly easier and we could proceed as planned. It wont look as good tho, but at least we can have the light on the hanger
+[Riley] [오후 1:42] TLDR; we cannot put neopixel to hangers anyways. Also it requires plenty of techical knowledge and especially time to make the system work
+[Riley] [오후 1:42] So what do you think
+[Jordan] [오후 1:52] I'd vote for using LEDs since having the lights on the hangers was a core idea or ours. On top of that I think Riley might be the only one with the technical skills to make the the two systems required to communicate with each other work.  To then make the neopixels work would be very hard and with the available time for this project it might even be impossible.
+
+Doing this would increase Riley's workload substantially, which would make the distribution of the work among our group very unfair.
+--------------- 2025년 11월 20일 목요일 ---------------
+[Dakota] [오후 6:07] what about redistributing the working load in hardware??
+--------------- 2025년 11월 24일 월요일 ---------------
+[Casey] [오후 4:59] im uploading some options for reading club. we can decide tmr
+[Casey] [오후 4:59] @Dakota @Morgan pls share ur articles too
+[Casey] [오후 4:59] https://cacm.acm.org/opinion/ai-fatigue-reflections-on-the-human-side-of-ais-rapid-advancement/
+[Casey] [오후 5:00] https://cacm.acm.org/blogcacm/why-nietzsche-matters-in-the-age-of-artificial-intelligence/
+[Dakota] [오후 5:53] https://cacm.acm.org/opinion/ai-and-accessibility/
+[Dakota] [오후 5:54] Main theme of this article is: AI has the potential to greatly improve the lives of people with disabilities, but it also carries several ethical risks.
+[Morgan] [오후 10:56] https://cacm.acm.org/news/the-ai-deskilling-paradox/
+--------------- 2025년 11월 25일 화요일 ---------------
+[Riley] [오후 3:24] We got neopixel to work! We'll demo it today for you
+[Casey] [오후 3:28] Wowwww
+[Casey] [오후 3:28] Nice!!!!!!!
+[Riley] [오후 5:22] export NVM_DIR=~/.nvm
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+[Casey] [오후 6:00] @Dakota https://cacm.acm.org/opinion/ai-fatigue-reflections-on-the-human-side-of-ais-rapid-advancement/
+[Casey] [오후 6:00] this is the article we chose
+[Casey] [오후 6:00]  pls be prepared to talk about it in class!
+[Casey] [오후 6:05] [LINK]
+[Casey] [오후 6:05] @Dakota @Morgan pls feel this in for next meeting
+[Casey] [오후 6:05] we need to upscale the product!
+--------------- 2025년 11월 26일 수요일 ---------------
+[Jordan] [오후 12:06] we can use a common ground for all of the hangers now since we changed to having 1 strip of neopixel, so there is only need for 11 wires plus neopixel's wires!
+[Jordan] [오후 12:07] we decided on 10 hangers having 5 pixels each as the best layout
+[Casey] [오후 3:21] @Dakota @Morgan 저희 셋이 다 되는 시간이 없네요..? 어떻게 해야할까요?
+[Dakota] [오후 8:01] 한명이 코드 front end랑 통합 작업하고 다른 두명이 하드웨어 하는것 어떨까요?
+[Dakota] [오후 8:02] 하드웨어 upscale 하는게 파이프에 알루미늄이랑 전선 배치하고 옷걸에 알루미늄이랑 저항 배치하는 작업 하는것 맞죠?
+[Dakota] [오후 8:06] 사진
+[Dakota] [오후 8:07] We would like to request that at least one person from each team participate in the 'Transcription Quality Check' task.  
+Our research team is currently transcribing the audio you submitted, and each team member is asked to review their team's transcription to ensure that (1) the spoken words are accurately converted into text, and (2) the speakers are correctly matched.  
+At least one person from each team can participate, and participants will be compensated 35,000 KRW per hour of work.
+[Dakota] [오후 8:07] Is there anyone who wants to do this??
+[Casey] [오후 8:18] 네 맞아요
+[Casey] [오후 8:19] 음 근데 제가 이해한게 맞다면 그 부분 바이노가 대면에서 돌어와서 한다고 한것 같아요!
+[Jordan] [오후 9:38] Me and Riley thought it would be best to have the hardware up and running before starting the integration. I did the functions for lighting up the correct hanger/neopixel based on given index today, so if you guys can put the rack together by Tuesday we can start looking into integration during our next meeting.
+[Casey] [오후 9:47] What do u mean by integration?
+[Jordan] [오후 9:50] I meant integrating the front end and LLM code with the hardware code.
+[Casey] [오후 9:51] Ohh got it
+[Casey] [오후 9:52] Right now we are trying to find a time where we can do the hardware together but we couldnt find a time where we can all work together 
+[Casey] [오후 9:52] By we I mean Morgan and sohyun
+[Casey] [오후 9:58] 제가 스케줄을 바꿔서 토요일 저녁 9-12시 어떠신가요?
+[Casey] [오후 9:58] @Dakota @Morgan 
+[Morgan] [오후 10:08] 저는 좋습니다!
+[Dakota] [오후 10:09] 네 저도 가능합니다!
+[Casey] [오후 10:19] 넵 산디동 수업 강의실에서 뵈요!
+[Jordan] [오후 11:23] Me and Riley probably won't be able to reply on Saturday evening so if you run into trouble with testing on the neopixel you guys can just build the hardware onto the rack and test with a led to see that each of the circuits conducts. But hopefully it'll work also outside of Riley's computer. 😅
+[Casey] [오후 11:25] Did u guys make changes to the code or the hardware today in class? If not I think it will work fine since we made it work on my laptop last meeting
+[Jordan] [오후 11:42] ^ I added some functions, but we think it should not interfere. Today when we demoed in class Riley needed to install firmata once again from node-pixel website for it to work on his laptop, so there might be problems with that again.
+[Casey] [오후 11:43] Ohh can u send me the firmata code for the neo pixel?
+[Riley] [오후 11:45] https://www.npmjs.com/package/node-pixel
+
+Here are the instructions
+[Casey] [오후 11:46] Thanks! The hardware is at the back of the class right?
+[Riley] [오후 11:51] Yes! I think your number 1 priority is to make the rack and hangers work so if you don't manage to get the system running, you can just use a multimeter to check if the rack and hangers connect
+[Casey] [오후 11:54] We will do our best to make the rack and hangers work!
+[Casey] [오후 11:54] Have fun in Country-East!
+--------------- 2025년 11월 28일 금요일 ---------------
+[Casey] [오후 4:23] @Dakota @Morgan 안녕하세요! 혹시 두분중에 산디동이신 분 있으신가요? 저희 알루미늄 붙일 테이프 아우디에서 꺼내야할것 같은데...
+[Morgan] [오후 4:29] 헉 저는 지금 수업을 듣고 있어서 어려울 것 같아요 ㅜㅜ절연테이프 같은 거 말씀하시는 걸까요??
+[Dakota] [오후 4:31] 저도 지금 학교 밖에 있어서 어려울 것 같은데요..
+[Dakota] [오후 4:31] 안되면 쿠팡으로 시키면 내일까지 올 것 같은데 그렇게할까요?
+[Casey] [오후 4:33] 아니요! 3m 같은 양면테이프이여야될것 같은데
+[Casey] [오후 4:33] 제가 이따가 다시 그럼 산디동 가서 챙겨놓을께요 굳이 이거때문에 돈 안써도될것 같아요!
+[Dakota] [오후 4:34] 넵 감사합니다
+[Morgan] [오후 4:39] 아하 감사합니다!!
+--------------- 2025년 11월 29일 토요일 ---------------
+[Casey] [오후 9:01] 산디동 1층입니다! 5분안에 갑니당!
+--------------- 2025년 11월 30일 일요일 ---------------
+[Casey] [오후 2:20] @Dakota Dakota님 생각해보니까 저희 내일 수업시간에 feedback이라고 되어 있는데 이때도 작업할 시간주는것 같은데 혹시 3d프린팅 내일 수업시간에 가져와주실수 있나요?
+[Dakota] [오후 2:21] 넵넵!
+[Casey] [오후 2:21] 감사합니다!
+[Dakota] [오후 2:22] 사진 3장
+[Dakota] [오후 2:25] This is what we did last night. To enlarge the contact surface, we printed out small pieces and attached to the hanger!
+--------------- 2025년 12월 1일 월요일 ---------------
+[Casey] [오전 10:03] Dakota님 오늘 수업 오시나요?
+[Dakota] [오전 10:04] 네 ㅜ 5분안에 도착합니다
+[Casey] [오전 11:33] @Jordan @Riley hey guys we finished up scaling the hardware!
+[Casey] [오전 11:34] Are u guys available tmr 4-6 in our usual meeting time?
+[Casey] [오전 11:34] We should connect the hardware to the ardurino and finish up the software
+[Riley] [오전 11:35] Yes, we can meet then
+[Jordan] [오전 11:36] Thank you for doing the hardware, looks great! 
+--------------- 2025년 12월 2일 화요일 ---------------
+[Dakota] [오후 3:54] Are we seeing in the Classroom?
+[Casey] [오후 5:41] - Connect LLM to Arduino
+- Automatically speak outloud. 
+- Connect two ardunio
+- Lift clothes
+
+[Morgan] [오후 6:29] @Riley I forgot to get back my usb hub…
+[Jordan] [오후 6:34] we are still in the Classroom! should we leave it here?
+[Morgan] [오후 6:37] Yes, please put the USB hub on the side of the bookshelf where our luggage is stored! It might be confusing, so I would appreciate it if you could take a picture and send it to me!
+[Jordan] [오후 6:38] 사진
+[Jordan] [오후 6:38] it's on the bookshelf now
+[Morgan] [오후 6:38] Thank you!
+[Jordan] [오후 6:39] Riley could not get the two arduinos to work together and we can't really bring everything home to keep trying, so we will come to class tomorrow to try again.
+--------------- 2025년 12월 3일 수요일 ---------------
+[Riley] [오전 8:46] We won't come to class today, i dont think it will be of use to us
+--------------- 2025년 12월 4일 목요일 ---------------
+[Dakota] [오후 4:31] So, are we going to prepare the hardware parts and the main code structure part(which was the part that i said i will prepare) until Saturday meeting in the afternoon?
+[Dakota] [오후 4:31] Just asking to make sure the schedule
+[Casey] [오후 4:33] I think so, is there any updates on connecting the two arduino or connection LLM to the arduino?
+[Jordan] [오후 4:40] We are currently working on it. Riley got the two arduinos to work after a lot of fighting. There are issues with the hanger hardware since the hangers are very unreliable with conducting.
+[Dakota] [오후 4:42] Oh lots of progress! Thanks a lot for your works!
+[Jordan] [오후 4:46] We'll try to get the LLM connection working tomorrow, but we can't currently do the check for when a hanger is lifted (choosing clothes), since the conducting is so unreliable that the system would think a lot are lifted. We can all think about how to solve this together on Saturday.
+--------------- 2025년 12월 5일 금요일 ---------------
+메시지가 삭제되었습니다.
+[Jordan] [오후 3:07] The system works now, but the hanger detection is very poor because some of the hangers don't touch the rack properly
+[Jordan] [오후 3:08] Tomorrow we firstly need to fix the rack and think about how to proceed from there.
+[Casey] [오후 3:15] Got it thanks for the update!
+[Casey] [오후 5:24] [LINK]
+--------------- 2025년 12월 6일 토요일 ---------------
+[Morgan] [오후 4:01] Is it right that we're meeting at 215?
+[Dakota] [오후 4:04] i think so
+[Dakota] [오후 4:04] 18:00 right?
+[Morgan] [오후 4:05] That's right! I actually came here now because I mistook the time 😅
+[Dakota] [오후 4:11] ㅋㅋㅋ ㅠㅠ
+[Dakota] [오후 4:11] see you soon!
+[Riley] [오후 5:55] Me and Jordan will be 10 minutes late
+[Dakota] [오후 6:20] 1. Start Program
+    1. returnHangers(Update clothes dataset list)
+    2. start chat (add llm instructions - default prompt)
+2. Chat Loop
+    1. inputListener: ~~liftHangerListener(button),~~ userInputListener(button), EndProgram(button) → 지금은 cli로 구현(추후 html로)
+        1. ~~if liftHangerListener~~
+            1. ~~addPrompt.user(”user lifted up ~. recommend other clothes that will suit on ~.”)~~ 
+            2. go to getAnswer
+        2. if userInputListener(Button)
+            1. audioRecord
+            2. STT
+            3. addPrompt.user(”user input”)
+            4. go to getAnswer
+        3. if EndProgram
+            1. exit Loop
+    2. getAnswer (structured output - clothes list & response text)
+    3. output
+        1. audio(tts, play)
+        2. led(lightHanger)
+--------------- 2025년 12월 7일 일요일 ---------------
+[Jordan] [오후 1:14] Bad news.. We cannot use a html page for the ui, because it would be WAY too complicated for the user, since it is not possible to save files through code when using a webpage.
+
+Me and Riley will instead do a terminal interface, where pressing space starts the recording and also stops it, so no other steps are required.
+[Riley] [오후 1:23] Is it normal that groq gives connection error 50% of the time i try to use it
+[Casey] [오후 1:56] I think that is also intuitive to use! Thank you!
+--------------- 2025년 12월 8일 월요일 ---------------
+[Casey] [오전 11:38] button, fixing the prompt, lifting up, modifying main, wire organizing,  
+[Casey] [오전 11:47] button - Casey
+fixing the prompt - Dakota
+lifting up - Jordan
+modifying main, - Riley
+wire organization - Morgan
+demo video scenario - Morgan
+[Jordan] [오전 11:49] meeting on Wednesday 10-12 (class hours) AND demo video on Friday 10-11.30
+[Casey] [오전 11:55] Riley can u push the most updated code from today's class?
+[Casey] [오전 11:57] @Dakota @Morgan  Lennox님께서 이메일이 왔는데 Dakota이 12월 7일 음성 업로드 하셨나요? 저희 미팅중에 음성파일 내지 말자고 한것들도 있어서 12월 7일차는 제출하는건지 안하는건지 궁금합니다!
+[Dakota] [오후 12:04] 저희 셋이서 한거는 녹음 지웠구요
+12/6에 다같이 토요일에 만났던 녹음본은 지금 업로드 중입니다!
+[Jordan] [오후 12:06] Me and väinö forgot to fill the survey after our meeting on Saturday and only filled out the survey yesterday on the 7th so maybe that is why they mixed up the dates, but hopefully it'll be fine after uploading the audio file.
+[Dakota] [오후 12:08] Yeah im uploading the 12/6 meeting recording file, which was the meeting last saturday
+[Jordan] [오후 12:30] he pushed now!
+[Casey] [오후 12:31] Thanks!
+[Riley] [오후 10:40] We exceeded groq tokens so currently on a timeout from deving for 3 hours. Hopefully this doesnt happen during the demo. We'll have to spare our tokens
+[Riley] [오후 10:42] But other than that, newmain now works with all newest features. I switched from loop based system to an event based one since that suits our needs better
+[Dakota] [오후 11:19] wow
+[Dakota] [오후 11:20] sounds great!
+--------------- 2025년 12월 9일 화요일 ---------------
+[Casey] [오후 4:20] @Riley hey Riley im trying to run the src file to add the button but im getting an error running the main file because I dont have the groq api key. could u send what that is?
+[Dakota] [오후 4:24] That is what I made, using my individual api. Can you comment the groq part and test it?
+[Casey] [오후 4:25] okay ill try commenting it out
+[Casey] [오후 4:28] 사진
+[Casey] [오후 4:29] do you know why if i press space to record this error occurs?
+[Riley] [오후 5:59] No idea. Try running newMain since that is our new main. I added evenr there for pressing the button so you shouldnt have to touch that file. Just modify the hardware/arduino.js for the button. Example for how to call the event is in the button_emulator.js i did in order to test the new main
+[Casey] [오후 10:50] 사진
+[Casey] [오후 10:51] i modified the newMain and the arduino.js file so that it recognized the button when i press it. problem that im facing is it knows that im pressing it but for some reason the recording does not start.
+[Casey] [오후 10:54] i think its because of the way newmain is written right now..? it goes directly to getting the weather for some reason..
+[Casey] [오후 10:59] i tried doing it since 4pm..and this is how far i got to. i think i need you guys help in tmrs meeting. hopefully it doesnt take long since its recognizing the pressing..
+--------------- 2025년 12월 10일 수요일 ---------------
+[Casey] [오전 10:06] @Dakota @Morgan r u guys coming?
+[Morgan] [오전 10:13] Yes I’ll arrive in 3 minutes..Sorry😭😭
+[Dakota] [오전 10:26] Oh.. im sorry.. I stayed up all night for other assignment and woke up right now...
+[Dakota] [오전 10:27] I can go there until 11am, are u guys still working on it?
+[Morgan] [오전 10:37] Yes we will still working on it!
+[Riley] [오후 7:07] The rack is still very unstable and i cannot make it any more better than this via code. We need to fix it with aluminim foil, to make the contact points round instead of flat
+[Jordan] [오후 7:12] Lifting hangers now works well code-wise, but is unstable due to the rack.
+--------------- 2025년 12월 11일 목요일 ---------------
+[Dakota] [오전 1:51] do we have to do the survey for the wed morning meeting?
+[Casey] [오전 2:03] I did!
+[Dakota] [오후 12:41] 사진
+[Dakota] [오후 12:42] Can u guys send me the student numbers?
+[Jordan] [오후 12:57] [STUDENT_ID] for me and [STUDENT_ID] for Riley
+[Casey] [오후 12:58] [STUDENT_ID] Casey
+[Morgan] [오후 12:59] [STUDENT_ID] Morganㄴ
+[Jordan] [오후 5:27] We are now trying to fix the rack at 215, so if anyone has time feel free to join
+[Jordan] [오후 5:30] We have been trying for 2 hours and no quick fixes work, so we will now try to use foil instead of tape for all contact points other than ground. The sticky part of the conducting tape seems to be a problem for conducting properly and accurately, along with the hangers being unstable.
+[Riley] [오후 6:51] So we just worked on the project for four hours straight. Now the recognition of the hangers works because we completely re-did the rack. We used foil because that was the only way to have relisble recognition. We still need to fix some of the hangers. Lets do that tomorrow and hope we still have time to film.
+[Riley] [오후 6:52] @Dakota can you do and test the prompt by tomorrow so that we dont have to spend time on that. We are on a tight schedule
+[Dakota] [오후 6:53] okay i'll do that before the meeting tomorrow
+--------------- 2025년 12월 12일 금요일 ---------------
+[Riley] [오전 10:17] @Dakota will you come to the meeting now
+[Jordan] [오전 11:31] We will have a new meeting to film tomorrow from 1 to 3pm. Is that ok with you @Dakota? Could you let us know how things are going with the prompt? That is the only thing we need to fix before the video.
+[Casey] [오후 12:58] @Morgan Morgan could u check if ux studio on the 3rd floor is available to use from 1pm to 3pm tmr? U can check in the audi lounge. Also if it is possible we need to get the card to open it tmr. I have a meeting from now so I cant check until at least 5 30
+[Morgan] [오후 1:00] Do I have to visit Audi Lab and ask Hyun Young? I have a part-time job until 4 o'clock today and I have a class until 7 o'clock..
+[Casey] [오후 1:01] Yeah, the room can be reserved in person
+[Morgan] [오후 1:27] I have a class until 7 p.m., so I think it will be difficult for me. The Audi Lab is open until 6 o'clock, so I think someone else should do it or suyeon should go after the meeting 🥲
+[Jordan] [오후 1:31] Me and Riley already left campus and can't go today
+[Dakota] [오후 1:51] I can check it. I'll go there by 3pm and leave the message.
+
+I'm so sorry everyone.. These days my day and nights are changed, i overslept again. 
+
+I'm available 1-3pm tommorrow. I'll bring some snacks and drinks tommorow for the apologize...
+
+I updated the prompt part, it worked with only using the description.
+[Dakota] [오후 1:51] 사진
+[Dakota] [오후 1:51] 사진
+[Dakota] [오후 1:52] 사진
+[Dakota] [오후 1:52] 사진
+[Dakota] [오후 1:53] i have tested out 4 senarios and the response properly considered the weather and the schedule.
+[Casey] [오후 3:36] My meeting got postponed 
+[Casey] [오후 3:36] So I could book the room
+[Dakota] [오후 3:39] I came to the audio lab
+[Riley] [오후 6:36] I now mergee and the system should work! Fingers crossed
+[Casey] [오후 6:41] I booked the room from 1 to 3!
+[Casey] [오후 6:41] We should carefully move our project from the 2nd floor to the 3rd
+--------------- 2025년 12월 13일 토요일 ---------------
+[Morgan] [오후 12:57] I'm afraid I'll be a little late… I'll arrive in 10 minutes🥲🥲
+[Dakota] [오후 1:05] I'm on the first floor
+[Casey] [오후 1:09] Come to 4th floor!
+[Jordan] [오후 3:03] Me and Riley are available for the zoom meet after 19 on Tuesday
+[Dakota] [오후 3:31] What about before 17?
+[Dakota] [오후 3:32] Or Monday is also fine
+[Jordan] [오후 4:57] I don't think we will be able to meet before 17 on Tuesday. Monday after 18 should be ok.
+[Jordan] [오후 5:02] How do we distribute the compensation from the group conversation study? Me and Riley could take our amounts in cash by Wednesday next week, since we leave Country-Central after that. A better alternative for us would be Paypal, since that way it is possible to pay us in euros later, after you receive the final compensation.
+[Casey] [오후 5:44] can we meet monday during class time?
+[Casey] [오후 5:44] i have another meeting at night
+[Riley] [오후 5:44] Me and Jordan are not available
+[Casey] [오후 5:44] i personally dont have Paypal does Dakota or Morgan have that?
+[Casey] [오후 5:44] ohh
+[Dakota] [오후 5:54] Me too I don't have paypal
+[Casey] [오후 5:54] [LINK]
+[Casey] [오후 5:54] lets do when to meet
+[Casey] [오후 5:54] do you know how much we are getting after tax?
+[Casey] [오후 5:55] i think we should give Jordan and Riley in cash on wednesday
+[Casey] [오후 7:54] can u guys feel this in?
+[Casey] [오후 7:54] fill*
+[Jordan] [오후 11:18] 9-9.30am on Monday works for everyone, and that should be enough time to quickly go through the presentation and fill the last survey. 
+[Dakota] [오후 11:23] okay! through zoom right?
+[Dakota] [오후 11:25] can you guys share the video and pictures of our project??
+[Casey] [오후 11:26] The one today?
+[Casey] [오후 11:26] I didnt edit it yet
+[Casey] [오후 11:26] Do u still want it?
+[Casey] [오후 11:26] Sounds good
+[Dakota] [오후 11:26] oh after the edit please!!
+[Dakota] [오후 11:27] if there's pretty pictures of the project
+[Dakota] [오후 11:27] i just want to keep it
+[Casey] [오후 11:27] Ill do it on Tuesday cause I have a final presentation Tuesday morning 
+[Casey] [오후 11:27] Ohh
+[Casey] [오후 11:27] I don't have pictures
+[Casey] [오후 11:28] Maybe we can take it in front of a white background
+[Dakota] [오후 11:28] okiee!!
+[Jordan] [오후 11:36] 사진
+[Jordan] [오후 11:36] 사진
+[Jordan] [오후 11:36] 사진
+[Jordan] [오후 11:36] 사진
+[Jordan] [오후 11:37] I had these, but we should definitely take some more on Wednesday!
+[Dakota] [오후 11:38] okiee!! thanks!
+--------------- 2025년 12월 14일 일요일 ---------------
+[Jordan] [오후 9:33] Me and Riley just updated our parts to the presentation. 
+--------------- 2025년 12월 15일 월요일 ---------------
+[Casey] [오전 12:43] Wow they are very detailed ill add my part too thank you!
+[Casey] [오전 12:44] See u guys at 9am
+[Casey] [오전 8:59] Join Zoom Meeting
+[LINK]
+
+Meeting ID:  821 5172 9966
+Passcode: qmChp8
+
+
+
+
+[Casey] [오전 9:20] 안녕하세요! Final Survey 및 Text message log 제출에 대해 안내드립니다. (1) Final Survey는 각자 제출하시는 것이 아니라 팀이 한 번 모이셔서 논의를 통해 한 번 제출해주시면 됩니다. 마지막 발표 후에 잠깐 시간 내서 해주시면 좋을 것 같습니다. 각 팀의 결과물에 대한 만족도, 그리고 팀이 어떤 단계를 거쳐 발전해왔는지를 확인하는 설문이에요! 각 팀에게 안내드린 transcription quality check 플랫폼에서 대화내용을 확인하시는게 도움이 될 것입니다. [LINK] (2) Text message log도 내용에 뭔가 문제가 있지는 않은지 확인하신 후 음성 파일을 제출하시던 링크에 그대로 올려주시면 감사하겠습니다! 팀플이 끝나시는대로 최대한 빨리 해주시고, 늦어도 12월 19일 (금)까지는 제출해주시길 바랍니다. 혹시 팀플 미팅이 그 이후에도 예정되어있는 경우는 가능한 빨리 저에게 알려주시면 감사하겠습니다.
+[Dakota] [오전 9:20] [LINK]
+[Dakota] [오전 9:21] [EMAIL]
+[Casey] [오전 9:30] @Morgan Morgan you are presenting the last part we added the names of where we are presenting u can check in the comments section in the slides
+[Morgan] [오전 11:04] I checked! I'm sorry I couldn't attend today's meeting🥲 I couldn't hear the alarm while I was working on the assignment until 5 o'clock... Thank you for your hard work during the semester! I'll prepare for my part of the presentation well
+--------------- 2025년 12월 16일 화요일 ---------------
+[Riley] [오후 3:47] Whats the total sum of money we'll get?
+[Casey] [오후 4:01] Ill ask!
+[Jordan] [오후 4:31] Thank you! 
+[Casey] [오후 4:31] I asked ill let u know when he replies 
+[Casey] [오후 6:35] 사진
+[Casey] [오후 6:35] We are each getting 78000won 
+[Casey] [오후 6:35] After tax
+[Casey] [오후 6:36] Im still communicating with the person about who is going to get ur experiment fee
+[Casey] [오후 6:36] So after he responds ill update u on who is going to give u guys the money out of the 3 of us!
+[Casey] [오후 6:39] Also, guys, I remember u guys said u are going to Tokyo after the semester ends. Japanese yen is cheaper than Korean won at least until a few days ago. U might want to check the exchange rate. So, you will get more in return if u exchange the Korean won to Japanese yen. Also Japanese subway don't take card so it would be good to have some cash with u when you go to Japan!
+[Casey] [오후 7:39] 사진 3장
+[Casey] [오후 7:39] Spot the difference!
+[Jordan] [오후 7:48] Thanks for letting us know!
+[Casey] [오후 9:17] video file exceeds the limit even if i compress it
+[Casey] [오후 9:17] will make a google drive
+[Casey] [오후 9:20] [LINK]
+[Casey] [오후 9:22] regarding this sohyeon and I will receive Riley's and Jordan's payment each so each one of us will bring 78000 and will delivery it to you guys in cash tmr! 
+[Jordan] [오후 10:48] Looks great, thank you for making this!!
+[Casey] [오후 10:49] Np!
+--------------- 2025년 12월 17일 수요일 ---------------
+메시지가 삭제되었습니다.
+[Dakota] [오후 2:46] 사진 7장
+[Dakota] [오후 2:48] Thank you everyone! I had so much fun working with you guys! Have a nice winter and hope to see you again😆
+[Morgan] [오후 2:50] Me too! It was a pleasure to be with you guys :) Have a great vacation!!
+[Jordan] [오후 2:58] Likewise! We made a great project! 🤩 Good luck with exams and happy holidays! ☃️
+[Casey] [오후 3:02] It was great working with you guys! I learned at lot! Have a great winter break and safe travels to Jordan and Riley!

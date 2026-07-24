@@ -1,0 +1,1169 @@
+{
+  "segments": [
+    {
+      "start": 18.18,
+      "end": 31.29,
+      "speaker": "PERSON_A",
+      "text": "Okay, then I'll share the screen and then we will briefly talk about what we are going to say tomorrow in the presentation.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 31.29,
+      "end": 34.48,
+      "speaker": "PERSON_A",
+      "text": "moment I will share my screen.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 34.48,
+      "end": 38.0,
+      "speaker": "PERSON_A",
+      "text": "Okay can you guys see the screen?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 39,
+      "end": 40,
+      "speaker": "PERSON_C",
+      "text": "Yes we can",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 41,
+      "end": 47,
+      "speaker": "PERSON_A",
+      "text": "Ah ok great. Then Remy and Morgan, can you guys uh start first?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 48,
+      "end": 79.02,
+      "speaker": "PERSON_C",
+      "text": "Yeah or maybe Remy can talk so I will briefly talk about our project. Uh, wait a minute please. I can talk, it's okay.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 79.02,
+      "end": 82.04,
+      "speaker": "PERSON_C",
+      "text": "Can you do the presentation?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 82.04,
+      "end": 83.99,
+      "speaker": "PERSON_C",
+      "text": "Then I will start.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 83.99,
+      "end": 101.7,
+      "speaker": "PERSON_C",
+      "text": "Our project is about the ripeness detections and for the intelligent object, the project is intelligent object recognition of that device for the visually impaired.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 101.7,
+      "end": 109.48,
+      "speaker": "PERSON_C",
+      "text": "So the device detects fruits ripeness for people with visual impairment.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 109.48,
+      "end": 119.09,
+      "speaker": "PERSON_C",
+      "text": "Main function is to detect fruits and assess ripeness and provide feedback like an image.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 119.09,
+      "end": 120.06,
+      "speaker": "PERSON_C",
+      "text": "But there",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 120.06,
+      "end": 141.74,
+      "speaker": "PERSON_C",
+      "text": "is something that people on the image and bananas, and we asked to the LLM what is this one and is it ripe can I eat then the LLM talked to us this is banana and there are some many brown spots and so it's an overripe",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 141,
+      "end": 144.19,
+      "speaker": "PERSON_C",
+      "text": "so recommend to it's not recommended to eat like this",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 144.19,
+      "end": 146.0,
+      "speaker": "PERSON_C",
+      "text": "so can you turn the next page.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 148.78,
+      "end": 176.78,
+      "speaker": "PERSON_C",
+      "text": "a little bit interaction flow just capture the first we use the camera sensors and there's Arduino where the camera sensor always 70 ah 7670 that captures object image, and TCS 3200 is the color sensor.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 177.42,
+      "end": 185.22,
+      "speaker": "PERSON_C",
+      "text": "We use two of these ones and capture the page of the not just like a photo take a photo with the fruit and the voice question the user speaks to to the microphone.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 185.22,
+      "end": 192.7,
+      "speaker": "PERSON_C",
+      "text": " That microphone sensor is MAX9814 and microphone input.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 192.7,
+      "end": 194.8,
+      "speaker": "PERSON_C",
+      "text": "What is this like fruit",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 194.8,
+      "end": 200.84,
+      "speaker": "PERSON_C",
+      "text": "is this like question, and data transfer to the Tech Corp and LLM?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 200.84,
+      "end": 210.59,
+      "speaker": "PERSON_C",
+      "text": "Maybe we use the laptop first, and after we can change the Raspberry Pi because there's nothing really different.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 210.59,
+      "end": 212.06,
+      "speaker": "PERSON_C",
+      "text": "Code is the same.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 212.06,
+      "end": 219.13,
+      "speaker": "PERSON_C",
+      "text": "And maybe we need more cost only with the Raspberry Pi, so we do the laptop first.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 219.13,
+      "end": 224.74,
+      "speaker": "PERSON_C",
+      "text": "And the laptop do the image data and color data and change the...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 226.58,
+      "end": 228.98,
+      "speaker": "PERSON_C",
+      "text": "LLMs make what is the fruits.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 229.74,
+      "end": 234.22,
+      "speaker": "PERSON_C",
+      "text": "And I get analysis and voice response that use the speaker.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 235,
+      "end": 238.24,
+      "speaker": "PERSON_C",
+      "text": "This is Banana and again the user asks, can I eat now?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 238.24,
+      "end": 241.0,
+      "speaker": "PERSON_C",
+      "text": "Then condition assessments that speaker again.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 241.78,
+      "end": 246.67,
+      "speaker": "PERSON_C",
+      "text": "And we can get the final response like this.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 246.67,
+      "end": 257.34,
+      "speaker": "PERSON_C",
+      "text": "And the next page, we use the hardware like this and camera and the color sensor and microphone.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 257.34,
+      "end": 259.56,
+      "speaker": "PERSON_C",
+      "text": "Yeah, that's all.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 259.56,
+      "end": 262.56,
+      "speaker": "PERSON_C",
+      "text": "And the next page is...",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 262.56,
+      "end": 267.52,
+      "speaker": "PERSON_C",
+      "text": "We can turn to the next page, I think.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 267.52,
+      "end": 271.3,
+      "speaker": "PERSON_C",
+      "text": "Yeah, then let's play with...",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 271.3,
+      "end": 275.48,
+      "speaker": "PERSON_C",
+      "text": "This page is not really finished",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 275.48,
+      "end": 281.76,
+      "speaker": "PERSON_C",
+      "text": "but software architecture we use the Whisper to STT speak to text.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 281.76,
+      "end": 287.84,
+      "speaker": "PERSON_C",
+      "text": "We use the whisper API and processing the image and color reasoning is using GPT-5",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 288,
+      "end": 293.67,
+      "speaker": "PERSON_C",
+      "text": "And the text-to-speech using OpenAI have a TTS API too.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 293.67,
+      "end": 298.0,
+      "speaker": "PERSON_C",
+      "text": "So we can use all of this one is possible.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 298.72,
+      "end": 303.45,
+      "speaker": "PERSON_C",
+      "text": "And here's the blank if you use the Raspberry Pi,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 303.45,
+      "end": 304.8,
+      "speaker": "PERSON_C",
+      "text": "there's blank.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 304.8,
+      "end": 306.45,
+      "speaker": "PERSON_C",
+      "text": "But I don't know,",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 306.45,
+      "end": 308.86,
+      "speaker": "PERSON_C",
+      "text": "we must suggest this one.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 308.86,
+      "end": 310.52,
+      "speaker": "PERSON_C",
+      "text": "Is it necessary?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 310.52,
+      "end": 312.52,
+      "speaker": "PERSON_C",
+      "text": "You think everyone...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 312.52,
+      "end": 331,
+      "speaker": "PERSON_C",
+      "text": "Raspberry Pi is expensive, but we can borrow. We can do, but the process is a little bit harder because we need another chip for the Rasberry Pi. So.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 332,
+      "end": 338,
+      "speaker": "PERSON_A",
+      "text": "Ah If we want to go with this idea, we can include it in the slide.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 338.1,
+      "end": 346.62,
+      "speaker": "PERSON_A",
+      "text": "But I think if we want to go with the second idea for the final project, I think we can just skip it and make it just concise.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 347.36,
+      "end": 348.6,
+      "speaker": "PERSON_A",
+      "text": "What do you guys think?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 350.02,
+      "end": 358.62,
+      "speaker": "PERSON_B",
+      "text": "I think it's because for the first representation, right?  We can propose everything to him to get his advice.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 359.48,
+      "end": 361.16,
+      "speaker": "PERSON_B",
+      "text": "Because right now we're also little bit",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 362,
+      "end": 367.74,
+      "speaker": "PERSON_A",
+      "text": "Yeah, but I'm also concerned that it might be long.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 367.74,
+      "end": 389.68,
+      "speaker": "PERSON_A",
+      "text": "So if we want to include this part using Raspberry Pi scenario, then maybe we can shorten this slide and make the minutes shorter so that it doesn't get too long, the presentation is not too long?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 389.68,
+      "end": 395.97,
+      "speaker": "PERSON_C",
+      "text": "there's nothing really changed with Raspberry Pi.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 395.97,
+      "end": 405.09,
+      "speaker": "PERSON_C",
+      "text": "We just asked the professor whether we use Raspberry Pi or just laptop.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 405.09,
+      "end": 412.54,
+      "speaker": "PERSON_C",
+      "text": "There's nothing really much changed with the presentation.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 412.54,
+      "end": 414.54,
+      "speaker": "PERSON_B",
+      "text": " Oh, these are just questions.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 414.54,
+      "end": 421.66,
+      "speaker": "PERSON_C",
+      "text": "We can ask the professor if we use the Raspberry Pi,",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 422.54,
+      "end": 431.26,
+      "speaker": "PERSON_C",
+      "text": "we can make a more excellent device but should that be necessary,",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 431.26,
+      "end": 433.66,
+      "speaker": "PERSON_C",
+      "text": "we can ask this one to the professor I think.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 434.3,
+      "end": 436.54,
+      "speaker": "PERSON_A",
+      "text": " Oh yeah, that sounds like a good idea.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 438,
+      "end": 453.01,
+      "speaker": "PERSON_C",
+      "text": "And Remy has a question to make the LLM detect the fruits, require the vision model? Yeah but in GPT-5 there's a vision model we had so there's no matter with that one",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 453.01,
+      "end": 454.0,
+      "speaker": "PERSON_C",
+      "text": "I think so.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 454,
+      "end": 467,
+      "speaker": "PERSON_A",
+      "text": "Yeah I think we can detect different kind of fruits if it's like not too many fruits just like couple of uh like apple and banana grape these three kinds then it should be fine",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 468.38,
+      "end": 471.89,
+      "speaker": "PERSON_C",
+      "text": "yeah so i think just we can ask the professor",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 471.89,
+      "end": 474.46,
+      "speaker": "PERSON_C",
+      "text": "we should we use the raspberry pi",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 475.74,
+      "end": 478.54,
+      "speaker": "PERSON_A",
+      "text": " okay yeah we can definitely ask ask him",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 481,
+      "end": 499.94,
+      "speaker": "PERSON_D",
+      "text": "so the raspberry pi is like a small computer like very bad computer so if if we have to make it like very seamless and like we have to cage it into one piece then we might use a raspberry pi but",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 499.94,
+      "end": 511.86,
+      "speaker": "PERSON_D",
+      "text": "if you just connect to the notebook and that's okay we don't have to use it and like If we use a vision model that's like pre-trained vision model, I think like we have to connect to the notebook.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 512.34,
+      "end": 518.67,
+      "speaker": "PERSON_D",
+      "text": "Raspberry Pi won't handle the vision model running like.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 518.67,
+      "end": 532.68,
+      "speaker": "PERSON_D",
+      "text": "It needs at least like better CPU or GPU, I think CPU might be okay, but Raspberry Pi wont't handle the visual model, maybe.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 536,
+      "end": 537.36,
+      "speaker": "PERSON_D",
+      "text": "We have to ask it",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "human"
+    },
+    {
+      "start": 537.36,
+      "end": 538.0,
+      "speaker": "PERSON_D",
+      "text": "I think.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 538,
+      "end": 553,
+      "speaker": "PERSON_A",
+      "text": "Yeah we can include that in our question list okay okay um if there's nothing to add on we'll move on to the second uh idea",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 556,
+      "end": 568.45,
+      "speaker": "PERSON_A",
+      "text": "so i renamed the idea originally it was the cable society but our idea changed a little bit so i named it the home gossip um it can be changed.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 568.45,
+      "end": 581.6,
+      "speaker": "PERSON_A",
+      "text": "You guys can suggest any uh names that you think are fun or good and wrote a little description it is an system of home objects that gossip and venter.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 581.6,
+      "end": 595.7,
+      "speaker": "PERSON_A",
+      "text": "And the main functions I followed the earlier format here The main functions are, I think these two are the main function, proximity-based interaction and dynamic",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 596.28,
+      "end": 598.42,
+      "speaker": "PERSON_A",
+      "text": " conversation generation through LLM",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 599.14,
+      "end": 611.61,
+      "speaker": "PERSON_A",
+      "text": "So I was going to put an image on this slide, but I think Jordan already already put it here and this image already well represents our idea.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 611.61,
+      "end": 620.28,
+      "speaker": "PERSON_A",
+      "text": "So I was going to ask him if we can use this, move this image to the earlier slide if that's okay?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 620.28,
+      "end": 623.7,
+      "speaker": "PERSON_D",
+      "text": " That could be okay.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 623.7,
+      "end": 629.2,
+      "speaker": "PERSON_A",
+      "text": " Yeah, and Jordan can you explain a little bit about the interaction flow?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 629.2,
+      "end": 636.56,
+      "speaker": "PERSON_D",
+      "text": "Okay, so interaction flow is like if we add the, if you just put the objects.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 636.56,
+      "end": 637.9,
+      "speaker": "PERSON_D",
+      "text": "Wait a second.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 637.9,
+      "end": 651.38,
+      "speaker": "PERSON_D",
+      "text": "So each object of NFC tag on the bottom, we have to put it and each sofa or chairs like furnitures, each furnitures will have the NFC reader.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 651.38,
+      "end": 659.61,
+      "speaker": "PERSON_D",
+      "text": "And those readers are going to be connected to Tech Corp or Raspberry Pi or something.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 659.61,
+      "end": 686.95,
+      "speaker": "PERSON_D",
+      "text": "like ESP S32 or something like that so the NFC tag attached through or any object if it goes up to the we will say sits on sofa or chair on the furniture the NFC reader will read the tag and it'll send the information of object and location like orange and sofa or strawberry and chair.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 686.95,
+      "end": 695.94,
+      "speaker": "PERSON_D",
+      "text": "And the Tech Corp will gather those information and send to the LLM about object and position.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 695.94,
+      "end": 702.82,
+      "speaker": "PERSON_D",
+      "text": "And then LLN will generate the conversation between them like the photo.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 702.82,
+      "end": 711.62,
+      "speaker": "PERSON_D",
+      "text": "And those conversations will send to the speaker and the speaker will play the conversation.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 714.72,
+      "end": 734.54,
+      "speaker": "PERSON_D",
+      "text": "So yeah, I think this one could be go to the previous slide, but that could be okay. I think if we can put this to the first slide and put here some more about software flow  or something, I  think.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 734.54,
+      "end": 735.5,
+      "speaker": "PERSON_D",
+      "text": "So that's one.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 735.5,
+      "end": 743.8,
+      "speaker": "PERSON_D",
+      "text": "And the next hardware components, it's the next slide and it's almost same",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 743.8,
+      "end": 748.0,
+      "speaker": "PERSON_D",
+      "text": "but we have to use Tech Corp Nano or ESP32S3.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 748.0,
+      "end": 760.23,
+      "speaker": "PERSON_D",
+      "text": "Well, it's kind of same thing and this has the role of collects and transmits NFC information to LLM and collects from the sensors.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 760.23,
+      "end": 769.76,
+      "speaker": "PERSON_D",
+      "text": "And then NFC reader and tag, like reader will just read the NFC tags and NFC text carries information.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 769.76,
+      "end": 774.98,
+      "speaker": "PERSON_D",
+      "text": "So tag carries object ID and reader carries location ID.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 774.98,
+      "end": 783.2,
+      "speaker": "PERSON_D",
+      "text": "And if reader detects the tag, it'll collect the object ID and send it to the Tech Corp.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 783.2,
+      "end": 787.18,
+      "speaker": "PERSON_D",
+      "text": "And we need a speaker. And this is same,",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 787.18,
+      "end": 817,
+      "speaker": "PERSON_D",
+      "text": "we need a laptop or Raspberry Pi, if we don't have to cage it and make it into embedded embedded like project products, if we dont have to make embedded interaction product like  we can just connect the laptop to it,   and the laptop will get IDs and send it to LLMs  and it'll generate  a conversation  and make a TTS into speaker",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 817,
+      "end": 818.48,
+      "speaker": "PERSON_D",
+      "text": "so that's all",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 818.48,
+      "end": 819.28,
+      "speaker": "PERSON_D",
+      "text": "I think",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 819.28,
+      "end": 827.02,
+      "speaker": "PERSON_A",
+      "text": "yeah Jordan also can you add  here the LED  the lights that we were talking about",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 827.02,
+      "end": 827.12,
+      "speaker": "PERSON_B",
+      "text": "oh yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 827,
+      "end": 829.64,
+      "speaker": "PERSON_A",
+      "text": "yeah if you can add that  that would be great",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 829.64,
+      "end": 831.18,
+      "speaker": "PERSON_D",
+      "text": " okay",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "human"
+    },
+    {
+      "start": 831.18,
+      "end": 839.22,
+      "speaker": "PERSON_A",
+      "text": "Yeah I think this is pretty much it um oh and did you have any questions uh to ask uh professor",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 842.58,
+      "end": 851.7,
+      "speaker": "PERSON_D",
+      "text": "saying maybe like the same thing raspberry pi do we have to make it an embedded product or it's okay to connect a laptop on the side like that",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 851.7,
+      "end": 855.06,
+      "speaker": "PERSON_A",
+      "text": " oh okay yeah then well that should be fine yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 857.62,
+      "end": 867.78,
+      "speaker": "PERSON_C",
+      "text": "  And then how about we change the slide to question is the last one and put all of the questions of the two projects.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 867.78,
+      "end": 868.94,
+      "speaker": "PERSON_A",
+      "text": "At the last slide?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 868.94,
+      "end": 870.42,
+      "speaker": "PERSON_A",
+      "text": "Did you say last slide.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 870.42,
+      "end": 881.3,
+      "speaker": "PERSON_C",
+      "text": " Yes, that's why we made a question part and after project 1 and 2 presentation and we ask all of them questions about this one because the Raspberry Pi is the same question but",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 881.3,
+      "end": 882.3,
+      "speaker": "PERSON_A",
+      "text": "Yeah. Yeah, yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 882.3,
+      "end": 883.8,
+      "speaker": "PERSON_C",
+      "text": " We'll do it all together.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 883.8,
+      "end": 884.3,
+      "speaker": "PERSON_A",
+      "text": " Mhm.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 887.3,
+      "end": 889.24,
+      "speaker": "PERSON_D",
+      "text": "Like this?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 889.24,
+      "end": 891.95,
+      "speaker": "PERSON_D",
+      "text": "Is that right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 891.95,
+      "end": 896.8,
+      "speaker": "PERSON_D",
+      "text": "You mean like this? Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 896.8,
+      "end": 897.3,
+      "speaker": "PERSON_C",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 899.3,
+      "end": 900.78,
+      "speaker": "PERSON_A",
+      "text": "Oh, yeah, you moved it.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 900.78,
+      "end": 901.3,
+      "speaker": "PERSON_A",
+      "text": "OK, yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 903.3,
+      "end": 910.7,
+      "speaker": "PERSON_C",
+      "text": "Yeah, and we chat with the question question all about this in here.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 912.1,
+      "end": 913.1,
+      "speaker": "PERSON_A",
+      "text": " Yeah, okay.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 919.9,
+      "end": 922.1,
+      "speaker": "PERSON_A",
+      "text": " Oh, thanks for moving the image.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "human"
+    },
+    {
+      "start": 942,
+      "end": 947,
+      "speaker": "PERSON_D",
+      "text": "We have to do this like a little bit like only finishing the presentation slide.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "human"
+    },
+    {
+      "start": 947.9,
+      "end": 957.88,
+      "speaker": "PERSON_A",
+      "text": " Yes, so there was no guideline about how long the presentation should be.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 957.88,
+      "end": 959.59,
+      "speaker": "PERSON_A",
+      "text": "I don't remember it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 959.59,
+      "end": 960.27,
+      "speaker": "PERSON_A",
+      "text": "I think,",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 960.27,
+      "end": 961.98,
+      "speaker": "PERSON_A",
+      "text": "was it five minutes?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "human"
+    },
+    {
+      "start": 964,
+      "end": 965,
+      "speaker": "PERSON_B",
+      "text": " Yeah, I think so.",
+      "utterance_type": "Active listening",
+      "annotation_source": "human"
+    },
+    {
+      "start": 965.42,
+      "end": 971.42,
+      "speaker": "PERSON_A",
+      "text": "Oh okay then we'll have to really quickly go through two projects that should be fine.",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 973.66,
+      "end": 982.14,
+      "speaker": "PERSON_A",
+      "text": "Okay then should we refine our presentation slides and then we can call off a meeting?",
+      "utterance_type": "Structuring",
+      "annotation_source": "human"
+    },
+    {
+      "start": 984.14,
+      "end": 984.3,
+      "speaker": "PERSON_B",
+      "text": " Yep.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 985.1,
+      "end": 991.34,
+      "speaker": "PERSON_A",
+      "text": " Okay great, then I'll start I'll stop the recording now.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    }
+  ]
+}

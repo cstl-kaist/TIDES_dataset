@@ -1,0 +1,976 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 17.44,
+      "speaker": "PERSON_B",
+      "text": " Hello, we're Team 4 and I'm Morgan, the first presenter.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 17.44,
+      "end": 28.58,
+      "speaker": "PERSON_B",
+      "text": "So today our team will present a project titled Proactive Prediction Risk Prediction at Intersection  based on Predictive Safety Measurement.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 28.58,
+      "end": 40.66,
+      "speaker": "PERSON_B",
+      "text": "So like we mentioned previously for the midterm presentation, our research targeted vulnerable  pedestrians, those who are easier to get injured and killed in car-dominated road spaces.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 40.66,
+      "end": 52.56,
+      "speaker": "PERSON_B",
+      "text": "And also we looked through how accident related research has evolved, and we can see that  until recent days it was mostly post-active safety analysis.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 52.56,
+      "end": 65.44,
+      "speaker": "PERSON_B",
+      "text": "This means that collisions occur and we run the analysis based on the data from that accident  and apply to the real world to prevent future accidents.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 65.44,
+      "end": 79.06,
+      "speaker": "PERSON_B",
+      "text": "The problem here is that accidents need to happen to prevent accidents, and even that  historical dataset might not be enough and sufficient for the research we want to conduct.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 79.06,
+      "end": 86.74,
+      "speaker": "PERSON_B",
+      "text": "Thankfully, due to the rise of different various sensors  and the development of the AI, we now",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 86.74,
+      "end": 89.02,
+      "speaker": "PERSON_B",
+      "text": " can collect the data in real time",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 89.02,
+      "end": 95.12,
+      "speaker": "PERSON_B",
+      "text": "and run an analysis to uncover hidden patterns  and potential risk.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 95.12,
+      "end": 104.38,
+      "speaker": "PERSON_B",
+      "text": "This not only can do post-active analysis  but enable proactive measures to enhance road safety  and reduce accidents.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 109.06,
+      "end": 112.06,
+      "speaker": "PERSON_C",
+      "text": " Hello, I'm Jordan, the second presenter.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 112.06,
+      "end": 117.06,
+      "speaker": "PERSON_C",
+      "text": " We reviewed previous proactive safety studies.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 118.06,
+      "end": 121.06,
+      "speaker": "PERSON_C",
+      "text": " Here are some representative papers.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 121.06,
+      "end": 130.06,
+      "speaker": "PERSON_C",
+      "text": " Actually through this table we can easily understand the process from data set to evaluation.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 136.56,
+      "end": 142.67,
+      "speaker": "PERSON_C",
+      "text": "actually for proactive system the evaluating matrix is important so let's focus on the evaluation.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 142.67,
+      "end": 146.78,
+      "speaker": "PERSON_C",
+      "text": "Actually in here there were five dominant metrics TTC PET and ADIS",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 146.78,
+      "end": 154.74,
+      "speaker": "PERSON_C",
+      "text": "actually they have their own limitation TTC and PET couldn't predict.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 154.74,
+      "end": 155.2,
+      "speaker": "PERSON_C",
+      "text": "RTTC",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 155.2,
+      "end": 161.96,
+      "speaker": "PERSON_C",
+      "text": " TTC and collision risk area can predict but the performance is not that good.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 161.96,
+      "end": 179.38,
+      "speaker": "PERSON_C",
+      "text": "With deep learning model we can perform well, or we can do perform well but it is hard to  be explained so we will introduce our predictive RTTC model for evaluating metrics.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 179.38,
+      "end": 190.82,
+      "speaker": "PERSON_C",
+      "text": "In summary, existing indicators like accuracy and explainability.  And also they didn't consider the vulnerable groups.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 190.82,
+      "end": 200.52,
+      "speaker": "PERSON_C",
+      "text": " So we want to introduce our system with high accuracy and also can be explained.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 200.52,
+      "end": 210.7,
+      "speaker": "PERSON_C",
+      "text": " And also we considered the pedestrian, vulnerable pedestrians like children in their field.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 210.7,
+      "end": 230.08,
+      "speaker": "PERSON_C",
+      "text": "We utilized the data from City-Central near the kindergarten so in this data there are  children and cyclists so we can also consider the vulnerable groups.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 230.08,
+      "end": 232.12,
+      "speaker": "PERSON_E",
+      "text": " I'm Casey, a third presenter.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 238.12,
+      "end": 247.42,
+      "speaker": "PERSON_E",
+      "text": "The overall system framework is the following stages,  video pre-processing and prediction  and potential risk evaluations.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 247.42,
+      "end": 260.02,
+      "speaker": "PERSON_E",
+      "text": "It performs pre-processing on the assistive data set  and predicts the arrival time of each object  in specific zones using an AI prediction model.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 260.02,
+      "end": 265.04,
+      "speaker": "PERSON_E",
+      "text": "And it then assesses the potential needs to determine  the data's transability.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 268.42,
+      "end": 275.48,
+      "speaker": "PERSON_E",
+      "text": "The video dataset pre-processing stage  proceeds to object detection and object tracking  segmentation stage.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 275.48,
+      "end": 286.9,
+      "speaker": "PERSON_E",
+      "text": "And first, object detection identifies our agent  in each frame and focusing on improving accuracy  while maintaining computational efficiency.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 286.9,
+      "end": 300.7,
+      "speaker": "PERSON_E",
+      "text": "And object tracking links this detection over time  and enduring temporal continuity  and consistent identities as objects move.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 300.7,
+      "end": 313.08,
+      "speaker": "PERSON_E",
+      "text": "And segmentation is applied to address inaccuracy  and that arise from bounding box-based processing  and providing more precise object representations.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 324.18,
+      "end": 327.32,
+      "speaker": "PERSON_E",
+      "text": " And the processed videos was obtained via CCTV, so requiring conversion from pixel coordinate to world coordinate.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 327.32,
+      "end": 346.78,
+      "speaker": "PERSON_E",
+      "text": "To achieve this we used 148 calibration points at 2 meters intervals along the road and using  this point as reference and OpenCV employed to perform perspective transform from pixel coordinate to world coordinate.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 346.78,
+      "end": 365.46,
+      "speaker": "PERSON_E",
+      "text": "The video-based dataset is defined as shown in the table,  specifically the risk level leveling defining a variable risk was set based on direct region  by one researcher and one undergrad student  throughout video observations.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 365.46,
+      "end": 373.46,
+      "speaker": "PERSON_E",
+      "text": "And on the tour of 2,058 trajectories were labeled  and three researchers conducted the validation process.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 377.46,
+      "end": 379.46,
+      "speaker": "PERSON_D",
+      "text": " So hi, my name is Riley.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 379.46,
+      "end": 408.14,
+      "speaker": "PERSON_D",
+      "text": "I'm coming here to present the definition  of how we level the video clips into three different conflict risk levels.  It's by traffic safety rules, so we define it into three levels. The first  level is risk level zero means like during the  scenarios there's only one pedestrian and there's no coming vehicles and the",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 408.14,
+      "end": 412.5,
+      "speaker": "PERSON_D",
+      "text": " normal conflict means that even though there is a vehicle coming in but the",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 412.5,
+      "end": 423.86,
+      "speaker": "PERSON_D",
+      "text": "pedestrian and the vehicle they wouldn't change their current behavior they will  just keep their original motion state to passing and severe conflict we define as",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 423.86,
+      "end": 437.95,
+      "speaker": "PERSON_D",
+      "text": "a risk level 2 it means that either the pedestrian or the vehicle  they need to decelerate or change or accelerate or change any of their current motion behavior in order to avoid the accidents.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 437.95,
+      "end": 439.02,
+      "speaker": "PERSON_D",
+      "text": "So, in order",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 439.02,
+      "end": 444.44,
+      "speaker": "PERSON_D",
+      "text": " to further validate the results and want to show, because what we want to",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 444.44,
+      "end": 448.48,
+      "speaker": "PERSON_D",
+      "text": " do is that we want protect the pedestrians before the crossing, we",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 448.48,
+      "end": 458.3,
+      "speaker": "PERSON_D",
+      "text": "want to send warnings before the crossings, so we need to define the areas  that when we need collect the data set, where we need to send information and when the interaction behaves.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 458.3,
+      "end": 459.36,
+      "speaker": "PERSON_D",
+      "text": "So in that way, we",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 459.36,
+      "end": 538.16,
+      "speaker": "PERSON_D",
+      "text": "do an area division rules we divide the area into four different areas so there  are area ones where the pedestrian is approaching to the crossroad and area  two where pedestrians will need to react they generally will react to the  crossing vehicles at at the at a area 2 and area 3 is the areas that generally  the pedestrian and the vehicle gonna have interactions. And area four is where  the vehicle is coming in. So this area is quite important because later on we're  gonna, according to each area, we have a different definition to them. So let's go  back to the original, like traditional ways of how we evaluate the  safety situation. So a very classical way of evaluating the pedestrian crossing  risk information is called post-encroachment time so it's very easy to  understand this kind of concept is like measuring the time differences of a  pedestrian and a vehicle crossing one conflict zones so as you can see like I  make an example here so as soon as you see this vehicle 353 and this",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 538.16,
+      "end": 547.66,
+      "speaker": "PERSON_D",
+      "text": " pedestrian 364 so when the pedestrian 36 for crossing these conflict areas so we",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 547.66,
+      "end": 552.52,
+      "speaker": "PERSON_D",
+      "text": " get a time one and when this vehicle's entering these conflict",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 552.52,
+      "end": 566.57,
+      "speaker": "PERSON_D",
+      "text": "areas we get the time two so the historical time differences between them  is going to be an indicator who shows how risk the scenario is so the lowest the value is, the higher the risk is.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 566.57,
+      "end": 577.68,
+      "speaker": "PERSON_D",
+      "text": "But generally this kind of information is obtained  afterwards which means that we have this information after their interactions occurred. So we cannot",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 577.68,
+      "end": 582.05,
+      "speaker": "PERSON_D",
+      "text": "know how the rigged scenario is after their interaction occurs.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 582.05,
+      "end": 615.16,
+      "speaker": "PERSON_D",
+      "text": "In that way if we want  to protect the pedestrian before they cross in the scenario, we hope to predict these  times so this is the main concept of our research here so we call it like a  predicted post encroachment time so the definition here is quite similar to the  previous that experiment but rather than rather than we just extract information  from the historical trajectory but we try to predict the time here for example",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 615.16,
+      "end": 622.58,
+      "speaker": "PERSON_D",
+      "text": " So as you can see also the pedestrian, I'm not so sure if it's clear, like the 364 here.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 622.92,
+      "end": 633,
+      "speaker": "PERSON_D",
+      "text": "So we hope to predict when the pedestrian will arrive at this 364 by a modeling,  an AI prediction methodology that's not so important here.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 633,
+      "end": 643.4,
+      "speaker": "PERSON_D",
+      "text": "But we also want to predict where the vehicles will enter,  these yellow blocks vehicles will entered these conflict zones.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 650.4,
+      "end": 650.78,
+      "speaker": "PERSON_D",
+      "text": " So by these predicted time differences, we can calculate what would be the future time differences that they are going to",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 657.36,
+      "end": 657.43,
+      "speaker": "PERSON_D",
+      "text": "cross these conflict zones.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 657.43,
+      "end": 657.64,
+      "speaker": "PERSON_D",
+      "text": "So this time difference is gonna be the indicator to represent the risk scenarios.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 663.92,
+      "end": 686.52,
+      "speaker": "PERSON_D",
+      "text": "So another better way to demonstrate this scenario, this situation  will be visualized in another ways. So as you can see like if a pedestrian is crossing from right to the left,  so we obtain the trajectory information when they are still in area 1.1 and  the same when they're collecting the information of the trajectory of the pedestrian at 1.11,  we can collect the trajectory  information of a vehicle at area 4.1.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 686.54,
+      "end": 691.9,
+      "speaker": "PERSON_D",
+      "text": " So with this kind of information you can easily predict when the vehicle gonna arrive",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 697.66,
+      "end": 702.17,
+      "speaker": "PERSON_D",
+      "text": "at this line to enter the conflict zone leaving the conflict zones and the pedestrian entering the conflict and leaving the conflict zones.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 702.17,
+      "end": 705.52,
+      "speaker": "PERSON_D",
+      "text": "With this kind of information we can calculate the time",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 705.52,
+      "end": 709.64,
+      "speaker": "PERSON_D",
+      "text": " differences they're entering and leaving their conflict zone. This kind of time",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 709.64,
+      "end": 718.8,
+      "speaker": "PERSON_D",
+      "text": "difference is going to represent the risk scenarios in the future. The  next stage is we are going to present the results that we have so here comes",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 718.8,
+      "end": 720.99,
+      "speaker": "PERSON_A",
+      "text": "to our next presenters.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 720.99,
+      "end": 726.32,
+      "speaker": "PERSON_A",
+      "text": "Hi, I'm Peyton, who is going to explain the research and",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 726.32,
+      "end": 727.8,
+      "speaker": "PERSON_A",
+      "text": "the convolution parts.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 727.8,
+      "end": 731.64,
+      "speaker": "PERSON_A",
+      "text": "So these research are from our models, so we use the four",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 731.64,
+      "end": 741.47,
+      "speaker": "PERSON_A",
+      "text": "models named HA, the historical average, LSTM, the long short-term memory, GRU, the gated recurrent unit, and transformer.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 741.47,
+      "end": 742.86,
+      "speaker": "PERSON_A",
+      "text": "As you guys see in",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 742.86,
+      "end": 759.9,
+      "speaker": "PERSON_A",
+      "text": "the tables. The LSTM models show the best performance for all categories,  the location and model, and RMSE and MAE, which mean Root Mean Squared Error",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 759.9,
+      "end": 768.42,
+      "speaker": "PERSON_A",
+      "text": " and Mean Absolute Error except for the Q equals zero location for the cyclist.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 768.42,
+      "end": 776.78,
+      "speaker": "PERSON_A",
+      "text": " So this table shows that the cyclists are easier to predict but kids are harder to predict.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 778.42,
+      "end": 785.78,
+      "speaker": "PERSON_A",
+      "text": " For the next, we compare the performance metrics in area 4.1 and 4.2.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 785.78,
+      "end": 803.42,
+      "speaker": "PERSON_A",
+      "text": "As shown in the tables, the values of the area 4 point 1 have the better  predict rather than the area for 0.2. Since the area",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 803.42,
+      "end": 813.98,
+      "speaker": "PERSON_A",
+      "text": "for 0,1 has some kind of these straightforward  behavior but the bakery area for  0. 2 is harder to predict since it's curve shape.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 813.98,
+      "end": 821.26,
+      "speaker": "PERSON_A",
+      "text": "And then we validated the performance of the risk evaluation methods.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 821.26,
+      "end": 832.56,
+      "speaker": "PERSON_A",
+      "text": "We combined the enumeration technique with a 10-fold cross  validation to find the most effective threshold and counter limits.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 832.56,
+      "end": 846.32,
+      "speaker": "PERSON_A",
+      "text": "This performance matrix applies for the Q equals 2 locations, showing in the tables that there is no influence of the classification in the closer area.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 846.32,
+      "end": 856.8,
+      "speaker": "PERSON_A",
+      "text": "In  In the tables, the F1 scores for without class and with class does not show a significant difference.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 856.8,
+      "end": 876.74,
+      "speaker": "PERSON_A",
+      "text": "But in the further area, it looks as if there is a significant improvement for the F2 scores.  0.72 for without class, but 0.7534 for the weak class.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 876.74,
+      "end": 890.74,
+      "speaker": "PERSON_A",
+      "text": "But the risky situations of others and cyclists are well recognized by referring to the record  scores for the closer area and further area.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 890.74,
+      "end": 902.44,
+      "speaker": "PERSON_A",
+      "text": "But the performance for kids is sensitive, which shows over than 0.5 in recall score  but still not accurate enough for the risk situation evaluation.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 906.5,
+      "end": 911.24,
+      "speaker": "PERSON_D",
+      "text": " So here I would like to present a demo that our final algorithm reached.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 911.58,
+      "end": 915.64,
+      "speaker": "PERSON_D",
+      "text": " So let's focus on this predetermined 6-7-4.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 920.7,
+      "end": 923.72,
+      "speaker": "PERSON_D",
+      "text": " So I'm going to show you guys how this algorithm works when the pedestrian is approaching to the intersection and the vehicle is coming in.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 923.72,
+      "end": 927.4,
+      "speaker": "PERSON_D",
+      "text": "So when the pedestrians is,",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 927.4,
+      "end": 930.54,
+      "speaker": "PERSON_D",
+      "text": "let me play this video.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 930.54,
+      "end": 940.36,
+      "speaker": "PERSON_D",
+      "text": "When the pedestrian approaches, we have a range that we decide that if our indicators  inside this range, the risk scenario is detected.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 940.36,
+      "end": 943.4,
+      "speaker": "PERSON_D",
+      "text": " So let's replay these videos again.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 943.4,
+      "end": 948.1,
+      "speaker": "PERSON_D",
+      "text": " So you can see when this pedestrian is coming, we detect this kind of indicator.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 948.1,
+      "end": 951.02,
+      "speaker": "PERSON_D",
+      "text": " It's inside this range.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 951.02,
+      "end": 960.8,
+      "speaker": "PERSON_D",
+      "text": "So when it's inside in this range, then we know that the pedestrian gonna have a risk  like before he reached with the vehicle.",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 960.8,
+      "end": 966.72,
+      "speaker": "PERSON_D",
+      "text": "Like when the pedestrian is at this stage, it has already detected he gonna have  a risk with this vehicle.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 966.72,
+      "end": 988.29,
+      "speaker": "PERSON_D",
+      "text": "And as you can notice, this pedestrian, he's playing a phone, so he didn't notice  to coming vehicles. So in that way, we have this information that is predicted so we want  we could utilize this information for further implementation such as sending the pedestrian  the warning information or sending the brake information to the vehicle to do the yielding behavior.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 988.29,
+      "end": 991.61,
+      "speaker": "PERSON_D",
+      "text": "So let's make a summary of this research.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 991.61,
+      "end": 994.2,
+      "speaker": "PERSON_D",
+      "text": "So, in this research, we propose",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 994.2,
+      "end": 1005.26,
+      "speaker": "PERSON_D",
+      "text": "traffic measures that we aim to evaluate the vulnerable pedestrian potential risk in real time. So we call it like PPET which is based on the arrival",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 1005.26,
+      "end": 1039.82,
+      "speaker": "PERSON_D",
+      "text": "time prediction and it reach a higher performances in real-time and in addition  now we also classify pedestrian group into three different pedestrian groups, we call them kids, adults, and cyclists. And one thing need to claim is  that this research doesn't focus on how sort of algorithm we use, it's a  concept of when we try to predict the potential risk, how we can  integrate it with traditional safety theory with combination of the current",
+      "utterance_type": "Knowledge Transfer",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Knowledge Transfer"
+    },
+    {
+      "start": 1039.82,
+      "end": 1041.45,
+      "speaker": "PERSON_D",
+      "text": "AI prediction algorithm.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1041.45,
+      "end": 1044.36,
+      "speaker": "PERSON_D",
+      "text": "As you can see, we use long short-term memory, we",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1044.36,
+      "end": 1058.26,
+      "speaker": "PERSON_D",
+      "text": "use historical average as a comparison, we used transformer, they are all very  basic AI models and data-driven models they could be replaced by any kinds of SOTA models that currently have.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1058.26,
+      "end": 1061.94,
+      "speaker": "PERSON_D",
+      "text": "So it doesn't limit on those models that we",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1061.94,
+      "end": 1068.06,
+      "speaker": "PERSON_D",
+      "text": " provided, so that's our claim. So the current application of our methodology is",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 1068.06,
+      "end": 1072.68,
+      "speaker": "PERSON_D",
+      "text": " that we feel it would significantly benefit the pedestrian safety",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1072.68,
+      "end": 1106.7,
+      "speaker": "PERSON_D",
+      "text": "through this kind of proactive measures and we can send an alert to pedestrians or we can send the information to the coming vehicles for braking and we also believe that this kind of indicator it could be offers  urban planners and policymakers further insights of the hotspots of where  the pedestrian and the vehicle could have a risk at the intersection so with  these hotspot a better strategy to a design of traffic and a design  safety intersection geometry would be provided.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 1106.7,
+      "end": 1110.8,
+      "speaker": "PERSON_D",
+      "text": " Thank you for listening our presentation and waiting for your questions.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    }
+  ]
+}

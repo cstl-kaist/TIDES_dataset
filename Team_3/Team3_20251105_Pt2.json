@@ -1,0 +1,4404 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 2.88,
+      "speaker": "PERSON_B",
+      "text": "Then I'll focus mainly on #5",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면 나는 5번만 위주로 생각할게",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 2.88,
+      "end": 4.5,
+      "speaker": "PERSON_C",
+      "text": "But it seems like it'll have to be done pretty intensely",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 좀 근데 좀 빡세게 해야 될 것 같아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 4.5,
+      "end": 5.76,
+      "speaker": "PERSON_A",
+      "text": "#5 seems like it'll be intense",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 5번은 근데 빡셀 것 같아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 5.76,
+      "end": 7.62,
+      "speaker": "PERSON_A",
+      "text": "Then each of us takes one intense task",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "그럼 각자 빡센 걸 하나씩 가져가",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 7.62,
+      "end": 8.35,
+      "speaker": "PERSON_A",
+      "text": "You take #5,",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "너 5번 가져가",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 8.35,
+      "end": 9.5,
+      "speaker": "PERSON_A",
+      "text": "you take the weight",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 너 가중치 가져가",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 9.5,
+      "end": 10.88,
+      "speaker": "PERSON_A",
+      "text": "Then give me one intense thing",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "나 그럼 빡센 것  뭐 하나 줘",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 10.88,
+      "end": 11.76,
+      "speaker": "PERSON_C",
+      "text": "Do everything.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 다 해",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 11.76,
+      "end": 13.64,
+      "speaker": "PERSON_B",
+      "text": "But there isn't one",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 없어",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 13.64,
+      "end": 14.92,
+      "speaker": "PERSON_B",
+      "text": "But from my view, there isn't one",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 내가 봤을 때 없어",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 14.92,
+      "end": 16.82,
+      "speaker": "PERSON_B",
+      "text": "Other than that, there's only the experiment summary",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그 외에는 실험 정리밖에 없어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 16.82,
+      "end": 20.1,
+      "speaker": "PERSON_B",
+      "text": "Or would you like to handle something like that, older sister? The graph?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 아니면 누나가 그런 걸 맡을래? 그래프?",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 20.9,
+      "end": 22.3,
+      "speaker": "PERSON_C",
+      "text": "The graph should only appear after the results come out",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그래프는 결과 나와야 하지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 22.3,
+      "end": 25.86,
+      "speaker": "PERSON_C",
+      "text": "Don't we have to complete our analysis first?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 우리가 분석을 완료해야 나오잖아",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 25.86,
+      "end": 28.38,
+      "speaker": "PERSON_B",
+      "text": "Oh wait, we haven't finished the analysis yet?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 아 우리 아직 분석 다 안 했어?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 28.5,
+      "end": 36.34,
+      "speaker": "PERSON_C",
+      "text": "So, so actually, I just brought this up quickly among ourselves, so...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 그러니까 나는 지금 사실 급하게 우리끼리 얘기한거라서",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 36.34,
+      "end": 38.9,
+      "speaker": "PERSON_C",
+      "text": "I'm not sure if these are the numerical values that can fix it",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 이것을 fix할 수 있는 수치들인지 잘 모르겠거든?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 38.9,
+      "end": 43.14,
+      "speaker": "PERSON_B",
+      "text": "Huh?? Aren't we gathering right now to fix these numbers?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 어?? 지금 이거 수치 fix하려고 모인거 아니야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 43.14,
+      "end": 46.58,
+      "speaker": "PERSON_C",
+      "text": "No, I mean, don't make that kind of face",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 아니 그니까 이렇게 그런 표정을 짓지 말고",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 46.58,
+      "end": 48.74,
+      "speaker": "PERSON_B",
+      "text": "I'm really sorry",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 진짜 미안해요",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 48.74,
+      "end": 55.82,
+      "speaker": "PERSON_C",
+      "text": "What I'm trying to say is When organizing, maybe another thought could come up",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 무슨 말을 하고 싶은 거냐면 정리하다 보면 또 다른 생각이 나올 수도 있을 것 같고",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 55.82,
+      "end": 60.98,
+      "speaker": "PERSON_C",
+      "text": "There will definitely be situations where something gets updated while we're each working on our own parts",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 우리 각자의 파트에서 뭔가 하다가 업데이트 되는 상황이 분명히 있을 것 같아서 그래",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 60.98,
+      "end": 63.58,
+      "speaker": "PERSON_C",
+      "text": "So I was worried about just starting and ending up in trouble",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 했다가 괜히 낭패 볼까 봐",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 63.58,
+      "end": 65.38,
+      "speaker": "PERSON_B",
+      "text": "Or having to revise it again",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 다시 수정해야 될까 봐",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 65.38,
+      "end": 67.08,
+      "speaker": "PERSON_C",
+      "text": "It just feels like that might happen",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그럴 거 같아 뭔가 느낌이",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 67.08,
+      "end": 76.88,
+      "speaker": "PERSON_B",
+      "text": "But can't we decide on the graph format? I mean",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그래프 형태를 결정하는 거는 할 수 있는 거 아니야? 내 말은",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 76.88,
+      "end": 80.26,
+      "speaker": "PERSON_C",
+      "text": "Anyway, what's the point of saying that only certain people have to do certain tasks?",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 어차피 누구만 무슨 일을 해야 한다는 게",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 80.26,
+      "end": 82.02,
+      "speaker": "PERSON_B",
+      "text": "It seems like it's going to take a long time",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 그게 시간이 나는 오래 걸릴 거 같아",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 82.02,
+      "end": 84.92,
+      "speaker": "PERSON_A",
+      "text": "I just don't understand what you're saying right now",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": "난 지금 너희 말이 나는 이해가 안 됐어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 85.82,
+      "end": 87.22,
+      "speaker": "PERSON_B",
+      "text": "Actually, I was thinking about Taylor...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 사실 나는 Taylor을..",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 87.22,
+      "end": 88.62,
+      "speaker": "PERSON_C",
+      "text": "I was wondering what kind of thought...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 나는 무슨 생각..",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 88.62,
+      "end": 89.92,
+      "speaker": "PERSON_A",
+      "text": "Honestly, I don't understand what you said",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "너가 한 말 솔직히 이해 안 돼.",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 89.92,
+      "end": 94.72,
+      "speaker": "PERSON_C",
+      "text": "What I was thinking was, something like... I’m just...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": "내가 무슨 생각을 했냐면 뭔가.. 나는 지금..",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 95.42,
+      "end": 98.72,
+      "speaker": "PERSON_A",
+      "text": "It means we could analyze it in a different way, not just with weighted multiplication, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 가중치곱이 아니라 다른 방법으로 분석할 수도 있다 이거지?",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 99.72,
+      "end": 101.42,
+      "speaker": "PERSON_B",
+      "text": "I thought so too.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 나도 그렇게 생각하긴 했어.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 101.72,
+      "end": 110.72,
+      "speaker": "PERSON_C",
+      "text": "So the figures that just came out are about what I need to do right now, like weights and stuff. That means we're going to plot the graph without any correction, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 지금 나온 수치가 내가 지금 해야 하는 게 가중치 이런 얘긴데 그럼 보정 없이 그래프를 그리자는 거잖아 그러면.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 112.82,
+      "end": 115.42,
+      "speaker": "PERSON_A",
+      "text": "What he said is the completely original result.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 얘가 말한 건 완전 원 결과야.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 115.82,
+      "end": 118,
+      "speaker": "PERSON_A",
+      "text": "It's the complete original result, right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 완전 원결과 맞잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 118,
+      "end": 123.68,
+      "speaker": "PERSON_B",
+      "text": "Yeah, that's true, but actually what I wanted to emphasize is how we're discussing the design for the graph.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아 그것도 그렇고 사실 내가 강조하고 싶은 건 그래프에 어떤 식으로 디자인을 얘기하는 거였어",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 123.68,
+      "end": 124.28,
+      "speaker": "PERSON_A",
+      "text": "Ah, I see!",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "아, 그래!",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 124.28,
+      "end": 125.94,
+      "speaker": "PERSON_B",
+      "text": "It took longer than I thought.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 이거 생각보다 오래 걸린단 말이야",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 125.94,
+      "end": 131.04,
+      "speaker": "PERSON_C",
+      "text": "So, I need to make a frame that just goes tick-tock when you just put in numbers.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 숫자만 넣으면 똑똑똑 되는 프레임을 만들어야 된다는",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 131.04,
+      "end": 134,
+      "speaker": "PERSON_B",
+      "text": "Yeah, yeah, it takes longer than I thought",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "맞아 맞아 그게 좀 생각보다 오래걸려",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 134,
+      "end": 138.64,
+      "speaker": "PERSON_C",
+      "text": "Because if making it with the current numbers makes sense I wouldn't need to fix it",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "왜냐면 지금 있는 숫자로 만드는 게 의미가 있을 거면 내가 고정할 필요가 없지",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 138.64,
+      "end": 140.72,
+      "speaker": "PERSON_A",
+      "text": "But the frame also takes a long time?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그 프레임도 오래 걸려?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 140.72,
+      "end": 142,
+      "speaker": "PERSON_A",
+      "text": "Why would it take so long?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 왜 오래 걸리지?",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 142,
+      "end": 143.12,
+      "speaker": "PERSON_C",
+      "text": "I don't know, but",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 몰라 그건 근데",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 143.12,
+      "end": 152.02,
+      "speaker": "PERSON_A",
+      "text": "How well-made does the graph have to be for them to ask you to make a PowerPoint design?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 얼마나 제대로 된 그래프를 만들길래 파워포인트 디자인을 만들어오라는 거야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 152.02,
+      "end": 158.36,
+      "speaker": "PERSON_B",
+      "text": "But it's not that—just a good graph that can express this result...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 이게 아니라 이 결과를 표현할 수 있는 좋은 그래프를 좀..",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 158.36,
+      "end": 159.98,
+      "speaker": "PERSON_A",
+      "text": "Ah, let me try it once!",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "아 한번 해볼게!",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 159.98,
+      "end": 161.86,
+      "speaker": "PERSON_B",
+      "text": "It could be not.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 아닐 수 있어.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 161.86,
+      "end": 163.32,
+      "speaker": "PERSON_C",
+      "text": "Then, you should give me the reference...",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 그럼 레퍼런스를 네가 좀..",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 163.32,
+      "end": 169.96,
+      "speaker": "PERSON_A",
+      "text": "Sorry, but how can I do it without even knowing what the results are?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "미안한데 지금 결과도 뭔지 안 줘놓고 어떻게 해",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 169.96,
+      "end": 171.88,
+      "speaker": "PERSON_C",
+      "text": "That's exactly what I said.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 내가 한 말이 그 말이야",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 171.88,
+      "end": 173.88,
+      "speaker": "PERSON_C",
+      "text": "So I couldn't draw it.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 나는 그릴 수 없었는데",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 173.88,
+      "end": 178.54,
+      "speaker": "PERSON_C",
+      "text": "But Jordan, first of all, since those numbers were supposed to come out anyway, what kind of numbers were they supposed to be?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 Jordan은 일단은 그거 뭐 애초에 그 수치들 뭐 어떤 수치들이 나올 거니까",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 178.54,
+      "end": 180.32,
+      "speaker": "PERSON_B",
+      "text": "Ah right, right, a bit, a bit",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아 맞아 맞아 약간 약간",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 180.32,
+      "end": 184.64,
+      "speaker": "PERSON_C",
+      "text": "Even if the actual values of those numbers aren't shown, The type is indicated in the data, isn't it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그 수치의 값은 안 나와 있어도 수치에 타입은 나와 있다 이거지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 184.64,
+      "end": 185.58,
+      "speaker": "PERSON_B",
+      "text": "Yeah, that's right, so I'm",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그래 맞아 그래서 나는",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 185.58,
+      "end": 191.02,
+      "speaker": "PERSON_C",
+      "text": "able to appropriately represent some references for those types",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그런 타입들을 적절하게 표현할 수 있는 어떤 레퍼런스들을 좀",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 191.02,
+      "end": 196.24,
+      "speaker": "PERSON_A",
+      "text": "Or, guys, then I'll look up the references for this point, but we're not going to turn it in like this, right?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "아니면 얘들아 그러면 나 레퍼런스 찾아보고 이 점, 근데 우리 이렇게 낼 거 아니잖아",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 196.24,
+      "end": 199.44,
+      "speaker": "PERSON_A",
+      "text": "I'll organize the content, so give it to me once it's finished.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 이걸 내용을 정리해 놓을 테니까 너네가 그게 완성되는 대로 줘",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 199.44,
+      "end": 200.62,
+      "speaker": "PERSON_B",
+      "text": "Oh right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아 그래",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 200.62,
+      "end": 205.5,
+      "speaker": "PERSON_A",
+      "text": "So I'm really thinking this will go into the panel",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그래서 나는 정말 이 판넬에 들어갈 걸로 생각하고 있을게",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 205.5,
+      "end": 206.9,
+      "speaker": "PERSON_B",
+      "text": "Good idea",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 좋은 생각이야",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 206.9,
+      "end": 210.66,
+      "speaker": "PERSON_A",
+      "text": "I'll keep doing it, so send it right away when you're ready.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "쭉 난 하고 있을테니까 너네가 되면 바로바로 보내",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 210.66,
+      "end": 214,
+      "speaker": "PERSON_B",
+      "text": "Yeah, yeah, seems good",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아 맞아 좋은 것 같아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 214,
+      "end": 214.78,
+      "speaker": "PERSON_A",
+      "text": "Should we set a deadline?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 데드라인 정할래?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 215.9,
+      "end": 216.22,
+      "speaker": "PERSON_B",
+      "text": "I",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 나는",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 216.22,
+      "end": 220.62,
+      "speaker": "PERSON_A",
+      "text": "But could you give me a rough idea?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 너 한번 대략적으로 얘기해 봐줄 수 있어?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 220.74,
+      "end": 221.8,
+      "speaker": "PERSON_A",
+      "text": "In what way should we compensate for this",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 어떤 식으로 이걸 보상",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 221.8,
+      "end": 223.44,
+      "speaker": "PERSON_A",
+      "text": "I don't really have a sense of it",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "나 뭐 감이 안와",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 223.44,
+      "end": 224.72,
+      "speaker": "PERSON_B",
+      "text": "Need to think about it",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "고민해야돼",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 224.72,
+      "end": 225.56,
+      "speaker": "PERSON_C",
+      "text": "Compensation?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 보상?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 226.82,
+      "end": 228.22,
+      "speaker": "PERSON_A",
+      "text": "I think I'll need some research",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 리서치 좀 필요할 것 같아",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 228.22,
+      "end": 229.54,
+      "speaker": "PERSON_A",
+      "text": "Are you going to do it mathematically? Or",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "너 수학적으로 할거야? 아니면",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 229.54,
+      "end": 232.44,
+      "speaker": "PERSON_B",
+      "text": "Wait, how should we do this?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 잠깐만 어떻게 하면 좋을까?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 232.68,
+      "end": 236.06,
+      "speaker": "PERSON_B",
+      "text": "Doing it mathematically means I set up several assumptions",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 수학적으로 하는 것은 내가 가정 여러 개 샥 해놔가지고",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 236.06,
+      "end": 237.04,
+      "speaker": "PERSON_B",
+      "text": "that's what makes it mathematical",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 하는 것이 수학적인 거야",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 237.04,
+      "end": 238.82,
+      "speaker": "PERSON_B",
+      "text": "In my view, doing it mathematically means",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 내 기준 수학쪽으로 한다는 것은",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 238.82,
+      "end": 242.66,
+      "speaker": "PERSON_A",
+      "text": "Right, so, well, but which integer is that assumption?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그치 그러니까 뭐 근데 그 가정이 어느 정수냐",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 242.66,
+      "end": 245.58,
+      "speaker": "PERSON_A",
+      "text": "For example, by taking the app's average operating fare",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 예를 들어 그 앱 평균 운행 요금을 해서",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 245.58,
+      "end": 252.82,
+      "speaker": "PERSON_B",
+      "text": "Could we perhaps estimate the number of return bins at University a little through our experimental results?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " University 반납함 개수를 약간 우리 실험 결과를 통해",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 252.82,
+      "end": 253.64,
+      "speaker": "PERSON_B",
+      "text": "Can’t we estimate it?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 산정할 순 없나?",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 254.2,
+      "end": 255.38,
+      "speaker": "PERSON_A",
+      "text": "Then he should do it first.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그럼 얘가 먼저 해야지",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 255.38,
+      "end": 256.47,
+      "speaker": "PERSON_A",
+      "text": "Really?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그래?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 256.47,
+      "end": 257.72,
+      "speaker": "PERSON_A",
+      "text": "The distance it covers needs to be determined.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그 커버하는 거리가 나와야",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 257.72,
+      "end": 261.72,
+      "speaker": "PERSON_A",
+      "text": "But we can also decide what the hub is. You know where the original hub is, right?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 허브라는 건 또 정할 수 있어요. 원래 허브는 어딘지 알잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 261.72,
+      "end": 264.14,
+      "speaker": "PERSON_B",
+      "text": "Then is it okay to do it that way?",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 그럼 그렇게 해도 괜찮아?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 264.24,
+      "end": 265.06,
+      "speaker": "PERSON_A",
+      "text": "I think it'll be okay if we do it that way.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "어 그렇게 해도될 것 같아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 265.06,
+      "end": 265.96,
+      "speaker": "PERSON_B",
+      "text": "So then, the main hub?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 아 그럼 주요 허브?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 266.16,
+      "end": 267.4,
+      "speaker": "PERSON_A",
+      "text": "Uh, the main hub...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 어 주요 허브를",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 267.4,
+      "end": 273.08,
+      "speaker": "PERSON_B",
+      "text": "Based on the main hub criteria, the number of helmets",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "주요 허브 기준으로 해서 헬멧의 개수",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 273.08,
+      "end": 275.72,
+      "speaker": "PERSON_A",
+      "text": "Why is the number of helmets important?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "헬맷 개수가 왜 중요해?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 276.9,
+      "end": 279.66,
+      "speaker": "PERSON_B",
+      "text": "So that helmet budget can be allocated",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그래야 헬멧 예산이 나오니까",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 279.66,
+      "end": 282.78,
+      "speaker": "PERSON_C",
+      "text": "So this person is designing a feasible system",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 얘는 실현 가능한 시스템을 설계하는 거지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 282.78,
+      "end": 283.34,
+      "speaker": "PERSON_B",
+      "text": "Yeah, that's right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 어 맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 283.34,
+      "end": 288.52,
+      "speaker": "PERSON_C",
+      "text": "Completely something that can be immediately implemented based on this",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 완전 이거 바탕으로 바로 실행할 수 있는 어떤",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 288.52,
+      "end": 291.92,
+      "speaker": "PERSON_B",
+      "text": "Wouldn't a reward amount come out?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 보상 금액이 나오지 않을까?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 291.94,
+      "end": 294.44,
+      "speaker": "PERSON_A",
+      "text": "But shouldn't we think it's already in the app?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 그거는 이미 그 앱에 있다고 생각하면 안 되나?",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 294.52,
+      "end": 295.56,
+      "speaker": "PERSON_A",
+      "text": "You said you have the helmet, didn't you?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "헬멧 갖고 있다 했잖아.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 295.94,
+      "end": 297.5,
+      "speaker": "PERSON_C",
+      "text": "Yeah, I think that needs more interviewing.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "맞아, 그건 인터뷰가 더 필요한 거 같아.",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 297.58,
+      "end": 300.02,
+      "speaker": "PERSON_B",
+      "text": "Then think of it as a 3 or 4% reward.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면 3, 4% 보상한다고 생각하고",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 300.02,
+      "end": 307.82,
+      "speaker": "PERSON_B",
+      "text": "But I think the process is important. The process that leads to that reward ratio.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 과정이 중요하다 생각하는데 그 보상 비율을 유도하는 과정을",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 307.82,
+      "end": 312.46,
+      "speaker": "PERSON_B",
+      "text": "I actually wanted to write it down? But if you think it's too cumbersome, just let me know.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 나는 적고 싶었거든 원래? 근데 너무 거추장스럽다 생각하면 얘기해줘",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 312.46,
+      "end": 316.34,
+      "speaker": "PERSON_A",
+      "text": "No, it's good—just one time, can you just talk through the outline once?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 아니야 좋은데 그 한 번만 그냥 아웃라인 한 번만 얘기해 줄 수 있어?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 316.34,
+      "end": 318.16,
+      "speaker": "PERSON_A",
+      "text": "Roughly, what picture are you thinking of?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 네가 생각하고 있는 그림이 뭐 대략이라도?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 318.16,
+      "end": 327.7,
+      "speaker": "PERSON_B",
+      "text": "I need the location of the return box, and then I need the equipment and budget needed for the return box.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 반납함의 위치가 필요하고 그다음에 반납함에 필요한 설비와 예산이 필요해",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 328.94,
+      "end": 330.04,
+      "speaker": "PERSON_A",
+      "text": "Yeah, agreed, agreed",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 어 동의 동의",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 330.04,
+      "end": 330.82,
+      "speaker": "PERSON_B",
+      "text": "Isn't that right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그렇지 않을까?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 330.82,
+      "end": 332.08,
+      "speaker": "PERSON_B",
+      "text": "Yeah, let's do that",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 응 그렇게 하고",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 332.08,
+      "end": 334.64,
+      "speaker": "PERSON_B",
+      "text": "How about just about that many helmets?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그다음에 헬맷 개수 딱 요 정도면 어때?",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 334.64,
+      "end": 336.12,
+      "speaker": "PERSON_A",
+      "text": "Shouldn't helmet maintenance also be included?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 헬멧 유지보수도 해주면 안 돼?",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 336.12,
+      "end": 338.82,
+      "speaker": "PERSON_B",
+      "text": "Oh, okay. Helmet maintenance and daily user count.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "아 오케이 헬멧 유지 보수랑 일 이용자 수",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 341.12,
+      "end": 342.52,
+      "speaker": "PERSON_A",
+      "text": "Oh, I can't afford the loss",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "아 손해는 나면 안되니까",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 342.52,
+      "end": 344.32,
+      "speaker": "PERSON_A",
+      "text": "That's what I'm talking about now.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 지금 그거 말하는거지",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 344.32,
+      "end": 347.9,
+      "speaker": "PERSON_B",
+      "text": "That's how we get compensation from these people",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그래야 이 사람들한테 보상을 얻는다",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 347.9,
+      "end": 355.72,
+      "speaker": "PERSON_A",
+      "text": "Since we can only pay so much, and anyway, it has to be compared against the costs earned from operating, right?",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 얼마를 줄 수 있으니까 그리고 이게 어쨌든 운행해서 벌어들이는 비용 대비여야 되는거잖아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 355.72,
+      "end": 356.04,
+      "speaker": "PERSON_B",
+      "text": "Right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 356.04,
+      "end": 365.64,
+      "speaker": "PERSON_B",
+      "text": "Then the revenue is the driving fare multiplied by the daily average number of users, times the average driving fare.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면 수입이 주행요금에 일일평균 이용자수 곱하기 평균 주행 요금에",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 365.64,
+      "end": 366.64,
+      "speaker": "PERSON_A",
+      "text": "Matches",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 366.64,
+      "end": 369.88,
+      "speaker": "PERSON_B",
+      "text": "Multiplied by reward ratio Kind of like this",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 곱하기 보상 비율 약간 이런 느낌",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 369.88,
+      "end": 372.08,
+      "speaker": "PERSON_A",
+      "text": "Right, right Got it, got it Good, right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그치 그치 이해했어 이해했어 좋은데?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 372.66,
+      "end": 373.52,
+      "speaker": "PERSON_B",
+      "text": "Then let's do it like this",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그럼 이렇게 하고",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 373.52,
+      "end": 374.86,
+      "speaker": "PERSON_A",
+      "text": "That assumption is going to involve a lot of stuff.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 가정이 개많이 들어가겠네",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 374.86,
+      "end": 378.02,
+      "speaker": "PERSON_B",
+      "text": "Yeah, just need them to do well Right?",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아 얘네들만 잘하면 돼 그치?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 378.18,
+      "end": 378.72,
+      "speaker": "PERSON_A",
+      "text": "Right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그치",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 378.72,
+      "end": 382.26,
+      "speaker": "PERSON_A",
+      "text": "Good But good I think it's fine to set it up this way",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 좋아 근데 좋아 난 이렇게 정하는 건 좋다고 봐",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 382.26,
+      "end": 384.88,
+      "speaker": "PERSON_A",
+      "text": "Make it as complicated as possible So it looks a bit",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 최대한 복잡하게 만들어줘 그래야 약간 보기에",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 384.88,
+      "end": 386.68,
+      "speaker": "PERSON_B",
+      "text": "It was kind of for that purpose.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "약간 그런 용도였어",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 386.68,
+      "end": 387.46,
+      "speaker": "PERSON_A",
+      "text": "So they can’t even ask",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 물어보지도 못하게",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 387.46,
+      "end": 388.14,
+      "speaker": "PERSON_B",
+      "text": "You can't even ask",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": "물어보지도 못해",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 388.14,
+      "end": 390.54,
+      "speaker": "PERSON_C",
+      "text": "Putting in a ton of equations",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "식 막 엄청나게 쓰고",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 390.54,
+      "end": 393.96,
+      "speaker": "PERSON_A",
+      "text": "Making it impossible to understand So just give me the numbers",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 이해도 못하게 만들어 그래서 그냥 숫자만 내",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 393.96,
+      "end": 402.66,
+      "speaker": "PERSON_A",
+      "text": "Let's do it that way",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그렇게 하자",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 402.66,
+      "end": 404.18,
+      "speaker": "PERSON_A",
+      "text": "Until when?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 언제까지?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 404.56,
+      "end": 405.64,
+      "speaker": "PERSON_B",
+      "text": "It seems like it should be done by Saturday",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 토요일까지 해야 될 것 같지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 405.64,
+      "end": 407.58,
+      "speaker": "PERSON_B",
+      "text": "Sunday feels too late",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 일요일은 너무 늦은 것 같아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 407.58,
+      "end": 409.04,
+      "speaker": "PERSON_B",
+      "text": "It has to be submitted on Monday",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 월요일날 내야 되잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 409.04,
+      "end": 410.34,
+      "speaker": "PERSON_A",
+      "text": "Isn't Saturday too late?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "토요일도 너무 늦지 않아?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 410.8,
+      "end": 412.54,
+      "speaker": "PERSON_A",
+      "text": "You guys are busy this week",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 너네 바쁘구나 이번 주",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 412.54,
+      "end": 413.2,
+      "speaker": "PERSON_B",
+      "text": "Oh, is Saturday late?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "아 토요일이 늦어?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 413.54,
+      "end": 416.02,
+      "speaker": "PERSON_C",
+      "text": "Friday is the crunch time for me.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 나는 금까지가 고비야",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 416.02,
+      "end": 417.6,
+      "speaker": "PERSON_C",
+      "text": "Everything closes on Friday",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "금에 모든 것이 다 마감이야",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 417.6,
+      "end": 418.88,
+      "speaker": "PERSON_A",
+      "text": "Then how about Friday night?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그러면 금밤에?",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 419.68,
+      "end": 422.02,
+      "speaker": "PERSON_B",
+      "text": "If Friday is the crunch point, wouldn't Friday night be too rushed?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "금까지는 고비인데 금 밤은 너무 급하지 않아?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 422.02,
+      "end": 424.21,
+      "speaker": "PERSON_B",
+      "text": "I think it should be done by Saturday.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 토까지 해야 될 것 같아.",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 424.21,
+      "end": 425.02,
+      "speaker": "PERSON_B",
+      "text": "That's my take",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 내가 보기에는",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 425.02,
+      "end": 426.02,
+      "speaker": "PERSON_A",
+      "text": "Oh then",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아 그러면",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 426.02,
+      "end": 427.02,
+      "speaker": "PERSON_C",
+      "text": "Possible by Saturday lunchtime",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "토 점심까지 가능",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 427.02,
+      "end": 428.02,
+      "speaker": "PERSON_B",
+      "text": "Saturday lunchtime?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "토 점심?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 428.02,
+      "end": 430.02,
+      "speaker": "PERSON_C",
+      "text": "By Saturday 4 PM",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 토 오후 4시까지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 430.02,
+      "end": 433.02,
+      "speaker": "PERSON_B",
+      "text": "Just aiming to do it by Saturday",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그냥 토까지 하는 것을 목표로 하고",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 433.02,
+      "end": 435.02,
+      "speaker": "PERSON_C",
+      "text": "Or if you do it by 4 p.m. Saturday, in the evening...",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "아니면 토 오후 4시까지 하면 저녁에",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 435.02,
+      "end": 437.02,
+      "speaker": "PERSON_A",
+      "text": "If you do it by then, we can meet. Or talk, or...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 하면 만날 수 있어. 얘기하거나",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 439.02,
+      "end": 440.49,
+      "speaker": "PERSON_C",
+      "text": "Need to meet in person?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 대면해야 돼?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 440.49,
+      "end": 442.02,
+      "speaker": "PERSON_C",
+      "text": "You all are from City-A?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 너희 다 City-A이야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 442.02,
+      "end": 443.02,
+      "speaker": "PERSON_B",
+      "text": "I have to go to City-C",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 나 City-C 가야돼",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 444.02,
+      "end": 445.02,
+      "speaker": "PERSON_C",
+      "text": "Oh right! It's a family trip, isn't it",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 아 맞아! 가족여행이잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 445.02,
+      "end": 446.02,
+      "speaker": "PERSON_A",
+      "text": "Is it your family trip?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "너 가족여행이야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 446.02,
+      "end": 447.02,
+      "speaker": "PERSON_B",
+      "text": "But I don't think I'll actually go on the trip",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 여행은 안 갈 거 같고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 447.02,
+      "end": 447.39,
+      "speaker": "PERSON_C",
+      "text": "What?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "뭐야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 447.39,
+      "end": 450.02,
+      "speaker": "PERSON_C",
+      "text": "What's your family's schedule like?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 너네 가족은 무슨 일정이 그래?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 452.02,
+      "end": 455.06,
+      "speaker": "PERSON_A",
+      "text": "Turns out there are more families like this than I thought?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 생각보다 이런 가족이 많더라?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 455.06,
+      "end": 457.14,
+      "speaker": "PERSON_A",
+      "text": "I heard you decide where to go on a trip the day before, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 어디 여행가는 거 전날 정하던데?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 457.14,
+      "end": 458.94,
+      "speaker": "PERSON_A",
+      "text": "It's something our family couldn't even imagine, you know?",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "우리 가족 상상도 할 수 없는 일이거든?",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 458.94,
+      "end": 459.94,
+      "speaker": "PERSON_B",
+      "text": "Huh? What did you say?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "어? 뭐라고?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 459.94,
+      "end": 462.34,
+      "speaker": "PERSON_A",
+      "text": "You were deciding where to go on your trip the day before, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "어디 여행 가는 거 하루 전에 정하고 그러던데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 462.34,
+      "end": 464.58,
+      "speaker": "PERSON_C",
+      "text": "If you book accommodation, it's either a day trip or",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 숙소를 잡으면 당일치기 여행이거나",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 464.58,
+      "end": 466.02,
+      "speaker": "PERSON_A",
+      "text": "Ah, if there's accommodation",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 아 숙소가 있는 경우",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 466.02,
+      "end": 467.98,
+      "speaker": "PERSON_C",
+      "text": "If you have a house, you need to do it in advance",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 집이 있으면 미리 해야 되는데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 467.98,
+      "end": 471.58,
+      "speaker": "PERSON_C",
+      "text": "For cases where you're just going on a day trip, We can decide where to go the day before",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "뭐 그냥 당일치기로 가는 경우에는 우리 전날 어디 갈까 할 수 있지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 471.58,
+      "end": 472.46,
+      "speaker": "PERSON_A",
+      "text": "Really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 진짜?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 472.46,
+      "end": 477.94,
+      "speaker": "PERSON_A",
+      "text": "We absolutely can't do it Because both my mom and dad are superJ",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 우린 절대 불가능 우리 엄마 아빠 다 슈퍼J이기 때문에",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 477.94,
+      "end": 478.58,
+      "speaker": "PERSON_C",
+      "text": "SuperJ",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": "슈제",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 478.58,
+      "end": 479.5,
+      "speaker": "PERSON_A",
+      "text": "Seriously superJ",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "진짜 슈제야",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 479.5,
+      "end": 482.74,
+      "speaker": "PERSON_B",
+      "text": "But if I don't strongly insist, we might not go",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 내가 강하게 주장하지 않는다면 안 갈 수 있어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 482.74,
+      "end": 484.9,
+      "speaker": "PERSON_A",
+      "text": "Oh, please don't do this because of that",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 아 근데 이거 때문에 그러지 마 제발",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 484.9,
+      "end": 485.66,
+      "speaker": "PERSON_B",
+      "text": "Huh?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 어?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 486.94,
+      "end": 488.06,
+      "speaker": "PERSON_C",
+      "text": "No, go and do it like me",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 아니 가서 해 나처럼",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 488.06,
+      "end": 489.66,
+      "speaker": "PERSON_B",
+      "text": "So you mean I need to strongly insist on going.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 내가 가는 걸 강하게",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 489.66,
+      "end": 490.86,
+      "speaker": "PERSON_B",
+      "text": "So you mean I’ll only be able to go if I strongly insist on it, right?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 주장해야 갈 거 같다는 거지",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 490.86,
+      "end": 493.36,
+      "speaker": "PERSON_A",
+      "text": "Then don't do it Yeah",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 아 그러면 하지 말고 응",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 493.36,
+      "end": 496.56,
+      "speaker": "PERSON_A",
+      "text": "So if it's something like that, what's the point Really necessary?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 그런 거면 뭐 굳이?",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 498.24,
+      "end": 500.86,
+      "speaker": "PERSON_B",
+      "text": "Because I've strongly argued for it all along",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "왜냐면 내가 강하게 주장해왔던 거였기 때문에",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 500.86,
+      "end": 501.8,
+      "speaker": "PERSON_A",
+      "text": "Oh, where?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아 어딘데?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 501.8,
+      "end": 502.9,
+      "speaker": "PERSON_A",
+      "text": "Where did you want to go?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 어디 가고 싶었는데?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 502.9,
+      "end": 504.84,
+      "speaker": "PERSON_B",
+      "text": "I was the one saying let's go somewhere",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 어딘가 가자 이 얘기를 내가",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 504.84,
+      "end": 506.5,
+      "speaker": "PERSON_B",
+      "text": "I wanted to go more",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "내가 더 가고싶어했어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 506.5,
+      "end": 508.76,
+      "speaker": "PERSON_A",
+      "text": "Wow, cutie",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 헐 귀요미",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 508.76,
+      "end": 510.4,
+      "speaker": "PERSON_A",
+      "text": "I wanted to go on that trip?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그렇게 여행이 가고 싶었어?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 510.4,
+      "end": 512.26,
+      "speaker": "PERSON_B",
+      "text": "I just wanted to rest",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "난 쉬고 싶었어",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 513.38,
+      "end": 514.22,
+      "speaker": "PERSON_A",
+      "text": "Whoa",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 헐",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 518.76,
+      "end": 521.48,
+      "speaker": "PERSON_B",
+      "text": "So anyway, shall we do it by 4 PM on Saturday?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 아 그래서 어쨌든 토요일 날 4시까지 할까?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 521.94,
+      "end": 522.98,
+      "speaker": "PERSON_B",
+      "text": "Can you make it by 4 PM on Saturday?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "토요일날 4시까지 가능?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 522.98,
+      "end": 526.54,
+      "speaker": "PERSON_A",
+      "text": "Then okay Jordan will calculate it",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그래 그러면 Jordan은 계산해 오고",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 526.54,
+      "end": 530.64,
+      "speaker": "PERSON_A",
+      "text": "Taylor will estimate the distance and report back.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " Taylor는 거리 추정해오고",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 531.38,
+      "end": 532.09,
+      "speaker": "PERSON_C",
+      "text": "Distance?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 거리?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 532.09,
+      "end": 532.8,
+      "speaker": "PERSON_C",
+      "text": "Estimate?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 추정?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 532.8,
+      "end": 535.08,
+      "speaker": "PERSON_B",
+      "text": "That thing, you know, that weighted product",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그 뭐 그 가중치곱",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 535.08,
+      "end": 535.88,
+      "speaker": "PERSON_C",
+      "text": "Um",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 어",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 535.88,
+      "end": 538.88,
+      "speaker": "PERSON_A",
+      "text": "Uh, so, up to what point are we considering it as a reward",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 어 그러니까 어디까지 우리가 보상으로",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 540.38,
+      "end": 543.48,
+      "speaker": "PERSON_A",
+      "text": "And Casey, please organize the content for the panel",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그리고 Casey는 판넬에 들어갈 내용 정리",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 546.12,
+      "end": 547.5,
+      "speaker": "PERSON_A",
+      "text": "And then the graph tool",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그러고 그래프툴",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 548.58,
+      "end": 552.5,
+      "speaker": "PERSON_B",
+      "text": "How about we submit it next Monday during our meeting time?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 그 제출 다음 주 월요일 날 우리 모임 시간에 만나서 제출할까?",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 552.5,
+      "end": 553.96,
+      "speaker": "PERSON_A",
+      "text": "It's by 12 PM, but is that correct?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 12시까지니 근데 그거 맞니?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 553.96,
+      "end": 554.78,
+      "speaker": "PERSON_B",
+      "text": "We'll verify that",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그걸 확인할 거예요",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 554.78,
+      "end": 556.32,
+      "speaker": "PERSON_A",
+      "text": "The time isn't showing up; when I checked earlier",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 시간 안 나와있던데 아까 내가 보니까",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 556.84,
+      "end": 558.46,
+      "speaker": "PERSON_C",
+      "text": "What's shown here",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 뭐 나와있는",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 558.76,
+      "end": 560.18,
+      "speaker": "PERSON_A",
+      "text": "There's nothing written here",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그니까 나와있는 게 없어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 560.18,
+      "end": 561.94,
+      "speaker": "PERSON_B",
+      "text": "No Oh right, oh right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 아니야 아니구나 아니구나",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 561.94,
+      "end": 562.36,
+      "speaker": "PERSON_A",
+      "text": "That's true,",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그렇지",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 562.36,
+      "end": 562.88,
+      "speaker": "PERSON_A",
+      "text": "there's no time",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 시간 없잖아",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 562.88,
+      "end": 564,
+      "speaker": "PERSON_C",
+      "text": "Oh really, why is it like this",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 아 정말 왜 이렇게",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 564,
+      "end": 565.08,
+      "speaker": "PERSON_A",
+      "text": "It's due by Monday.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 월까지야",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 565.08,
+      "end": 568.58,
+      "speaker": "PERSON_A",
+      "text": "But is this midnight or 12 a.m. in the morning",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "근데 이게 월 새벽 12시라는 건지 자정 12시 라는 건지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 568.58,
+      "end": 570.56,
+      "speaker": "PERSON_B",
+      "text": "So, we're sending it to the vendor, right?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "그니까 업체한테 보내는 거잖아.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 570.56,
+      "end": 574.2,
+      "speaker": "PERSON_B",
+      "text": "I don't even know whether I should send it according to the vendor's operating hours",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": "업체 운영 시간에 맞춰서 보내야 되는 건지 이런 것도 모르겠고",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 574.2,
+      "end": 575.34,
+      "speaker": "PERSON_A",
+      "text": "That makes sense.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "그거 일리있다",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 576.3,
+      "end": 577.78,
+      "speaker": "PERSON_B",
+      "text": "Usually, we have until Monday.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 보통 우리 월까지라고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 577.78,
+      "end": 581.7,
+      "speaker": "PERSON_B",
+      "text": "If they don't give us anything, usually we have to send it within the vendor's operating hours, though.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "만약에 아무것도 안 주면 보통은 업체에 운영시간 내에 보내긴 해야 되는데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 581.7,
+      "end": 583.98,
+      "speaker": "PERSON_A",
+      "text": "I'd rather just submit it on Sunday if possible.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "나는 웬만하면 일요일에 그냥 제출하고 싶긴 해.",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 583.98,
+      "end": 584.68,
+      "speaker": "PERSON_B",
+      "text": "Then, in that case.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그러자, 그러면.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 584.68,
+      "end": 585.78,
+      "speaker": "PERSON_A",
+      "text": "My preference is.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 내 마음은.",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 586.02,
+      "end": 587.74,
+      "speaker": "PERSON_A",
+      "text": "But it seems realistically unlikely.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 이게 현실적으로 안 될 것 같아.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 587.74,
+      "end": 588.24,
+      "speaker": "PERSON_C",
+      "text": "Right?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그렇지?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 594.7,
+      "end": 598.42,
+      "speaker": "PERSON_B",
+      "text": "Let's just assume we'll do it by Monday, and even if we submit the draft on Sunday, we'll meet on Monday to discuss something.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "그냥 월요일까지 한다고 생각하자 그리고 가안을 일요일날 내더라도 월요일에 만나서 뭔가",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 598.42,
+      "end": 602.26,
+      "speaker": "PERSON_B",
+      "text": "If there's anything extra, let's do it, otherwise let's just skip it like this",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 플러스 알파 할게 있으면 하고 아니면 그냥 말고 이러자",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 602.26,
+      "end": 604.16,
+      "speaker": "PERSON_A",
+      "text": "So our in-person meeting is on Monday, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그럼 우리가 대면으로 만나는건 월요일이야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 605.62,
+      "end": 606.3,
+      "speaker": "PERSON_B",
+      "text": "On Sunday",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 일요일 날",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 606.3,
+      "end": 607.04,
+      "speaker": "PERSON_A",
+      "text": "Can you do Sunday?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "너네 일요일날 돼?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 609.04,
+      "end": 610.6,
+      "speaker": "PERSON_A",
+      "text": "I'll come if I can make it.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 난 만나면 만나",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 610.6,
+      "end": 613,
+      "speaker": "PERSON_B",
+      "text": "Before 11 a.m. Oh, Sunday",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 11시 전에 돼 아 일요일날",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 613,
+      "end": 614.18,
+      "speaker": "PERSON_C",
+      "text": "Because of the performance practice?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 공연 연습 때문에?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 614.48,
+      "end": 614.86,
+      "speaker": "PERSON_B",
+      "text": "Yeah, that's right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 어 맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 614.86,
+      "end": 616.88,
+      "speaker": "PERSON_A",
+      "text": "Don't you need to practice right now?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "너 연습가야되는거 아니야 지금?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 617.02,
+      "end": 619.34,
+      "speaker": "PERSON_B",
+      "text": "Payment for the car, oh my god.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 차 결제 오 미친",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 619.34,
+      "end": 626.12,
+      "speaker": "PERSON_B",
+      "text": "Korail Korail Then I'll arrive in City-A at 5:04",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "코레일 코레일 그럼 내가 City-A에 5시 4분에 도착하거든",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 626.12,
+      "end": 627.64,
+      "speaker": "PERSON_A",
+      "text": "Afternoon?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 오후?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 627.94,
+      "end": 628.64,
+      "speaker": "PERSON_B",
+      "text": "Yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 응",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 628.64,
+      "end": 634.98,
+      "speaker": "PERSON_B",
+      "text": "Then if you come quickly, you can get here before 6 o'clock, and it works until before 11.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면 빨리 오면 6시 전에 올 수 있어 11시 전까지 돼",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 634.98,
+      "end": 636.74,
+      "speaker": "PERSON_A",
+      "text": "I can't until after 6 o'clock",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 난 6시 이후로 돼",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 636.74,
+      "end": 639.58,
+      "speaker": "PERSON_B",
+      "text": "How about meeting around 7 p.m.? After eating dinner",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면 한 7시에 보는 거 어때? 밥 먹고",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 639.58,
+      "end": 640.06,
+      "speaker": "PERSON_A",
+      "text": "Yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 그래",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 640.06,
+      "end": 642.02,
+      "speaker": "PERSON_B",
+      "text": "Can you make it, hyung?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "형 돼?",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 642.02,
+      "end": 644.4,
+      "speaker": "PERSON_C",
+      "text": "Sunday",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 일요일",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 644.4,
+      "end": 645.9,
+      "speaker": "PERSON_A",
+      "text": "7 p.m.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "오후 7시",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 645.9,
+      "end": 647.32,
+      "speaker": "PERSON_C",
+      "text": "7 p.m. works",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "오후 7시 가능",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 647.32,
+      "end": 648.32,
+      "speaker": "PERSON_C",
+      "text": "Then!",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 그럼!",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 648.32,
+      "end": 649.32,
+      "speaker": "PERSON_C",
+      "text": "Then we should do it.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그럼 해야지.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 649.32,
+      "end": 650.32,
+      "speaker": "PERSON_C",
+      "text": "Let's make it work.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 되게 하자.",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 650.32,
+      "end": 652.32,
+      "speaker": "PERSON_A",
+      "text": "Let's just meet up at that time and try to finish as soon as possible.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 이때 그냥 만나서 최대한 끝낸단 생각하자.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 652.32,
+      "end": 653.32,
+      "speaker": "PERSON_B",
+      "text": "Yeah, that's right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 어 맞아.",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 653.32,
+      "end": 654.32,
+      "speaker": "PERSON_C",
+      "text": "Right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "그래",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 654.32,
+      "end": 655.32,
+      "speaker": "PERSON_A",
+      "text": "Target!",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 목표!",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 655.32,
+      "end": 656.32,
+      "speaker": "PERSON_B",
+      "text": "11:19 AM",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 11시 19분",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 658.32,
+      "end": 659.32,
+      "speaker": "PERSON_B",
+      "text": "Oh, wow!",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 오 깜짝이야.",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 659.32,
+      "end": 660.32,
+      "speaker": "PERSON_B",
+      "text": "Oh my, I was startled.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "어머 나 깜짝 놀랬네",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 662.32,
+      "end": 663.32,
+      "speaker": "PERSON_B",
+      "text": "Why are there so many things to be startled about?",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "왜 이렇게 깜짝 놀랄 일이 많지?",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 663.32,
+      "end": 665.32,
+      "speaker": "PERSON_A",
+      "text": "Hey, you guys buy me an ice cream later.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 야 니네 나중에 나 아이스크림 한 번 사줘라.",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 666.32,
+      "end": 667.32,
+      "speaker": "PERSON_A",
+      "text": "I already sent the money for that.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 나 얘네 그거 돈 보내줬다.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 669.32,
+      "end": 673.32,
+      "speaker": "PERSON_A",
+      "text": "Driving, this one, what's the big deal? It's only 4500 won. And you're charging another 1500 won each?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "운전 이거 뭐 그래봤자 4500밖에 안 해. 그걸 또 뭐 1500원씩 받니",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 674.32,
+      "end": 675.32,
+      "speaker": "PERSON_C",
+      "text": "Totaling 4500 won?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "다합쳐서 4500원?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 676.32,
+      "end": 676.4200000000001,
+      "speaker": "PERSON_C",
+      "text": "That's just the price of one coffee.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "커피 한잔 값이네",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 678.86,
+      "end": 678.96,
+      "speaker": "PERSON_A",
+      "text": "Buy some ice cream!",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "아이스크림 사라!",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 678.96,
+      "end": 681.68,
+      "speaker": "PERSON_B",
+      "text": "Okay, okay. We also need to send the coffee gift card, you know?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "오케이 오케이. 우리 커피 기프티콘도 보내야 되거든?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 681.68,
+      "end": 682.56,
+      "speaker": "PERSON_A",
+      "text": "Huh?",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 어?!",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 682.56,
+      "end": 683.8,
+      "speaker": "PERSON_C",
+      "text": "Let's do that after it's done, after it's done.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 그거 끝나고 해, 끝나고.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 683.8,
+      "end": 684.64,
+      "speaker": "PERSON_A",
+      "text": "What's that?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그건 뭐야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 685.32,
+      "end": 686.5,
+      "speaker": "PERSON_A",
+      "text": "Seriously, a survey?!",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 설마 설문?!",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 686.76,
+      "end": 687.62,
+      "speaker": "PERSON_A",
+      "text": "Oh damn.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 아 미친.",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 687.62,
+      "end": 688.32,
+      "speaker": "PERSON_B",
+      "text": "Anything else?",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 또 없나?",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 688.32,
+      "end": 689.68,
+      "speaker": "PERSON_B",
+      "text": "Then it has to be posted on the campus forum?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "그 다음에 학교 커뮤니티에 올려야 돼?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 689.68,
+      "end": 690.68,
+      "speaker": "PERSON_B",
+      "text": "It has to be posted on the campus forum.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "학교 커뮤니티에 올려야돼.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 690.68,
+      "end": 691.68,
+      "speaker": "PERSON_A",
+      "text": "Don't post it yet.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 일단 올리지 마.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 692.56,
+      "end": 693.62,
+      "speaker": "PERSON_A",
+      "text": "Just don't do it.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 그냥 하지마.",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 693.62,
+      "end": 696.56,
+      "speaker": "PERSON_B",
+      "text": "Let's just hope it won't be seen.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "안 보리라 기대하자.",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 697.04,
+      "end": 697.68,
+      "speaker": "PERSON_B",
+      "text": "How's it look?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 어때?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 698,
+      "end": 699.7,
+      "speaker": "PERSON_C",
+      "text": "Well, it does seem like posting it is the right thing to do.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 올리는 거 맞는 것 같긴 한데.",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 699.7,
+      "end": 701.76,
+      "speaker": "PERSON_B",
+      "text": "Let's not expect it to be posted and then see what happens.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 올리고 보는 걸 기대하지 말자.",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 701.76,
+      "end": 703.72,
+      "speaker": "PERSON_A",
+      "text": "Next, we need to collect the helmets.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그 다음 우리 헬멧 수거해야 돼.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 704.08,
+      "end": 704.1800000000001,
+      "speaker": "PERSON_B",
+      "text": "Right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 706.44,
+      "end": 706.51,
+      "speaker": "PERSON_A",
+      "text": "We should collect the helmets once.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "헬멧을 한번 수거해야 돼.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 706.51,
+      "end": 706.54,
+      "speaker": "PERSON_A",
+      "text": "Let's do it later.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 나중에 하자.",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 706.5400000000001,
+      "end": 707.44,
+      "speaker": "PERSON_B",
+      "text": "There were a lot at Hall-A.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "Hall-A에 많더라",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 709.6,
+      "end": 711.16,
+      "speaker": "PERSON_C",
+      "text": "Then, can't we just bring them all at once?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "그럼 쭉 가져올 거면 되지 않나?",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 711.16,
+      "end": 712.64,
+      "speaker": "PERSON_C",
+      "text": "While we're at it, we can breeze through.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 바람 쐴겸 하면서.",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 712.64,
+      "end": 713.14,
+      "speaker": "PERSON_A",
+      "text": "Take care.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "잘 가.",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 713.14,
+      "end": 714.42,
+      "speaker": "PERSON_B",
+      "text": "I'm so sorry.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": "내가 너무 미안해.",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 717.5,
+      "end": 718.1,
+      "speaker": "PERSON_B",
+      "text": "That's enough.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 됐다.",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 718.56,
+      "end": 719.08,
+      "speaker": "PERSON_B",
+      "text": "It's okay, right?",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": "됐지? ",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 719.08,
+      "end": 719.84,
+      "speaker": "PERSON_B",
+      "text": "I feel like I'm done now.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "난 이제 된 거 같아.",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 721.04,
+      "end": 722.52,
+      "speaker": "PERSON_B",
+      "text": "Something else just came to mind.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 또 좀 생각나는 거.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 722.52,
+      "end": 723.72,
+      "speaker": "PERSON_B",
+      "text": "I'll be Restaurant-A tomorrow.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 내일 내가 Restaurant-A.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 724.54,
+      "end": 725.94,
+      "speaker": "PERSON_B",
+      "text": "Why? What is it?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "왜 뭐 어떤 거?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 725.94,
+      "end": 727,
+      "speaker": "PERSON_A",
+      "text": "What's pre-research?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "사전 리서치가 뭐야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 727.4,
+      "end": 729.4,
+      "speaker": "PERSON_B",
+      "text": "Ours is a coffee gift card.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 우리 그거 커피 기프티콘.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 730.12,
+      "end": 733.1,
+      "speaker": "PERSON_A",
+      "text": "Ahh. Wait, are you doing this to yourself right now?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 아아. 아 지금 너 스스로한테 해놓는 거야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 733.1,
+      "end": 734.16,
+      "speaker": "PERSON_A",
+      "text": "Ah, let's organize it together here.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "아 여기다 같이 정리해",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 734.9,
+      "end": 737.32,
+      "speaker": "PERSON_A",
+      "text": "Then send the coffee gift card.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 그다음에 커피 기프티콘 보내주기",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 739.06,
+      "end": 740.26,
+      "speaker": "PERSON_B",
+      "text": "I'll ask about this.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 이거 내가 물어볼게",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 740.26,
+      "end": 743.88,
+      "speaker": "PERSON_B",
+      "text": "I definitely tried at 9 a.m. at Restaurant-A, but it didn't work",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 내가 Restaurant-A 꼭 오전 9시에 했는데 안 되는 거",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 743.88,
+      "end": 744.78,
+      "speaker": "PERSON_A",
+      "text": "Thank you",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": "고맙다",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 745.26,
+      "end": 746.52,
+      "speaker": "PERSON_A",
+      "text": "Restaurant-A payment confirmed",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Restaurant-A 결제 확인",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 746.52,
+      "end": 747.54,
+      "speaker": "PERSON_B",
+      "text": "Do it before the course",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "수업 전에 해",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 747.82,
+      "end": 748.78,
+      "speaker": "PERSON_B",
+      "text": "Ask before the course and let me know.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "수업 전에 물어보고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 749.26,
+      "end": 750.26,
+      "speaker": "PERSON_B",
+      "text": "Do you have an experiment tomorrow?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "내일 실험 하나요?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 751.38,
+      "end": 752.02,
+      "speaker": "PERSON_A",
+      "text": "Tomorrow?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 내일?",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 752.36,
+      "end": 754.78,
+      "speaker": "PERSON_A",
+      "text": "Oh, it'll be just me and her—you said you're free at 11:30.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 아 얘랑 나랑 할게 11시 반에 너 시간 된다며",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 755.2,
+      "end": 755.62,
+      "speaker": "PERSON_C",
+      "text": "Tomorrow",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "내일",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 755.62,
+      "end": 756.42,
+      "speaker": "PERSON_B",
+      "text": "At 11:30",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 11시반에",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 756.76,
+      "end": 757.96,
+      "speaker": "PERSON_A",
+      "text": "But let's not do it again,",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 우리 또 하지 말자",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 757.96,
+      "end": 758.6,
+      "speaker": "PERSON_A",
+      "text": "just forget it",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 그냥",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 759.04,
+      "end": 760.44,
+      "speaker": "PERSON_B",
+      "text": "Meet again and fill this out",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 또 만나서 이거 채워",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 760.44,
+      "end": 762.44,
+      "speaker": "PERSON_A",
+      "text": "To fill in the numbers",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "수치 채우려고",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 762.44,
+      "end": 763.74,
+      "speaker": "PERSON_B",
+      "text": "Let's not do it",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 하지 말자",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 763.74,
+      "end": 764.76,
+      "speaker": "PERSON_A",
+      "text": "Please, please",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 제발 제발",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 764.76,
+      "end": 765.98,
+      "speaker": "PERSON_C",
+      "text": "But how many people are there right now?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "근데 몇 명인데 지금?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 765.98,
+      "end": 767.48,
+      "speaker": "PERSON_A",
+      "text": "Right now 11 people, a bit low though",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "지금 11명, 좀 적긴 해",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 767.48,
+      "end": 769.48,
+      "speaker": "PERSON_C",
+      "text": "So let's just do it",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그러니까 근데 하자",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 769.48,
+      "end": 770.94,
+      "speaker": "PERSON_C",
+      "text": "30 minutes, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 30분인데?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 770.94,
+      "end": 772.3,
+      "speaker": "PERSON_C",
+      "text": "30 minutes, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 30분 인데?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 772.3,
+      "end": 774.3,
+      "speaker": "PERSON_C",
+      "text": "It's only 30 minutes",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 30분이잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 774.3,
+      "end": 776,
+      "speaker": "PERSON_B",
+      "text": "Then",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면은",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 776,
+      "end": 779.4,
+      "speaker": "PERSON_C",
+      "text": "If we just do it for 30 minutes, the data here will be much higher",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 30분만 하면 수치가 여기가 훨씬 높아지는데",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 779.4,
+      "end": 781.4,
+      "speaker": "PERSON_A",
+      "text": "I can do it too",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 나도 할 수도 있지",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 781.4,
+      "end": 783.4,
+      "speaker": "PERSON_A",
+      "text": "I can do it too",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 나도 할수도 있지",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 783.4,
+      "end": 785.4,
+      "speaker": "PERSON_C",
+      "text": "I'll do it for just 30 minutes",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 30분만 할게",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 785.4,
+      "end": 787.4,
+      "speaker": "PERSON_C",
+      "text": "I can do 30 minutes",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 난 30분 할 수 있어",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 787.4,
+      "end": 789.4,
+      "speaker": "PERSON_A",
+      "text": "I can do it too",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 나도 할 수있어",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 789.4,
+      "end": 790.4,
+      "speaker": "PERSON_B",
+      "text": "I can skip the class",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "수업 뺄 수 있어",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 790.4,
+      "end": 792,
+      "speaker": "PERSON_C",
+      "text": "No, don't come here",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 아니 너 오지마",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 792,
+      "end": 792.6,
+      "speaker": "PERSON_B",
+      "text": "Why?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 왜?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 792.6,
+      "end": 793.32,
+      "speaker": "PERSON_C",
+      "text": "Just the two of us here",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "여기 둘이서",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 793.32,
+      "end": 793.8,
+      "speaker": "PERSON_A",
+      "text": "Ah, gee",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 아유",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 793.8,
+      "end": 796.84,
+      "speaker": "PERSON_A",
+      "text": "Anyway, there’s no way three people can sit there.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 어차피 거기 어차비 거기 3명 못 앉아",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 796.84,
+      "end": 798.16,
+      "speaker": "PERSON_C",
+      "text": "It won't change just because you're coming",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": "온다고 안 달라져",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 798.16,
+      "end": 799.76,
+      "speaker": "PERSON_C",
+      "text": "You did two people last time, didn't you",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "너 저번에 2명 했잖아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 799.76,
+      "end": 801.56,
+      "speaker": "PERSON_B",
+      "text": "Ah, but what should I do",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 아 근데 어떻게 해",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 801.56,
+      "end": 803.48,
+      "speaker": "PERSON_B",
+      "text": "I've tried my best, haven't I",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 내가 노력했잖아",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 803.48,
+      "end": 804.08,
+      "speaker": "PERSON_A",
+      "text": "Don't come",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 오지 마",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 804.08,
+      "end": 805.48,
+      "speaker": "PERSON_C",
+      "text": "You really don't have to come",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 진짜 안 와도 돼",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 805.48,
+      "end": 807.04,
+      "speaker": "PERSON_B",
+      "text": "I'm not that attractive, am I",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 내가 그렇게 매력적이지 않나",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 807.04,
+      "end": 808.6,
+      "speaker": "PERSON_B",
+      "text": "That you'd come all the way here",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "이렇게 찾아올 정도로",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 808.6,
+      "end": 809.96,
+      "speaker": "PERSON_C",
+      "text": "You've done a lot today",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 오늘 많이 했잖아",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 809.96,
+      "end": 811.24,
+      "speaker": "PERSON_B",
+      "text": "That's right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 812.16,
+      "end": 813.32,
+      "speaker": "PERSON_A",
+      "text": "Hey, then Thursday",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 야 그러면 목요일",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 813.32,
+      "end": 814.56,
+      "speaker": "PERSON_A",
+      "text": "Wait a minute",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 잠깐만",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 814.56,
+      "end": 815.56,
+      "speaker": "PERSON_A",
+      "text": "Then",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 그러면",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 815.56,
+      "end": 817.04,
+      "speaker": "PERSON_A",
+      "text": "Is tomorrow Thursday?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "내일 목요일 맞니?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 817.04,
+      "end": 817.6,
+      "speaker": "PERSON_B",
+      "text": "That's right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 817.6,
+      "end": 818.48,
+      "speaker": "PERSON_B",
+      "text": "I'll go at 11:30",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 11시 반에 갈게",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 818.48,
+      "end": 819.42,
+      "speaker": "PERSON_A",
+      "text": "Hey, don't go,",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "야 오지 마",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 819.42,
+      "end": 820.36,
+      "speaker": "PERSON_A",
+      "text": "you have class",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 너 수업있다며",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 820.36,
+      "end": 821.7,
+      "speaker": "PERSON_B",
+      "text": "I just want to sneak out",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "그냥 빼고 오고 싶어",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 821.7,
+      "end": 822.9,
+      "speaker": "PERSON_C",
+      "text": "They just don't like that professor.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "얘는 그냥 그 교수님 안 좋아해",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 824.4,
+      "end": 827.68,
+      "speaker": "PERSON_B",
+      "text": "But luckily, my exam score came out not too badly",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 다행히 시험 점수는 나쁘지 않게 나왔어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 827.68,
+      "end": 829.16,
+      "speaker": "PERSON_C",
+      "text": "Showing off all of a sudden",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 자랑하네 갑자기",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 829.16,
+      "end": 831.66,
+      "speaker": "PERSON_A",
+      "text": "Hey, but I’m already at 18, do I need two more?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 야 근데 나도 18명인데 2명 더 해야 되나?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 831.66,
+      "end": 833.06,
+      "speaker": "PERSON_A",
+      "text": "Or are we going with 50% now?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "아니면 50%에 붙어 지금?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 833.06,
+      "end": 833.9,
+      "speaker": "PERSON_B",
+      "text": "Oh, let's go with 50%",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 아 50% 하자",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 833.9,
+      "end": 835.18,
+      "speaker": "PERSON_B",
+      "text": "Oh but then there won't be much of a difference",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 아 근데 그렇게 차이가 안 나",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 835,
+      "end": 837,
+      "speaker": "PERSON_B",
+      "text": "I'm 16... no, wait, but then that",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "나 16... 아니 근데 그",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 837.14,
+      "end": 838.78,
+      "speaker": "PERSON_A",
+      "text": "11, 18, 20.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 11, 18, 20이야",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 838.78,
+      "end": 839.86,
+      "speaker": "PERSON_B",
+      "text": "But it's 11, 18, 20?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "근데 11,18, 20이야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 839.86,
+      "end": 841.04,
+      "speaker": "PERSON_C",
+      "text": " 22",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 22",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 841.04,
+      "end": 841.98,
+      "speaker": "PERSON_A",
+      "text": "Oh, you've done a lot",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 어 많이 했네",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 841.98,
+      "end": 844.42,
+      "speaker": "PERSON_B",
+      "text": "But this, I mean, just a second, sorry",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 이거 그러니까 잠깐만 미안",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 844.42,
+      "end": 846.9,
+      "speaker": "PERSON_B",
+      "text": "We're not talking about the final one, are we?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 우리 최종 그거 얘기하는 거 아니야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 846.9,
+      "end": 849.5,
+      "speaker": "PERSON_B",
+      "text": "Oh sorry, sorry. I got confused.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 아 미안 미안. 착각했어.",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 852.88,
+      "end": 854.88,
+      "speaker": "PERSON_C",
+      "text": "But just keep filling this part up",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 여기만 더 채우다가",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 856.3,
+      "end": 858.54,
+      "speaker": "PERSON_C",
+      "text": "Luckily, we've done a lot.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 마침 우리가 많이 했어.",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 858.54,
+      "end": 862.12,
+      "speaker": "PERSON_C",
+      "text": "Then it should be fine to fill in Casey's group when we get there.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "그럼 그때 가서 Casey네 집단 채워도 되는 거니까.",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 862.12,
+      "end": 863.54,
+      "speaker": "PERSON_A",
+      "text": "It's uncomfortable for you to come.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " 너 오는 게 불편해.",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 863.54,
+      "end": 866.16,
+      "speaker": "PERSON_A",
+      "text": "Because there are already three people there, so it’s impossible to do it with three people there?",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "korean_text": " 왜냐면 거기 지금 3명이 할 수가 없다니까?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 866.16,
+      "end": 867.88,
+      "speaker": "PERSON_C",
+      "text": "Really? Then I won't do it.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그래? 그럼 나 안 할게.",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 868.68,
+      "end": 870.36,
+      "speaker": "PERSON_A",
+      "text": "Huh? Suddenly you're just so cool about it",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": "어? 갑자기 그냥 개쿨하네",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 871.22,
+      "end": 872.66,
+      "speaker": "PERSON_A",
+      "text": "I don't know, do whatever you want.",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 몰라, 니 하고 싶은 대로 해.",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 873,
+      "end": 875.36,
+      "speaker": "PERSON_B",
+      "text": "It feels like you're trying to dissuade me by giving reasons",
+      "utterance_type": "Social Negative",
+      "annotation_source": "gemma",
+      "korean_text": " 근거를 들어 나를 만류하는 것 같아서",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 875.36,
+      "end": 877.36,
+      "speaker": "PERSON_A",
+      "text": "No, skipping class to come here is kind of extreme, don't you think?",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "아니 수업까지 빠지고 오는 건  좀 그렇잖아",
+      "qwen_utterance_type": "Social Negative"
+    },
+    {
+      "start": 877.36,
+      "end": 879.36,
+      "speaker": "PERSON_B",
+      "text": "Oh, I skipped last time too, but",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "아 저번에도 빠졌어 근데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 879.36,
+      "end": 880.36,
+      "speaker": "PERSON_A",
+      "text": "Whoa",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 헐",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 880.36,
+      "end": 882.36,
+      "speaker": "PERSON_C",
+      "text": "But for now, we gotta recover it today",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 근데 일단 오늘 회수해야겠네",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 882.36,
+      "end": 884.36,
+      "speaker": "PERSON_B",
+      "text": "There aren't many helmets, are there?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "그 헬멧 많이 없어?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 884.36,
+      "end": 885.36,
+      "speaker": "PERSON_B",
+      "text": "Do you have any helmets?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "헬멧 좀 있어",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 885.36,
+      "end": 886.36,
+      "speaker": "PERSON_A",
+      "text": "Plenty",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "많아",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 886.36,
+      "end": 887.36,
+      "speaker": "PERSON_C",
+      "text": "Ten",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 10",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 888.36,
+      "end": 889.36,
+      "speaker": "PERSON_A",
+      "text": "of them",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "개",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 889.36,
+      "end": 890.36,
+      "speaker": "PERSON_C",
+      "text": "Should be ten left",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 10개 남았을걸",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 890.36,
+      "end": 891.36,
+      "speaker": "PERSON_A",
+      "text": "Ten should be enough",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 10개면 충분하지",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 891.36,
+      "end": 893.36,
+      "speaker": "PERSON_B",
+      "text": "The bin around Hall-A is a bit...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Hall-A 정도만 통이 조금",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 893.36,
+      "end": 895.36,
+      "speaker": "PERSON_A",
+      "text": "Maybe it's too small",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "korean_text": "아 작을까 봐",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 895.36,
+      "end": 897.36,
+      "speaker": "PERSON_C",
+      "text": "I went to Hall-A and came back today.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 오늘 갔다왔어 Hall-A를",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 897.36,
+      "end": 898.36,
+      "speaker": "PERSON_B",
+      "text": "Uh",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 어",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 898.36,
+      "end": 899.36,
+      "speaker": "PERSON_C",
+      "text": "But",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 근데",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 901.36,
+      "end": 902.36,
+      "speaker": "PERSON_B",
+      "text": "It should be fine",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "korean_text": " 괜찮을 것 같아",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 905.62,
+      "end": 906.25,
+      "speaker": "PERSON_B",
+      "text": "They'll put it in themselves, that level of organization at least.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 알아서 넣겠지 뭐 그런 정리 정도는",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 906.25,
+      "end": 907.32,
+      "speaker": "PERSON_B",
+      "text": "You should handle basic organization on your own",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 본인이 알아서 해야지",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 908.9,
+      "end": 909.64,
+      "speaker": "PERSON_A",
+      "text": "Next to-do: Organized.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 다음 투두에요 정리했다",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 909.64,
+      "end": 911.62,
+      "speaker": "PERSON_A",
+      "text": "Thursday, tomorrow at 11:30, you and I have the experiment.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 목요일 내일 11시 반 너랑 나랑 실험",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 911.62,
+      "end": 912.12,
+      "speaker": "PERSON_A",
+      "text": "Come if you can",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 너 올 수 있으면 오고",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 912.12,
+      "end": 914.04,
+      "speaker": "PERSON_A",
+      "text": "Calculate by Saturday at 4 PM",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": "토요일 4시까지 너 계산",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 914.04,
+      "end": 918.52,
+      "speaker": "PERSON_A",
+      "text": "Taylor, but after trying it, right now Jordan has some outline, but you don't have anything at all, do you?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "Taylor 근데 해보고 이게 지금 Jordan은 어느 정도 아웃라인 나는 너는 전혀 안 돼 있잖아",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 918.52,
+      "end": 920.78,
+      "speaker": "PERSON_A",
+      "text": "If it doesn't work, just immediately send us a Kakao message",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 안 됐으면 바로바로 그냥 카톡 줘 우리한테",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 920.78,
+      "end": 921.96,
+      "speaker": "PERSON_A",
+      "text": "Let's think about it together,",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 같이 고민하자",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 921.96,
+      "end": 923.06,
+      "speaker": "PERSON_A",
+      "text": "don't feel too much pressure",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 너무 부담 갖지 말고",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 923.06,
+      "end": 923.88,
+      "speaker": "PERSON_C",
+      "text": "Yeah",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": "그래",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 923.88,
+      "end": 926.08,
+      "speaker": "PERSON_A",
+      "text": "I think it might be too much pressure for you",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "너가 너무 부담일 거 같아가지고",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 926.08,
+      "end": 926.94,
+      "speaker": "PERSON_A",
+      "text": "Just talk to me right away,",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": "바로바로 얘기해",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 926.94,
+      "end": 927.7,
+      "speaker": "PERSON_A",
+      "text": "I'll also think about it",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 나도 생각 좀 해볼게",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 927.7,
+      "end": 928.26,
+      "speaker": "PERSON_B",
+      "text": "Right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 928.26,
+      "end": 930.6,
+      "speaker": "PERSON_A",
+      "text": "And if you have any ideas, let me know",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 그러고 너도 아이디어 있으면 얘기하고",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 930.94,
+      "end": 931.94,
+      "speaker": "PERSON_B",
+      "text": "Right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "korean_text": " 맞아",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 932.36,
+      "end": 938.1,
+      "speaker": "PERSON_A",
+      "text": "Let's organize the content and meet on Sunday at 7 PM to finalize it, then submit on Monday",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 내용 정리하고 일요일 오후 7시에 만나서 최종 마무리 하고 월요일에 제출하고",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 938.1,
+      "end": 941.54,
+      "speaker": "PERSON_A",
+      "text": "Let's just submit this for now and handle the collection and gift cards later",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "korean_text": " 수거랑 기프티콘 나중에 이거 그냥 제출 하고 나중에 하자",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 941.54,
+      "end": 943.32,
+      "speaker": "PERSON_B",
+      "text": "Are all the settlement documents correct?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 정산서 다 맞나요?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 943.32,
+      "end": 944.3,
+      "speaker": "PERSON_B",
+      "text": "Price?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 가격?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 944.3,
+      "end": 946.78,
+      "speaker": "PERSON_A",
+      "text": "I think it's correct.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 난 맞다고 생각해",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 946.78,
+      "end": 951.36,
+      "speaker": "PERSON_A",
+      "text": "Oh, and today's survey—please submit the final, last survey.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "아 그리고 오늘 survey  내라 최종 마지막 survey",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 951.36,
+      "end": 952.96,
+      "speaker": "PERSON_C",
+      "text": "Are you recording right now?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 지금 녹음 중이야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 952.96,
+      "end": 956.26,
+      "speaker": "PERSON_C",
+      "text": "Thank you all for your hard work.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 고생하셨습니다 다들",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 956.26,
+      "end": 956.76,
+      "speaker": "PERSON_B",
+      "text": "End.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 끝",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 956.76,
+      "end": 958.12,
+      "speaker": "PERSON_C",
+      "text": "Are you listening to this...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 이거 들으시는...",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 958.12,
+      "end": 959.32,
+      "speaker": "PERSON_C",
+      "text": "What's that?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그건 뭐야",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 959.32,
+      "end": 961.22,
+      "speaker": "PERSON_A",
+      "text": "What's the lab name there?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "실험실 이름이 뭐지 거기",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 961.22,
+      "end": 962.12,
+      "speaker": "PERSON_C",
+      "text": "I don't know the lab name, though.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": "실험실 이름은 모르는데",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 962.12,
+      "end": 963.22,
+      "speaker": "PERSON_B",
+      "text": "Logan fighting!",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " Logan 화이팅!",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 963.22,
+      "end": 964.62,
+      "speaker": "PERSON_C",
+      "text": "What's the professor's name?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 그 교수님 성함 뭐지?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 964.62,
+      "end": 965.64,
+      "speaker": "PERSON_C",
+      "text": "the professor",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 교수님",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 965.64,
+      "end": 966.74,
+      "speaker": "PERSON_C",
+      "text": "The professor is...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 교수님이",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 966.74,
+      "end": 969.06,
+      "speaker": "PERSON_B",
+      "text": "Logan, fighting! Logan, stay strong!",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": " Logan화이팅 Logan야 화이탱해라",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 969.06,
+      "end": 970.14,
+      "speaker": "PERSON_C",
+      "text": "Who is Logan?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Logan 누구?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 970.14,
+      "end": 971.06,
+      "speaker": "PERSON_B",
+      "text": " Logan",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " Logan",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 971.06,
+      "end": 971.9,
+      "speaker": "PERSON_C",
+      "text": "Do you know them?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 아는 사람이야?",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 971.9,
+      "end": 972.78,
+      "speaker": "PERSON_B",
+      "text": "Oh, the orchestra",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "korean_text": " 어 오케스트라",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 972.78,
+      "end": 973.66,
+      "speaker": "PERSON_A",
+      "text": "Yes, we're done now",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 네 저희 이제 끝내",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 973.66,
+      "end": 975.28,
+      "speaker": "PERSON_A",
+      "text": "Our final survey",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "korean_text": " 저희 마지막 서베이",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 975.28,
+      "end": 976.9,
+      "speaker": "PERSON_A",
+      "text": "What? I’ll submit the meeting report.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "korean_text": " 뭐야 회의 제출하겠습니다",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 976.9,
+      "end": 978.28,
+      "speaker": "PERSON_C",
+      "text": "It's truly moving",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "korean_text": "정말 눈물겹네요",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 979.02,
+      "end": 979.32,
+      "speaker": "PERSON_C",
+      "text": "You've worked hard",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "korean_text": " 고생하셨습니다",
+      "qwen_utterance_type": "Cooperation"
+    }
+  ]
+}

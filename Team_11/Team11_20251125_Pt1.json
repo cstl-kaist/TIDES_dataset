@@ -1,0 +1,1642 @@
+{
+  "segments": [
+    {
+      "start": 0,
+      "end": 2,
+      "speaker": "PERSON_A",
+      "text": " I'll say the name again.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 2,
+      "end": 5,
+      "speaker": "PERSON_C",
+      "text": "Should we speak Korean?  Morgan",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 5,
+      "end": 6,
+      "speaker": "PERSON_A",
+      "text": " Alex",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 6,
+      "end": 7,
+      "speaker": "PERSON_B",
+      "text": "Jordan",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 8,
+      "end": 11,
+      "speaker": "PERSON_A",
+      "text": " Then, I think it's all connected like this.",
+      "utterance_type": "Linking & Connecting",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 11,
+      "end": 12,
+      "speaker": "PERSON_C",
+      "text": " Yes, the line connection is good.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 14,
+      "end": 19,
+      "speaker": "PERSON_C",
+      "text": " But if the LED doesn't come in, it might not be soldered well.",
+      "utterance_type": "Linking Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 19,
+      "end": 20,
+      "speaker": "PERSON_A",
+      "text": " Is that so?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 21,
+      "end": 22,
+      "speaker": "PERSON_B",
+      "text": " It seems to have been done well.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 23,
+      "end": 25,
+      "speaker": "PERSON_C",
+      "text": " Then there was only a delivery problem.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 25,
+      "end": 26,
+      "speaker": "PERSON_C",
+      "text": " The GPT said so.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 27,
+      "end": 28,
+      "speaker": "PERSON_A",
+      "text": " Really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 32.2,
+      "end": 33.05,
+      "speaker": "PERSON_A",
+      "text": "Because it's like that because I read it and didn't read it.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 33.05,
+      "end": 33.2,
+      "speaker": "PERSON_A",
+      "text": "Oh, really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 33.2,
+      "end": 34.2,
+      "speaker": "PERSON_C",
+      "text": " Yes.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 34.2,
+      "end": 35.2,
+      "speaker": "PERSON_A",
+      "text": " Try again.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 35.2,
+      "end": 38.2,
+      "speaker": "PERSON_D",
+      "text": " I didn't even read the title.",
+      "utterance_type": "Task/Process Negative",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 56.2,
+      "end": 58.2,
+      "speaker": "PERSON_A",
+      "text": " I'm uploading it.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 61.2,
+      "end": 62.2,
+      "speaker": "PERSON_A",
+      "text": " Can I do this?",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 76.2,
+      "end": 77.2,
+      "speaker": "PERSON_A",
+      "text": " Serial monitor?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 81.2,
+      "end": 83.2,
+      "speaker": "PERSON_A",
+      "text": " Ah, please scan your RFID card.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 83.2,
+      "end": 85.2,
+      "speaker": "PERSON_A",
+      "text": " I'll do this once.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 92.44,
+      "end": 94.44,
+      "speaker": "PERSON_A",
+      "text": " The team number can be different.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 94.44,
+      "end": 97.14,
+      "speaker": "PERSON_A",
+      "text": " I used a different code.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 97.14,
+      "end": 98.74,
+      "speaker": "PERSON_A",
+      "text": " Remy and...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 98.74,
+      "end": 100.9,
+      "speaker": "PERSON_A",
+      "text": " Where is the LED?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 100.9,
+      "end": 104.3,
+      "speaker": "PERSON_B",
+      "text": " LED digital pin 2.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 104.3,
+      "end": 105.3,
+      "speaker": "PERSON_A",
+      "text": " Number 2?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 107.34,
+      "end": 109.34,
+      "speaker": "PERSON_A",
+      "text": " One more time.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 133.12,
+      "end": 135.12,
+      "speaker": "PERSON_B",
+      "text": " Then is it connected?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 141.54,
+      "end": 143.54,
+      "speaker": "PERSON_A",
+      "text": " Let's ask the chief editor again.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 179.84,
+      "end": 181.6,
+      "speaker": "PERSON_A",
+      "text": " Should we take a picture?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 187.44,
+      "end": 188.62,
+      "speaker": "PERSON_A",
+      "text": " Let's try again.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 198.78,
+      "end": 199.84,
+      "speaker": "PERSON_A",
+      "text": " Oh, yes.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 199.84,
+      "end": 200.68,
+      "speaker": "PERSON_B",
+      "text": " Take a look.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 200.68,
+      "end": 203.38,
+      "speaker": "PERSON_C",
+      "text": "Look.  Oh, that's all.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 203.38,
+      "end": 205.88,
+      "speaker": "PERSON_B",
+      "text": "Have a look at this.  Yeah.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 205.88,
+      "end": 209.88,
+      "speaker": "PERSON_B",
+      "text": "Side debugging.  If you give me a debugging code.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 212.88,
+      "end": 214.38,
+      "speaker": "PERSON_A",
+      "text": "Oh, good.  Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 217.38,
+      "end": 218.38,
+      "speaker": "PERSON_A",
+      "text": " Good.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 219.38,
+      "end": 223.38,
+      "speaker": "PERSON_A",
+      "text": " Is this 10 right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 227.38,
+      "end": 229.38,
+      "speaker": "PERSON_A",
+      "text": " Is it connected to 10?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 236.38,
+      "end": 238.38,
+      "speaker": "PERSON_B",
+      "text": " SDA is connected to 12.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 239.38,
+      "end": 241.38,
+      "speaker": "PERSON_A",
+      "text": " Oh, it's correct.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 246.38,
+      "end": 248.38,
+      "speaker": "PERSON_A",
+      "text": " I can't type.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Task/Process Negative"
+    },
+    {
+      "start": 249.38,
+      "end": 253.38,
+      "speaker": "PERSON_A",
+      "text": " I'm going to take a look at the basic one.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 257.38,
+      "end": 259.38,
+      "speaker": "PERSON_A",
+      "text": " Pin LED E.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 259.38,
+      "end": 261.38,
+      "speaker": "PERSON_A",
+      "text": " Is that right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 261.38,
+      "end": 263.38,
+      "speaker": "PERSON_D",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 263.38,
+      "end": 265.38,
+      "speaker": "PERSON_B",
+      "text": " This is either this or this.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 265.38,
+      "end": 267.38,
+      "speaker": "PERSON_C",
+      "text": " Oh, that's right.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 269.38,
+      "end": 271.38,
+      "speaker": "PERSON_C",
+      "text": " It doesn't seem like a problem.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 271.38,
+      "end": 273.38,
+      "speaker": "PERSON_A",
+      "text": " Serial begin.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 275.38,
+      "end": 277.38,
+      "speaker": "PERSON_A",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 281.38,
+      "end": 283.38,
+      "speaker": "PERSON_A",
+      "text": " What is the problem?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 283.38,
+      "end": 287.38,
+      "speaker": "PERSON_D",
+      "text": "Turn this one around.  Yes.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 299.38,
+      "end": 301.38,
+      "speaker": "PERSON_A",
+      "text": " It's not working right now.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 303.38,
+      "end": 305.38,
+      "speaker": "PERSON_B",
+      "text": " Did you see the video I just uploaded?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 318.38,
+      "end": 333.22,
+      "speaker": "PERSON_A",
+      "text": " Public",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 334.22,
+      "end": 336.52,
+      "speaker": "PERSON_A",
+      "text": " Hmm...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 337.52,
+      "end": 339.52,
+      "speaker": "PERSON_C",
+      "text": "Delivery problem...  But the ground...",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 345.62,
+      "end": 346.41,
+      "speaker": "PERSON_B",
+      "text": "Then this one can't be transported right now",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 346.41,
+      "end": 346.62,
+      "speaker": "PERSON_B",
+      "text": "That's right",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 347.92,
+      "end": 349.82,
+      "speaker": "PERSON_B",
+      "text": "These are...  Ground and battery",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 349.82,
+      "end": 351.22,
+      "speaker": "PERSON_B",
+      "text": " These will have no problems",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 351.72,
+      "end": 352.72,
+      "speaker": "PERSON_A",
+      "text": " The rest is...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 360.72,
+      "end": 362.22,
+      "speaker": "PERSON_B",
+      "text": " I need to connect it again",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 363.22,
+      "end": 364.84,
+      "speaker": "PERSON_C",
+      "text": " Let's try it again.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 364.84,
+      "end": 366.92,
+      "speaker": "PERSON_C",
+      "text": " SDA 10.",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 369.18,
+      "end": 371.58,
+      "speaker": "PERSON_B",
+      "text": " From 9?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 371.58,
+      "end": 373.68,
+      "speaker": "PERSON_C",
+      "text": " 9 is...",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 373.68,
+      "end": 374.92,
+      "speaker": "PERSON_C",
+      "text": " Oh, there you go.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 374.92,
+      "end": 376.42,
+      "speaker": "PERSON_C",
+      "text": " Oh, I did that.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 376.42,
+      "end": 378.06,
+      "speaker": "PERSON_B",
+      "text": " 9, 10.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 378.06,
+      "end": 379.06,
+      "speaker": "PERSON_C",
+      "text": " That's good.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 381.94,
+      "end": 383.4,
+      "speaker": "PERSON_B",
+      "text": " 9, 20.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 386.04,
+      "end": 387.3,
+      "speaker": "PERSON_B",
+      "text": " 21.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 391.18,
+      "end": 392.96,
+      "speaker": "PERSON_B",
+      "text": " 23.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 393.22,
+      "end": 395.22,
+      "speaker": "PERSON_C",
+      "text": "10?  Uh...",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 396.22,
+      "end": 398.22,
+      "speaker": "PERSON_A",
+      "text": "Yes.  13?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 398.22,
+      "end": 400.22,
+      "speaker": "PERSON_C",
+      "text": "Right.  It's up to 13.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 400.22,
+      "end": 403.22,
+      "speaker": "PERSON_C",
+      "text": " 9, 10, 11, 12, 14.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 403.22,
+      "end": 405.22,
+      "speaker": "PERSON_C",
+      "text": " Oh my gosh.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 407.22,
+      "end": 410.22,
+      "speaker": "PERSON_B",
+      "text": " It's down to 12 and 13.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 410.22,
+      "end": 412.22,
+      "speaker": "PERSON_C",
+      "text": "Yes.  Next?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 414.22,
+      "end": 417.22,
+      "speaker": "PERSON_C",
+      "text": " Number 9 is RST.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 418.22,
+      "end": 420.22,
+      "speaker": "PERSON_B",
+      "text": " Number 9 RST",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 440.12,
+      "end": 442.12,
+      "speaker": "PERSON_A",
+      "text": " I'm not sure about this one.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 442.12,
+      "end": 443.12,
+      "speaker": "PERSON_B",
+      "text": " RST",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 443.12,
+      "end": 445.12,
+      "speaker": "PERSON_C",
+      "text": " 10",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 445.12,
+      "end": 447.12,
+      "speaker": "PERSON_B",
+      "text": " RST",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 447.12,
+      "end": 449.12,
+      "speaker": "PERSON_C",
+      "text": " Oh, it's different.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 449.12,
+      "end": 453.12,
+      "speaker": "PERSON_C",
+      "text": "10  SDA",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 453.12,
+      "end": 455.12,
+      "speaker": "PERSON_B",
+      "text": " SDA",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 457.12,
+      "end": 463.12,
+      "speaker": "PERSON_A",
+      "text": "Can't we just plug this in right away?  Like this?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 463.12,
+      "end": 465.12,
+      "speaker": "PERSON_D",
+      "text": " So what I offered you",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 465.12,
+      "end": 467.12,
+      "speaker": "PERSON_C",
+      "text": " Isn't that what you did earlier?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 467.12,
+      "end": 473.56,
+      "speaker": "PERSON_A",
+      "text": "If you put this on the board...  But since we did it, we can just see if it works.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 473.56,
+      "end": 475.06,
+      "speaker": "PERSON_C",
+      "text": "Did you do number 11?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 475.06,
+      "end": 475.78,
+      "speaker": "PERSON_C",
+      "text": "Number 11!",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 475.78,
+      "end": 477.44,
+      "speaker": "PERSON_C",
+      "text": " M-O-S-I",
+      "utterance_type": "Other / Neutral",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Problems"
+    },
+    {
+      "start": 477.44,
+      "end": 480.7,
+      "speaker": "PERSON_A",
+      "text": " I think it's going to go around even now.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 480.7,
+      "end": 483.08,
+      "speaker": "PERSON_A",
+      "text": " This method is more effective.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 483.08,
+      "end": 486.12,
+      "speaker": "PERSON_C",
+      "text": " Then put this back in here and...",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 488.24,
+      "end": 489.64,
+      "speaker": "PERSON_C",
+      "text": " Then do we stand them up?",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 489.64,
+      "end": 490.24,
+      "speaker": "PERSON_B",
+      "text": " Yeah.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 490.24,
+      "end": 492.24,
+      "speaker": "PERSON_C",
+      "text": " Wouldn't it be easier to stand them upside down?",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 493.66,
+      "end": 494.78,
+      "speaker": "PERSON_C",
+      "text": " So, put the cards...",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 494.78,
+      "end": 496.82,
+      "speaker": "PERSON_C",
+      "text": " Oh, no, I don't think it matters.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 496.82,
+      "end": 500.06,
+      "speaker": "PERSON_B",
+      "text": " I feel like it's more awkward to think the other way around.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 500.06,
+      "end": 501.96,
+      "speaker": "PERSON_B",
+      "text": " First of all,",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 501.96,
+      "end": 504.26,
+      "speaker": "PERSON_A",
+      "text": " Put it in.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 504.26,
+      "end": 508.2,
+      "speaker": "PERSON_B",
+      "text": " Let's start with the ground.",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 508.2,
+      "end": 512,
+      "speaker": "PERSON_A",
+      "text": " Ground.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 512,
+      "end": 513.8,
+      "speaker": "PERSON_C",
+      "text": " Oh, you're changing that too?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 513.8,
+      "end": 514.68,
+      "speaker": "PERSON_B",
+      "text": " Where's the bolt?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 514.68,
+      "end": 516.2,
+      "speaker": "PERSON_B",
+      "text": " I'm sorry.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 516.2,
+      "end": 521.14,
+      "speaker": "PERSON_B",
+      "text": " I'll take a short one.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 521.14,
+      "end": 523.48,
+      "speaker": "PERSON_A",
+      "text": " A long one?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 523.48,
+      "end": 525.48,
+      "speaker": "PERSON_A",
+      "text": " Long one?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 525.48,
+      "end": 527.48,
+      "speaker": "PERSON_C",
+      "text": " The thin one?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 527.48,
+      "end": 529.48,
+      "speaker": "PERSON_A",
+      "text": " Yes, yes",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 529.48,
+      "end": 531.48,
+      "speaker": "PERSON_B",
+      "text": " Ah.. 8.3 volts",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 531.48,
+      "end": 533.48,
+      "speaker": "PERSON_A",
+      "text": " 3.3",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 533.48,
+      "end": 537.48,
+      "speaker": "PERSON_C",
+      "text": "Right  3.4 volts",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 537.48,
+      "end": 539.48,
+      "speaker": "PERSON_B",
+      "text": " Black is ground",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 539.48,
+      "end": 543.48,
+      "speaker": "PERSON_C",
+      "text": "Yes, black is ground  Minus ground",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 549.48,
+      "end": 551.48,
+      "speaker": "PERSON_A",
+      "text": " It's hard",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 551.48,
+      "end": 552.93,
+      "speaker": "PERSON_B",
+      "text": "It's connected.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 552.93,
+      "end": 554.48,
+      "speaker": "PERSON_B",
+      "text": "What's number 9?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 554.48,
+      "end": 558.48,
+      "speaker": "PERSON_C",
+      "text": " Number 9 is RST.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 558.48,
+      "end": 560.48,
+      "speaker": "PERSON_C",
+      "text": " Reset code?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 560.48,
+      "end": 562.48,
+      "speaker": "PERSON_C",
+      "text": " I need to reset it.",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 562.48,
+      "end": 565.48,
+      "speaker": "PERSON_C",
+      "text": " Next, number 10 is SDA.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 565.48,
+      "end": 568.48,
+      "speaker": "PERSON_C",
+      "text": " Number 10 is telecommunications, but this one connects well.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 570.48,
+      "end": 573.48,
+      "speaker": "PERSON_A",
+      "text": " Number 11 is MOSI.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 573.48,
+      "end": 575.48,
+      "speaker": "PERSON_C",
+      "text": " Can you see this?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 575.48,
+      "end": 577.48,
+      "speaker": "PERSON_A",
+      "text": " I have good eyes.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 577.48,
+      "end": 579.48,
+      "speaker": "PERSON_B",
+      "text": " MOSI?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 583.14,
+      "end": 584.23,
+      "speaker": "PERSON_A",
+      "text": "There's also MISO.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 584.23,
+      "end": 584.84,
+      "speaker": "PERSON_A",
+      "text": "That's 12.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 584.84,
+      "end": 585.14,
+      "speaker": "PERSON_A",
+      "text": "MISo?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 585.14,
+      "end": 587.14,
+      "speaker": "PERSON_C",
+      "text": " It's my name.",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 587.14,
+      "end": 589.14,
+      "speaker": "PERSON_A",
+      "text": " Next is...",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 589.14,
+      "end": 591.14,
+      "speaker": "PERSON_C",
+      "text": " 13 is SCK",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 591.14,
+      "end": 595.14,
+      "speaker": "PERSON_C",
+      "text": " I think it was well connected to SD.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 595.14,
+      "end": 597.14,
+      "speaker": "PERSON_C",
+      "text": " What was this?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 597.14,
+      "end": 599.14,
+      "speaker": "PERSON_A",
+      "text": " Why?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 599.14,
+      "end": 601.14,
+      "speaker": "PERSON_B",
+      "text": " Connecting to the computer...",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 601.14,
+      "end": 603.14,
+      "speaker": "PERSON_A",
+      "text": " Why?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 603.14,
+      "end": 609.14,
+      "speaker": "PERSON_A",
+      "text": "Then,  I'll use this one.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 612.14,
+      "end": 614.14,
+      "speaker": "PERSON_C",
+      "text": " Oh, it's screenshot.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 614.14,
+      "end": 617.14,
+      "speaker": "PERSON_C",
+      "text": " I'll capture that and put it in the GPT.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 644.42,
+      "end": 646.42,
+      "speaker": "PERSON_C",
+      "text": " I don't think it's working.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 666.14,
+      "end": 668.14,
+      "speaker": "PERSON_A",
+      "text": " I'm getting all of these right.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 683.14,
+      "end": 687.14,
+      "speaker": "PERSON_A",
+      "text": " I'll show you the monitor.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 687.14,
+      "end": 693.14,
+      "speaker": "PERSON_A",
+      "text": " Oh, it's white.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 693.14,
+      "end": 699.14,
+      "speaker": "PERSON_C",
+      "text": " It's printed here.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 823.26,
+      "end": 825.26,
+      "speaker": "PERSON_C",
+      "text": " Let's do it with another one",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 825.26,
+      "end": 827.26,
+      "speaker": "PERSON_C",
+      "text": " Let's just plug it in",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    },
+    {
+      "start": 827.26,
+      "end": 829.26,
+      "speaker": "PERSON_D",
+      "text": " I think we should plug it",
+      "utterance_type": "Naming Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 829.26,
+      "end": 831.26,
+      "speaker": "PERSON_D",
+      "text": " I'll just use my strength",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 833.26,
+      "end": 837.26,
+      "speaker": "PERSON_D",
+      "text": "hahahaha I just need to check the code again  so please wait a moment",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 837.26,
+      "end": 838.06,
+      "speaker": "PERSON_A",
+      "text": "ah, hello",
+      "utterance_type": "Social / Humor",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Social / Humor"
+    },
+    {
+      "start": 838.06,
+      "end": 839.3,
+      "speaker": "PERSON_A",
+      "text": "wait a minute,",
+      "utterance_type": "Structuring",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Structuring"
+    },
+    {
+      "start": 839.3,
+      "end": 841.26,
+      "speaker": "PERSON_A",
+      "text": "it's not connected yet",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 843.26,
+      "end": 845.26,
+      "speaker": "PERSON_D",
+      "text": " no?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 845.26,
+      "end": 847.26,
+      "speaker": "PERSON_A",
+      "text": " oh really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 883.64,
+      "end": 884.28,
+      "speaker": "PERSON_A",
+      "text": "I'm sorry, but the formula version shouldn't be released as a public service.",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 884.28,
+      "end": 884.44,
+      "speaker": "PERSON_A",
+      "text": "This is new, right?",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 884.76,
+      "end": 884.96,
+      "speaker": "PERSON_D",
+      "text": " Yes.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Solutions"
+    },
+    {
+      "start": 885.12,
+      "end": 887.32,
+      "speaker": "PERSON_A",
+      "text": " It's new, but then that's not a problem.",
+      "utterance_type": "Linking Solutions",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 890.14,
+      "end": 891.16,
+      "speaker": "PERSON_C",
+      "text": " What's the problem?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 891.86,
+      "end": 893,
+      "speaker": "PERSON_C",
+      "text": " Where did it go wrong?",
+      "utterance_type": "Naming Problems",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Linking Solutions"
+    },
+    {
+      "start": 907.26,
+      "end": 909.26,
+      "speaker": "PERSON_C",
+      "text": " I'm going to put the light in the box.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 910,
+      "end": 915,
+      "speaker": "PERSON_B",
+      "text": "Thank you for waiting for me.",
+      "utterance_type": "Cooperation",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Cooperation"
+    },
+    {
+      "start": 915.26,
+      "end": 917.26,
+      "speaker": "PERSON_D",
+      "text": " It's coming in no matter where you plug it in.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Naming Problems"
+    },
+    {
+      "start": 917.26,
+      "end": 919.26,
+      "speaker": "PERSON_C",
+      "text": " Oh, really?",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Active listening"
+    },
+    {
+      "start": 919.26,
+      "end": 921.26,
+      "speaker": "PERSON_C",
+      "text": " But the lights come in here.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 921.26,
+      "end": 923.26,
+      "speaker": "PERSON_A",
+      "text": " I'll do the code again.",
+      "utterance_type": "Proactivity",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Proactivity"
+    },
+    {
+      "start": 923.26,
+      "end": 925.26,
+      "speaker": "PERSON_D",
+      "text": " That's for uploading.",
+      "utterance_type": "Giving Information",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Giving Information"
+    },
+    {
+      "start": 933.26,
+      "end": 937.26,
+      "speaker": "PERSON_C",
+      "text": "Okay, this again.  I heard it again.",
+      "utterance_type": "Active listening",
+      "annotation_source": "gemma",
+      "qwen_utterance_type": "Other / Neutral"
+    }
+  ]
+}

@@ -1,0 +1,1525 @@
+{
+  "Team_1": {
+    "team_number": 1,
+    "project": "영상 제작 실습 수업에서 프리 프로덕션 단계를 지나고 있습니다. 오늘은 미술/소품 논의와 시나리오, 스토리보드 정교화 작업을 진행했습니다.",
+    "meetings": [
+      {
+        "date": "2025-10-17",
+        "main_topics": [
+          "소품 어느정도 확정되었고 시나리오/스토리보드도 거의 확정 직전 단계입니다.",
+          "로케이션, 소품 및 시나리오 확정.",
+          "영화 촬영 때 사용할 소품과 의상을 확정했고 배우들에게 전달할 시나리오와 스토리보드를 최종적으로 수정했습니다.",
+          "배우 의상 및 촬영에 필요한 소품을 리스트업하고 확정지었습니다.",
+          "의상과 소품 리스트, 시나리오 최종 방향성을 확정했다."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_C",
+          "PERSON_D",
+          "PERSON_E"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-10-27",
+        "main_topics": [
+          "스탭 인원 확충 논의. 주변 지인들 중에서 무페이로 충당하기로 결정. 로케 답사와 배우 미팅 시간을 확정지음",
+          "예산 투자처 및 프리프로덕션 관련해 주요 사항들을 정했습니다.",
+          "이후 일정 확정. 로케이션, 소품, 장비 등 논의",
+          "촬영 때 각자의 역할을 다시 정하고 필요한 스태프 정리를 했으며 현장 답사 시 확인할 것들과 배우 미팅 시 필요한 것들을 정리하는 시간이었습니다.",
+          "본격적인 촬영에 들어가기 앞서 구매하거나 대여해야 하는 리스트를 확정함. 팀원별로 맡아야하는 업무를 분배함."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_C",
+          "PERSON_D",
+          "PERSON_E"
+        ]
+      },
+      {
+        "date": "2025-11-06",
+        "main_topics": [
+          "촬영 장비 확인, 촬영 스텝 확인, 식사 장소 결정",
+          "촬영 전 마지막 준비(담당 역할, 식당, 소품 등)",
+          "촬영 전 마지막 회의로 현장역할, 식사 등 주요사항을 결정했습니다.",
+          "촬영 전 마지막 점검이어서 각자 촬영장에서의 역할과 지원 오는 인원의 배치를 논의하고 필요한 물품을 정리했습니다.",
+          "스토리보드 및 촬영 전 역할 분담 확정"
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_C",
+          "PERSON_D",
+          "PERSON_E"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-11-29",
+        "main_topics": [
+          "최종적인 편집 방향을 확인하고 가편집본에 대한 피드백을 주고받음.",
+          "가편 회의를 했고, 주요 편집 피드백을 논의했습니다.",
+          "최종 결과물 피드백",
+          "영상 편집본을 보고 추가로 편집할 부분에 대해 의견을 나눔",
+          "영화 편집본에 대한 피드백 공유 후 앞으로의 편집 방향성과 필요한 오디오에 대해 논의했습니다."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_C",
+          "PERSON_D",
+          "PERSON_E"
+        ],
+        "team_development_stage": "Performing"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Alex",
+      "PERSON_B": "Taylor",
+      "PERSON_C": "Drew",
+      "PERSON_D": "Reese",
+      "PERSON_E": "Blake"
+    }
+  },
+  "Team_2": {
+    "team_number": 2,
+    "project": "SBSE project: 평소에 개발하면서 느꼈던 불편했던 점에서 시작해서 그걸 automated generation을 통해서 해결할 수 있는 방안을 찾아보고, 관련 논문을 찾아보고 그걸 재현한 후 개선 방안을 찾아보는 프로젝트입니다.",
+    "meetings": [
+      {
+        "date": "2025-09-29",
+        "main_topics": [
+          "전체적인 주제의 방향성을 3개 중에 하나로 골랐음.",
+          "과제를 정리함",
+          "미팅의 방향성을 정확히 정한 것",
+          "각자의 주제를 결정하고, 그 주제를 큰 묶음으로 묶은 뒤 그 부분에 대해서 각자 정하는 부분이 중요 결정이었다고 생각합니다."
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-10-02",
+        "main_topics": [
+          "Initial Interest를 작성해서 제출함",
+          "각자 자신이 담당했던 분야를 정해 작성 후 공유함.",
+          "무엇을 교수님에게 제안해야하는가?",
+          "조사해 온걸 바탕으로 정리만 하는 미팅이라 중요한 포인트는 없었습니다"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-10-11",
+        "main_topics": [
+          "프로젝트 주제 결정",
+          "프로젝트에서 무슨 주제를 할지 정함",
+          "3개의 주제 중에서 발표주제로 사용할 주제를 선정하고, 이를 Pitch에서 어떻게 발표할 지 구상함.",
+          "아이디어 3개중에 하나인 리팩토링을 하기로 정했음"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-10-15",
+        "main_topics": [
+          "어떤 주제를 정할지 고민하다가 교수님의 이야기를 듣고 주제를 바꾸기로 함",
+          "플젝 방향성을 엎었움..",
+          "발표에 있을 세부적인 주제를 정하고 바꿈, 이를 기반으로 슬라이드 만듬.",
+          "교수님이 오셔서 프로젝트 방향성에 대해 얘기해주심"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-10-27",
+        "main_topics": [
+          "새로운 주제 후보 정하기",
+          "프로젝트아이디어를 공유햇음...",
+          "프로젝트 주제 토의",
+          "팀플 아이디어를 재구상한 뒤, 교수님께 질문할 아이디어를 추림"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-11-04",
+        "main_topics": [
+          "주제 내의 세부적인 업무를 나눠서 가짐",
+          "프로젝트 역할 분담",
+          "할일을 나눔",
+          "주제를 확정하고 해야 할 일을 결정함"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-11-11",
+        "main_topics": [
+          "프로젝트 파트를 나누고 역할을 분담함",
+          "플젝 방향성을 구체화하고 todo를 짬.",
+          "각자 분업한 일에 대해서 이야기 한뒤, 실제 프로젝트 주제에서 어떤 걸 할지 의논하고 정함.",
+          "프로젝트의 상세주제 확정 및 조사결과 보고"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-11-18",
+        "main_topics": [
+          "다음주동안 무엇을 할 지를 정함.",
+          "각자 한 일의 진행에 대해야 이야기하고, 추후 어떻게 진행해야 할지 일정과 내용을 공유함.",
+          "각자 맡은 파트의 결과 정리 및 종합",
+          "규격을 정함"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-11-26",
+        "main_topics": [
+          "플젝 전체 코드를 한바퀴 돌림.",
+          "각자 맡은 진행사항에 대해서 보고함.",
+          "11.26일 회의. 맡은 파트에서 수정할 부분 위주로 회의를 진행함",
+          "큰 결정은 따로 없었습니다."
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-02",
+        "main_topics": [
+          "교수님 만남 이전 무엇을 전달드릴지 결정",
+          "교수님과 진행 관련 면담 전, 플젝의 Evaluation을 어떤 식으로 해야할 지 의논함.",
+          "각자 해온 것들을 종합해서 앞으로의 개발 과정을 구체화함",
+          "(12/2) 교수님 미팅 전 내용 준비, 교수님께 여쭤볼 사항 정리"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-04",
+        "main_topics": [
+          "12/4: 교수님 미팅 이후 결과 해석 전 전체적으로 결과가 잘 나오냐 안나오냐에 따라서 어떤 방향으로 갈지 논의. 12/6에 결과 보고 하나로 정하기로 함.",
+          "프로젝트 발표 전까지 남은 일 정리",
+          "교수님과의 면담을 회고한뒤, 내용 정리 후 나아갈 방향을 정리함."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-06",
+        "main_topics": [
+          "발표 전까지 할일 정리 및 프로젝트 도중 마주한 문제 해결",
+          "12/6: 결과를 봤더니 Diffusion 은 문제가 없고 VQA가 문제라는 스토리라인으로 가면 될 것 같음. 각자 할일을 나누고 발표 slide만들기로함..",
+          "프로젝트의 Evaluation에 관련하여 교수님과 미팅함.",
+          "교수님 만남 정리"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-09",
+        "main_topics": [
+          "결과를 보고 발표에서 어떻게 할지 의논함.",
+          "마지막 보고서 작성 전 해야할 일"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Adjourning"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Casey",
+      "PERSON_B": "Bailey",
+      "PERSON_C": "Morgan",
+      "PERSON_D": "Taylor"
+    }
+  },
+  "Team_3": {
+    "team_number": 3,
+    "project": "전동킥보드 관련 안전 문제 중 사용자의 헬멧 착용률을 높이기 위한 방안을 고민중입니다. 헬멧 착용을 하지 않는 큰 이유를 ’탑승 순간에 가지고 있지 않아서‘ 로 정의하였습니다. 두 가지 솔루션 (공유용 헬멧 및 스테이션 설치, 휴대가 편리한 개인용 접이식 헬멧 장기대여)를 고안하고 둘 중 무엇을 선호하는지 킥보드 탑승자에게 묻는 실험을 진행중입니다.",
+    "meetings": [
+      {
+        "date": "2025-09-28",
+        "main_topics": [
+          "첫번째 실험을 마무리하고 관련해서 간단한 수정사항을 논의하였습니다.",
+          "중요한 결정은 없었고, 처음 했던 실험에서 부족했던 것들을 파악해서 보완하기 위한 회의였음. 헬멧 수량 부족 때문에 접이식 헬멧을 선택한 사람들에게는 실제로 헬멧을 제공하지 않기로 했으며, 첫 실험에서 헬멧 분실 우려를 얻게 되어서 분실 방지를 위해 헬멧에 이름표를 부착하기로 했음.",
+          "실제 사람들에게 공유형 헬멧과 접이식 헬멧 및 미착용의 선택지를 드리며 어떤 것을 선택할 것인지 확인하는 실험을 진행하였고, 실험 중 예상치 못한 헬멧 분실을 통해 앞으로의 실험에 대한 계획을 새로 세우게 되었다."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-09-30",
+        "main_topics": [
+          "실험 결과를 바탕으로 가설 검증 및 최종 솔루션에 대한 수정에 관해 논의했습니다.",
+          "전체 실험을 바탕으로 결과 분석 및 앞으로의 연구 진행 방향을 논의했다.",
+          "휴대성을 높인 접이식 헬멧과, 정해진 장소에 반납을 해야 하는 스테이션형 헬멧 중 어떤 것이 더 나을지에 대해 실험한 결과, 어차피 미착용하는 사람들에게는 어떤 방식의 헬멧이든 헬멧이 부담/귀찮음으로 여겨지고 있다는 것을 확인했고, 이에 사람들에게 덜 짐으로 여겨지는 스테이션형 헬멧 시스템을 사람들이 더 선호될 것이라고 결론을 내렸음. 또한 이 실험 환경이 우리와 피험자 사이의 가벼운 라포가 영향을 미쳤을 것이라고 생각했기 때문에 다음 실험에서 실현 가능한 시스템을 고려하고자 한다면 이 부분(사람이 헬멧을 건네주는 것 vs 그냥 스테이션에 놓여 있는 헬멧을 가지러 가는 것)을 생각해야 한다고 의견이 모였음."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-10-03",
+        "main_topics": [
+          "연구 방향에 대해 논의하였고, 스테이션 운영 및 보상 실험 진행 여부 논의하였다.",
+          "헬멧 착용에 대한 현금성 리워드를 지급하고 (공유형 스테이션의 거리 한계 보완), 액수 산정에 대한 실험을 진행하자.",
+          "스테이션은 일단 적당히 잘 구체화하고, 보상에 대해 중점적으로 확인하기로 결정했음\n각자가 생각한 것들이 있었지만 가장 구체적인 액션플랜을 가장 적극적으로 제시한 팀원 2의 의견을 따라 회의가 진행됐음."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-10-05",
+        "main_topics": [
+          "보상 실험 설계에 대해 논의했다.",
+          "헬멧 착용에 대한 보상 실험을 진행하기로 결정. 세부 사항 논의.",
+          "헬멧 스테이션 보상 실험에 대한 (거의) 모든 디테일을 정했음"
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-10-06",
+        "main_topics": [
+          "보상 실험 설계 구체화 및 실험 준비 액션 플랜을 설계했다.",
+          "실험의 기간, 대상, 모집 방법, 추가 구매, 실험 방법 등의 논의",
+          "보상의 형태가 다양할 수 있고 그것들 사이에서도 사용자에게 영향을 주는 방식이 다를 수 있다고 생각했지만 어쨌든 단순화해서 \"지금 당장\" 우리가 빠르게 할 수 있고 또 결과가 확실하게 보이는 현금 리워드 보상으로 정하고 가기로 했음. 나머지 디테일들은 큰 반론 없이 구체화되었지만, 현금 보상을 주는 단위를 어떻게 할지(특정 금액을 주는지(정액) 혹은 주행 요금의 일정 비율에 대해 보상하는지(정률))와 그 보상의 범위를 어떻게 할지에 대해서 대화가 길었음."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-10-13",
+        "main_topics": [
+          "보상 실험을 설계했습니다.",
+          "보상 실험을 다른 방식으로 재설계함.",
+          "선택된 대상자들에서, 전동 킥보드를 타는 아무 사람(학교 내에서 이동할 예정인)을 대상으로 피험자 조건이 바뀜에 따라 스테이션 위치가 유동인구가 많고 탑승자가 많을 것으로 예상되는 장소로 정함."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-10-29",
+        "main_topics": [
+          "실험이 실패한 원인을 분석하고 재설계함.",
+          "이전 마지막 회의에서 실제로 이 헬멧 시스템(with 보상)이 실험자의 개입 없이, 즉 피험자와 실험자 간의 상호작용 없이도 작동하는 시스템인지를 확인해 보기 위해 실험을 설계해서 진행했으나 아무도 참여하지 않는 최악의 결과를 맞이했음. 이에 실험을 회고하고 이를 바탕으로 첫 번째 헬멧 실험처럼 적극적으로 개입하는 상황에서 보상과 중립, 처벌의 효과를 시험해보기로 함.",
+          "보상실험의 결과를 정리하면서, 부족한 부분을 보충했고 실험의 근본적인 문제를 해결하기 위한 다음 실험 설계를 진행했다."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-11-05",
+        "main_topics": [
+          "보상 실험에 대한 결과를 정리하고 최종 산출물의 배치를 논의하였다.",
+          "보상 실험 결과 분석 및 포스터 작성을 했다.",
+          "마지막 발표 포스터 정리 직전, 우리 실험을 사람들 앞에서 뽐내기 위해 우리 실험의 finding을 찾고, 나아가 이 실험을 통해 우리가 상상할 수 있는 시스템을 구상해 보는 시간을 가졌다."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Adjourning"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Casey",
+      "PERSON_B": "Jordan",
+      "PERSON_C": "Taylor"
+    }
+  },
+  "Team_4": {
+    "team_number": 4,
+    "project": "We are coming up with a project for the course. Our main topic is perception of user privacy on social media and how users feel about share image related information based on social proximity with other users",
+    "meetings": [
+      {
+        "date": "2025-09-23",
+        "main_topics": [
+          "We were able to decide on a topic after long breainstorming, and from then we looked deeply into the topic",
+          "후반부 -- 주제를 '소셜 미디어 플랫폼에서 이미지를 공유할 때 이미지 부분별 개인정보를 관계별로(일반 팔로워, 친한 친구) 공유할 수 있는 시스템' 정도로 구체화한 부분",
+          "When we decided to move towards visual identity projects",
+          "We outlined the key direction of our research: a user privacy sentiment when uploading a post to a social media."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_C",
+          "PERSON_D",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Forming, Storming"
+      },
+      {
+        "date": "2025-10-16",
+        "main_topics": [
+          "When we decided to move towards taxonomy than implementation",
+          "Made a clear plan for the midterm presentation. Assigned a role for each team member on the project.",
+          "Today we finalized the main user study method and division of roles for future tasks",
+          "토픽 및 연구 방법을 좀 더 구체적으로 정하고 프로포절 슬라이드를 준비하기 위해 각자 만들어올 분량을 정했다"
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_C",
+          "PERSON_D",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-11-15",
+        "main_topics": [
+          "We identified all the roles and steps needed for our user study and after that was identified we divided the roles and decided days and times for running the user study",
+          "We detailed our user study design and the schedule.",
+          "Specified TODO lists for user study and set up roles, due date",
+          "We decided to use AI generated images to conduct the paper prototype testing instead of us posing as the image prompt."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_C",
+          "PERSON_D",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-07",
+        "main_topics": [
+          "Decide the roles for the final presentation material",
+          "유저스터디 결과를 분석하고, 의미있는 포인트들을 찾음, 최종 발표 슬라이드를 만들기 위해 역할을 분배함",
+          "We made a decision on the final report direction.",
+          "Deciding to do thematic analysis with the results"
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_C",
+          "PERSON_D",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Adjourning"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Jordan",
+      "PERSON_B": "Riley",
+      "PERSON_C": "Morgan",
+      "PERSON_D": "Quinn"
+    }
+  },
+  "Team_5": {
+    "team_number": 5,
+    "project": "Ai LLM, 아두이노를 활용해 인터랙션하는 것을 완성하는 프로젝트를 만들고 있습니다",
+    "meetings": [
+      {
+        "date": "2025-10-28",
+        "main_topics": [
+          "다섯 가지 아이디어로 프로젝트에 적합한지 토론한 후 적절한 세 개를 고르고 교수님께 여쭤보는 방향으로 정리한 것",
+          "교수님께 수요일에 수업 끝나고 아이디어 2개에 대해서 피드백을 받아보자.",
+          "All members shared their idea and we had to narrow it down to 2-3. 2 members said they their idea does not suit the aim of the project so they we narrowed to 3 ideas. We tried to narrow it down to 2 but in the end we decided to share with the professor first and then choice the top2 to present in class",
+          "We managed to narrow down the project topic to three options",
+          "We managed to narrow down our project options to 3 dueing the meeting (but later with the help of the professor down to 2)."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_D",
+          "PERSON_E",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-11-03",
+        "main_topics": [
+          "오늘은 주제 발표를 위해 아이디어를 하나로 결정하였다. 그리고 같이 그 프로젝트를 실제로 수행하기 위해사 어떻게 해야할지에 대해서 논의를 하였다.",
+          "ai sphere과 ai closet 중 closet으로 아이디어를 정한 것",
+          "수요일 수업시간 proposal ppt 준비를 함",
+          "We should only do smart closet",
+          "We decides in the beginning of the meeting to only move forward with one idea and then the rest of the meeting was spent thinking about that idea."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_D",
+          "PERSON_E",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-11-10",
+        "main_topics": [
+          "We decided to do the smart closet by circuits, without using wireless communication",
+          "We distributed roles for startign to code the project.",
+          "스마트 옷장 프로젝트를 구체화해나가는 과정으로, 하드웨어와 소프트웨어를 어떤 식으로 할지 방향성을 정하고, 역할을 나누었다.",
+          "코드의 구성과 역할분담을 정했습니다",
+          "오늘은 팀원들끼리 모여 프로젝트를 진행하는데 있어 어떻게 일분배가 이뤄지고 누가 그것을 할지에 대한 미팅을 가졌다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_E",
+          "PERSON_D",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-11-18",
+        "main_topics": [
+          "We realized implementing neopixels is pretty hard",
+          "we discovered that we might not be able to use neopixels since their system is not compatible with our current node version",
+          "이제 실제 옷걸이에 회로를 연결해서 테스트를 해보고 있는데, 옷걸이에 네오픽셀을 달았을 때 회로가 안정적으로 작동되지 않아서 그것에 대해 고민하였다.",
+          "led 대신 네오픽셀을 쓰게 되면 회로 구성이 달라짐. 교수님과 상의해 볼 것.",
+          "하드웨어를 vaino와 emilia가 해서 공유해주는 날이였는데...진행사항이 많이 없던것으로 보였다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_E",
+          "PERSON_D",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-12-02",
+        "main_topics": [
+          "We tried to distribute work again after getting the rack together",
+          "We got the system to work a bit but run into problems with distributing workload",
+          "프로젝트 구현에 대해서 상의를 했음",
+          "네오픽셀을 서버와 연결해 불을 키고 끄는 것을 완성하였고, 추후 LLM to Arduino 와 TTS로 사용자의 목소리를 받고, LLM이 speaking 할 수 있도록 계획을 세웠다.",
+          "앞으로 남은 작업을 어떻게 다시 배분 할 지에 대한 이야기를 나누었다. 내가 메인 코드 짜고 나서 일을 명확히 배분하자는 얘기를 했다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_E",
+          "PERSON_D",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-06",
+        "main_topics": [
+          "We need to fix a lot of stuff",
+          "We finally got almodt all of the components to work together",
+          "현재 프로젝트에서 앞으로 방향성을 이야기하면서 역할분담을 해야하는 상황이 있었는데 아무도 먼저 하겠다는 말을 안해서 분위기가 조금 이상해졌다.",
+          "화요일에 완성했던 하드웨어가 옷걸이를 정확히 인식하지 못해서 불안정한 회로 문제가 있었는데, 그라운드와 연결된 부분을 안정적으로 바꾸었다. 여전히 LLM과 아두이노를 결합해 TTS 등을 활용하는 것은 만드는 중이다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_E",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-10",
+        "main_topics": [
+          "We got the button to work and also thought about how to do the demo video on Friday",
+          "The project is working!",
+          "프로젝트가 거의 끝나가는데 오늘은 각자 써온 코드를 모아서 프로젝트가 잘 작동하는것을 확인했다.",
+          "금요일에 모여서 데모 영상 녹화하기로 했습니다. 금요일까지 제가 prompt 바꾸는 작업 해오기로 했습니다. 금요일에 옷을 가져오기로 했습니다.",
+          "아직 행어에 걸린 옷걸이가 아두이노로 인식이 잘 되지 않아서 비디오 촬영 날짜를 미뤘다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_E",
+          "PERSON_D",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-12",
+        "main_topics": [
+          "We finalized the product and now it works",
+          "We were supposed to film a demo video today, but could not. we finalized the hanger system and decided on a new date to film the demo video, since Sohyeon did not show up to the meeting nor do her part of the coding, which was needed to finish the project",
+          "오늘은 영상 촬영전 마지막 하드웨어가 잘 돌아가는지 확인하고 수정하는 시간을 가졌다.",
+          "원래 영상을 찍을 계획이었는데, 네오픽셀이 옷 추천한 것을 반영하여 불이 켜지지 않았고, 소현님이 담당하신 부분이 업데이트되지 않아 다음 미팅을 하루 더 잡았습니다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_E",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-13",
+        "main_topics": [
+          "We managed to film the demo video of our project",
+          "We filmed introduction video for the project",
+          "옷을 행어에서 리프팅했을 때 추천해주는 시나리오가 있는데, 그 부분이 잘 되지 않았지만 영상 촬영을 잘 마무리했습니다.",
+          "오늘은 프로젝트 발표하기전 demo video 촬영을 하기 위해 만나는 날이였지만 저희 제품이 준비가 되지 않아서 그것에 대해서 작업하고 demo 영상 찍는것을 미뤘다",
+          "데모 영상을 녹화했습니다. 발표 ppt는 줌으로 확인해보기로 했습니다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_E",
+          "PERSON_D",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Adjourning"
+      },
+      {
+        "date": "2025-12-15",
+        "main_topics": [
+          "오늘 발표를 어떻게 나눌지에 대한 이야기를 했다",
+          "we finalized slides for presenting our project",
+          "We decided on presentstion parts",
+          "발표용 ppt를 검토했습니다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_E",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Adjourning"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Morgan",
+      "PERSON_B": "Casey",
+      "PERSON_C": "Jordan",
+      "PERSON_D": "Dakota",
+      "PERSON_E": "Riley"
+    }
+  },
+  "Team_6": {
+    "team_number": 6,
+    "project": "For the course, we are required to develop a prototype that integrates LLM, Arduino and sensors, and a human interface (GUI) together as a working unit. There is no set core function or topic that we are mandated to adhere to. In other words, we are responsible for finding a topic of our interest and how we would like users to interact with it using our system.",
+    "meetings": [
+      {
+        "date": "2025-10-30",
+        "main_topics": [
+          "We all seem to share an interest in leveraging LLMs in a way that can foster connection between people, not just between the user and the system.",
+          "학회 컨퍼런스에서 모르는 사람들간의 서로의 경로를 추적하여 비슷한 관심사를 가진 사람들끼리 추후 네트워킹을 지원해주는 웨어러블 기기에 대한 의견으로 수렴되었습니다.",
+          "초기 아이디어 기반으로 어느정도 일단락시킨"
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-11-20",
+        "main_topics": [
+          "아이디어 발산이 계속되었었는데, 현실 가능성과 흥미로움 사이에서 적절히 조정하여 나름의 주제가 확정되었습니다.",
+          "프로젝트의 방향성이 바뀐 것이 가장 큰 터닝포인트인 듯함! 원래 방향성은 모션 인식을 통해 게임을 플레이하고, LLM이 게임 시나리오를 생성해주는 것이었는데, 게임적 요소가 축소되었음. 대신, '요리' 메타포를 기반으로 하는 여러 모션을 통해 LLM 프롬프트를 만들어 글을 생성하는 프로젝트가 되었음.",
+          "Prior to the second meeting, we were planning toward creating a simple game that uses physical gestures that an Arduino can pick up and be converted into instructions for an LLM to alter gameplay. But the realistic issue was how we have just a few weeks left in the semester and many members have other obligations. \n\nAn important decision from the second meeting was that we will not be creating a game, and instead we are moving toward a more simplistic simulation that can perhaps embody the same interests / mechanisms that surfaced in our discussions.",
+          "초반 각자 아이디에이션 공유 내용"
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-11-21",
+        "main_topics": [
+          "요리라는 메타포를 이용해 프롬프트를 만든다는 방향성을 아주 구체화했습니다. 특히 프롬프트 생성을 위한 단계로는 어떤 게 있는지, 각 단계들을 어떤 요리 동작과 매칭할지, 그 동작을 인식하기 위한 센서는 뭐가 될지를 결정했습니다.",
+          "내용 구체화 진행 및 아이디에이션 공유",
+          "We narrowed down which specific cooking motions we would like to integrate into our project. We seem to have agreed on a set direction going forward, and we effectively allocated tasks for everybody.",
+          "오늘(11/21) 논의에서는 현실적인 구현의 강도까지 고려하여, 실제로 프로젝트를 어떻게 준비하면 좋을지에 대한 구체적인 계획이 이루어졌습니다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-12-06",
+        "main_topics": [
+          "전체 나눠 맡은 개발의 연결",
+          "각자 만들었던 코드들을 합치고 전체적인 UI 분위기를 어떻게 잡을지 논의했습니다.",
+          "The biggest shift today was moving to a \"Robot Chef\" cooking concept, which finally gave our sensor interactions a cohesive story. We decided to map specific actions like shaking the MPU sensor to \"shaking seasoning\" so the flow feels more intuitive for the user. Technically, we successfully merged all five sensor codes and resolved the image generation API issue that was blocking the final results. We wrapped up by agreeing to use Git for all future merges to keep our progress synchronized and avoid further version control headaches.",
+          "Alex의 주도로 각자 맡은 부분의 코드를 하나의 git파일로 합치는 작업을 진행했습니다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-12-11",
+        "main_topics": [
+          "깃헙 확인",
+          "We transitioned from individual feature development to final UI polishing and presentation planning. After weeks of building sensors, we finally shifted our focus to deciding on specific visual details like the dish lid animation and interactive recipe cards. Instead of splitting the team into \"coders\" and \"presenters,\" we agreed to continue collaborative coding until Monday, ensuring everyone stays involved in the technical refinement.",
+          "각자 부분 구현 결과를 꼼꼼히 점검하고, git pull-push 메커니즘을 제대로 숙지했습니다.",
+          "Git 환경을 맞추고, UI를 어떻게 수정할지 각자 정하고, 앞으로의 일정을 논의했습니다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-16",
+        "main_topics": [
+          "프로젝트의 마무리 단계로 최종 화면의 레리아웃을 고려해 fidality를 다듬었고, 발표자료 역할 분담을 진행했습니다.",
+          "We moved on from technical integration to user experience (UX) refinement. We ensured that the sensors now were all functional and mapped to the correct interactive elements. We defined the \"wow moments\" for the presentation, such as the interactive \"dish lid\" animation and the flipping recipe cards. We finalized our development phase into a cohesive, high-polish finish.",
+          "전체 마무리"
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Adjourning"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Jordan",
+      "PERSON_B": "Alex",
+      "PERSON_C": "Drew",
+      "PERSON_D": "Reese"
+    }
+  },
+  "Team_7": {
+    "team_number": 7,
+    "project": "우리 팀의 인간공학 파이널 프로젝트는 LLM사용 전·후가 과제 분야별(코딩, 글쓰기/번역, 수학, 과학, 아이디어 제시) 참을성·집중도·창의력에 미치는 변화를 비교·분석하는 실험입니다. 대학생 30명이 동일 난이도의 과제를 LLM 없이/사용하여 수행하고, 과제 수행 로그와 단축 과제(SART 등) 및 설문(NASA-TLX, 창의성 평가)로 지표를 수집합니다. 결과를 통해 분야×LLM 사용 여부의 상호작용 효과를 규명하고, 학습·작업 지원 도구 설계에 유용한 도메인별 UX 가이드라인을 제안합니다.",
+    "meetings": [
+      {
+        "date": "2025-10-15",
+        "main_topics": [
+          "프로젝트의 주제를 정했습니다!",
+          "최종 프로젝트 주제 선정.",
+          "final project를 위한 주제 선정을 진행했습니다"
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-11-11",
+        "main_topics": [
+          "역할 분배, 앞으로의 일정 정하기, 프로젝트 수정 사항 같이 고치기",
+          "프로젝트 타임라인 설정, 실험 설계/모집 방법 결정, 각자 역하라 분배",
+          "실질적인 실험 진행을 위해서 실험 설계 내에서 축소 및 수정할 부분을 정했고, R&R을 나눴습니다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-11-19",
+        "main_topics": [
+          "모의 실험 및 실험 확정, 50명 인원을 어떻게 모을지 상의",
+          "실험을 위한 사전 실험 및 준비",
+          "프로젝트 내에서 실험 설계부분을 확정하고, 앞으로 실험을 어떻게 진행할지에 대해서 계획하는 미팅이었습니다. 수학 문제에서 어떤 문제를 결정할지 정했고, 글쓰기 문제도 픽스했으며 여러가지 실험 진행 프로그램에 있는 자잘한 오류들과 설정들을 해결했습니다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-12-01",
+        "main_topics": [
+          "오늘 데이터 분석 최종장을 했습니다! 프로젝트의 끝을 달리는 시점",
+          "데이터 정리 및 ppt 작성",
+          "실험 분석을 통해서 결론 도출. 보고서와 발표 준비를 위한 R&R 나누기."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-13",
+        "main_topics": [
+          "Final presentation 연습",
+          "오늘 미팅에서는 짧게 줌으로 만나 최종 발표를 예행연습하는 시간을 가짐. 마지막 만남으로 최종 준비를 하였음."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B"
+        ],
+        "team_development_stage": "Adjourning"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Alex",
+      "PERSON_B": "Parker",
+      "PERSON_C": "Charlie"
+    }
+  },
+  "Team_8": {
+    "team_number": 8,
+    "project": "Tracking distance between pedestrians and cars",
+    "meetings": [
+      {
+        "date": "2025-09-29",
+        "main_topics": [
+          "We discuss which topic to choose and finally pick one",
+          "chose our topic for the presentation",
+          "We decided to focus on the theme of smart intersections. It was agreed that the project would be led by Riley, with explanations provided for any unfamiliar content.",
+          "Riley will take the initiative in leading his own topic.",
+          "발표 주제 정하기"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_E",
+          "PERSON_B",
+          "PERSON_C",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-10-17",
+        "main_topics": [
+          "발표 내용에 대한 논의",
+          "Discuss about the mid term topic",
+          "중간고사 발표 내용 파악, 발표자 선정.",
+          "기존 발표자로 정해진 학생이 개인 일정으로 발표 불가해짐.",
+          "주제에 대해 변경 사항이 있었으며 (AR/VR -> 보행자 및 자동차 거리 추적), 중간고사 프로젝트 발표를 진행할 발표자 선정을 완료함"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_E",
+          "PERSON_B",
+          "PERSON_C",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-12-08",
+        "main_topics": [
+          "중간고사 이후 연구 추가 내용 공유 및 기말고사 발표 관련하여 역할 배분",
+          "최종 팀플 발표 계획",
+          "We discussed our final presentation.",
+          "This is the preparation of the final presentation.",
+          "Final Report Presentation에서 발표할 부분에 대해 나누는 과정이 있었다."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_E",
+          "PERSON_C",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-12-12",
+        "main_topics": [
+          "IT",
+          "마지막 발표 준비 내용을 확인하고 의견을 나눴다",
+          "팀 발표에서 누가 어느 만큼 어떻게 이야기 할 것 인가",
+          "Final presentation 예행 연습 및 상호 피드백"
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_E",
+          "PERSON_C",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-15",
+        "main_topics": [
+          "진행했던 연구를 바탕으로 발표하는 시간을 가졌음.",
+          "최종 발표 순서 매칭",
+          "Wrapping up our project & final presentation",
+          "We do a final presentation of our project today.",
+          "해당 결과물에 대한 Final Presentation 진행"
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_E",
+          "PERSON_C",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Adjourning"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Peyton",
+      "PERSON_B": "Morgan",
+      "PERSON_C": "Jordan",
+      "PERSON_D": "Riley",
+      "PERSON_E": "Casey"
+    }
+  },
+  "Team_9": {
+    "team_number": 9,
+    "project": "AI를 이용한 Software Engineering 프로젝트를 진행할 예정입니다",
+    "meetings": [
+      {
+        "date": "2025-09-29",
+        "main_topics": [
+          "여러 아이디어에 대한 브레인스토밍을 했고 \n1. 코드 스멜 GA, 2. hyper parameter tune multi objective GA, 3. CNF based test input prob generator to avoid the local optima, 4. GA for mathemtic proof corrector, art generator, music generoator 등의 아이디어가 나왔습니다.",
+          "팀프로젝트의 주제 후보를 3가지 도출하였습니다",
+          "브레인스토밍을 통해 몇 가지 실현 가능한 주제를 정했음.",
+          "세 명의 팀원이 제시한 아이디어들이 있었는데, 이를 통해 크게 세 줄기의 방향성을 찾게 되었다. 또, 여기서 어떻게 발전시킬 수 있을지 논의해보았다."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-10-01",
+        "main_topics": [
+          "오늘 미팅 대화 중 중요한 결정은 Project Proposal을 작성해서 좀 더 완성도 있게 아이디어를 발전시켜왔습니다.",
+          "주요 주제 4가지를 정하고 proposal 작성",
+          "주제 별로 디테일을 서로 공유하고 구체화했고, 프로젝트 주제 선정을 위한 설명 문서를 완성하였다.",
+          "주제 후보를 추리고 각 방안을 구체화했습니다"
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-10-11",
+        "main_topics": [
+          "오늘 내가 제안한 아이디어가 4가지 아이디어 중에서 실현 가능성이 높아서 제안했던 아이디어를 조원들에게 보다 더 잘 이해할 수 있게 설명하도록 노력했다",
+          "팀의 프로젝트 주제를 결정함",
+          "주제를 정했습니다",
+          "교수님께 제출한 네 가지의 주제 중 하나로 나아갈 방향을 어느정도 확정했고, 해당 주제에 대해 모든 팀원들이 납득하는 시간을 가졌다."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-10-13",
+        "main_topics": [
+          "주제를 정한 이후로 한 첫 미팅이라 프로젝트 계획을 구체화하고 계획을 발표할 내용을 제작하였습니다",
+          "pseudo-code 코드 작성 및 앞으로의 계획과 목요일에 발표할 슬라이드를 제작했다",
+          "프로포절 발표 자료에들어갈 내용을 확정하였다"
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-11-17",
+        "main_topics": [
+          "앞으로 남은 2주간 무엇을 할 지 정리하였다.",
+          "구체적인 구현의 방향성과 evaluation metric을 결정했습니다",
+          "중요한 점은 어떤 test case를 기반으로 test를 할지, evaluation metric은 어떤 것으로 할지 정함",
+          "프로젝트 진행 상황 sync 공유 및 앞으로 할 일 공유"
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-11-23",
+        "main_topics": [
+          "모델에서 공통적으로 나타나는 문제를 통해 모듈 코드에서의 문제를 찾아내었고 수정 방향을 찾았다.",
+          "중요한 결정은 numpy 와 int 타입을 혼용하게 되면서 fitness값이 이상한 값으로 변한다는 것을 확이하고 이를 수정함. tetiary case에서 fitness = inf 만 반환하고 끝나는 문제를 해결해야 하고,\nwhile loop의 경우에 record를 제대로 update하지 않게 되면서 덮어씌어져서 실제로 target branch를 cover 했지만 값을 못 찾는 경우가 발생한다는 것을 알게 됨",
+          "향후 일정을 결정했고, 성능 점검 직전 마지막 회의가 될 것 같습니다",
+          "진행 상황 확인 및 각자 할 일"
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-08",
+        "main_topics": [
+          "최종 발표를 위한 합을 맞췄습니다",
+          "마지막 발표 준비를 했고, 결과물을 정리하고 브랜치를 정리하고 main에 merge를 했다",
+          "각자 작업해온 대본을 바탕으로 발표에서의 흐름 및 세부적인 표현을 수정하고, 마무리 멘트를 함께 논의했다.",
+          "(12/8) 발표 스크립트 finalize"
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Adjourning"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Drew",
+      "PERSON_B": "Morgan",
+      "PERSON_C": "Taylor",
+      "PERSON_D": "Harley"
+    }
+  },
+  "Team_10": {
+    "team_number": 10,
+    "project": "AI를 활용하여 인터랙션할 수 있는 피지컬한 제품을 제작하는 디자인 프로젝트입니다. 자유 주제로 진행되며 openai 플랫폼을 활용하여 프로그래밍합니다.",
+    "meetings": [
+      {
+        "date": "2025-11-05",
+        "main_topics": [
+          "이전에 결정한 프로젝트 주제에 대해 명확한 틀을 잡았고, 다영헌 기술 및 구조적 부분을 디자인하였다",
+          "초기 아이디어를 각자 디벨롭해본 내용 공유\n컨셉발표를 위한 주제 확정",
+          "본 미팅에서는 각자 생각하던 디바이스의 스케치를 공유하고, 후에 있을 프로젝트 발표의 내용 구체화 및 파트 분배를 진행하였습니다. 그 결과 '시향지를 스캔하여 AI 데이터베이스에 향을 추가해주는 디바이스' 의 스케치를 선택하여 해당 방향으로 프로젝트를 진행하기로 결정하였습니다.",
+          "다음 아이디어 발표를 위한 분업 결정 및 발표 플로우 짜기"
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-11-09",
+        "main_topics": [
+          "지난번 피드백 반영하여 제품 컨셉 수정",
+          "향수 추천 디바이스에 있어 사용자와 디바이스 간의 인터랙션을 좀 더 흥미롭게 만들 수 있는 방안에 대해 토의한 결과, 사용자가 원하는 자신의 이미지에 맞춰 향을 추천해주는 기기로 프로젝트의 아이덴티티를 정하고 이에 맞는 흥미로운 인터랙션에 관하여 교수님께 자문을 얻기로 하였다.",
+          "프로덕트 제작 방향성과 인터랙션 방향을 확정했습니다. 합의된 사항을 바탕으로 교수님께 피드백받아 다음 스텝 진행할 예정입니다.",
+          "기존 컨셉에서 교수님의 피드백을 바탕으로 새로운 아이디어를 확정한 것"
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-11-12",
+        "main_topics": [
+          "큰 터닝포인트는 없이 계획한 하드웨어 방향성 구체화를 진행함. 컨셉이 어느 정도 정해져서 제작을 위한 역할분배 진행",
+          "오늘은 제품 하드웨어 구조에 대해 토의를 나누고 하나로 확정지은 후, 제품의 하드웨어와 소프트웨어 개발을 나누어서 시작하기로 결정했습니다.",
+          "제품 메커니즘 및 설계 방향성 수립, 프로젝트 상세 로드맵 결정 및 분업"
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-11-19",
+        "main_topics": [
+          "하드웨어 구현 부품 구매 및 설계 계획 수립, 향 결정, 사진을 찍어 의상을 분석하는 기능 구현 성공",
+          "하드웨어 팀의 하드웨어 스케치를 공유하고 이에 대한 피드백 및 제품 제작 계획을 세웠습니다. 소프트웨어도 마찬가지로 확인 받고, 남은 과제를 체크한 뒤 다음 주 월요일까지 하드웨어, 소프트웨어 각각 결과물을 제작해 오기로 했습니다.",
+          "마지막 회의때 안내한대로 제품 방향성을 확정하고, 확정한 방향대로 TF를 나누어 작업을 진행하였습니다. 진행한 내용을 회의에서 공유하였습니다."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-11-24",
+        "main_topics": [
+          "오늘은 각자 준비해온 하드웨어 설계도와 소프트웨어 코드 및 UI를 확인하고 피드백했습니다. 그리고 하드웨어에 들어갈 향을 하나하나 시향해보고 조원들의 반응을 확인한 후 확정지었습니다.",
+          "소프트웨어와 하드웨어 방향성을 확정.",
+          "향의 종류 결정하였고, 어떤 부품을 사야 할지 ,어떤 작동 방식으로 제품을 구상할지 확정하였습니다.",
+          "부품 결정 및 구매 완료, 모터를 사용하지 않고 수동으로 버튼을 누르는 방식 채택, UI 레이아웃 결정"
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-12-07",
+        "main_topics": [
+          "진행상황 공유 및 일정정리",
+          "서로간의 워크로드를 공유하고, 다음 미팅까지 진행할 요소에 대해 의논하였다.",
+          "각자의 하드웨어와 소프트웨어 진행 결과를 공유하고 제품 형태 및 프로그램 구조를 피드백한 뒤 차후 일정을 잡았습니다.",
+          "하드웨어 디자인 변경 및 향 최종 결정, 하드웨어 소프트웨어 연결 시작"
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-12-12",
+        "main_topics": [
+          "하드웨어의 작동을 확인하고 제품에 있어 어떤 점이 달라져야 할 지 서로 피드백했습니다. 그 후 차후의 미팅 일정을 정하고 각자의 일을 분배했습니다.",
+          "최종 작동 시뮬레이션 및 디바이스/소프트웨어 최종 수정안 논의",
+          "출력한 프린트물 조립해보고 수정사항 검토",
+          "1차 전체 조립 및 설계 수정, 향 수정"
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Performing"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Riley",
+      "PERSON_B": "Alex",
+      "PERSON_C": "Jordan",
+      "PERSON_D": "Casey"
+    }
+  },
+  "Team_11": {
+    "team_number": 11,
+    "project": "This is an open-topic project but requires to show an example of how to include AI capabilities in the physical world. Our group idea is create the interactive system of home objects that gossip and banter.",
+    "meetings": [
+      {
+        "date": "2025-11-05",
+        "main_topics": [
+          "This meeting was to look up at figma presentation for next class.",
+          "두가지 주제. 시각장애인을 위한 과일의 익음 정도를 구분하는 디바이스/물체 간의 적절한 위치를 판별하고 이를 대화로 나타내는 시스템",
+          "슬라이드 제작 추가 결정",
+          "We decided on how we will implement our ideas and some of the questions we had for the professor."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_C",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-11-18",
+        "main_topics": [
+          "We discussed on the technical parts of the implementation and also there was a slight change to the idea. Overall concept remains the same, but the objects that we will be using/3d printing changed.",
+          "재료 구매 논의, 프린팅 논의, 코딩 파트 분배",
+          "앞으로 우리가 해야할 일에 대하여 이야기하고, 프로젝트에 필요한 것들에 대해 이야기함. 그리고 다음주까지 각자 역할을 나누어 효율적으로 진행하자고 함"
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_C",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-11-25",
+        "main_topics": [
+          "아두이노와 RFID리더기를 연결하는 작업을 함. 지속적인 연결 오류가 발생하여 이 오류를 해결하려고 노력함.",
+          "The important decision of this week meeting is to figure out who will take responsible for which part. We have done with ideation and now stepping into prototyping.",
+          "회로 설계 아이디어 관련 회의",
+          "We had trouble connecting Arduino uno with RFID reader but after giving several trial we succeeded and found out the reason why it didn't work."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-12-01",
+        "main_topics": [
+          "There were not much progress today because we had to sync.",
+          "12월 1일 미팅입니다. 센서가 정상적으로 실행됨을 확인하고, 데모를 위한 코드 스켈레톤을 공유하여 우리가 원하는 흐름으로 흘러가는지 확인함. 우리가 만들고자하는 프로세스의 유저 인터렉션을 명확히 하고, 사물과 가구의 관계 설정을 명확히 함.",
+          "오브젝트-오브젝트 간 대화 형식을 퍼니쳐-오브젝트 로 변화함"
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_C",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Storming, Norming"
+      },
+      {
+        "date": "2025-12-05",
+        "main_topics": [
+          "코드와 프로토타입에 대한 이야기를 하. 프로토타입은 방을 만드는데, 배치와 구성을 생각함. 또한, 가구와 오브젝트의 정의를 확실하게 하고, 조합을 맞춤.",
+          "Today we mainly talked about the timeline for how we’re going to finish the final project by next week.",
+          "설계 진행보고",
+          "In the meeting today, we brought out the concern that it seemed like all of us got confused about the concept of the project. Some of us thought that the conversation would be happen between objects vs objects, some thoughts that it would be happen between objects and furnitures. So this meeting biggest decision is to clarify the  concept of the project."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-16",
+        "main_topics": [
+          "As the project is about to finish, there is no big decision has made during the conversation. We're more focus on refine the design or the room and settle down everything.",
+          "조립",
+          "We assembled 3d printed parts and placed Arduino and modules to the assembly."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_B",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Adjourning"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Alex",
+      "PERSON_B": "Remy",
+      "PERSON_C": "Morgan",
+      "PERSON_D": "Jordan"
+    }
+  },
+  "Team_12": {
+    "team_number": 12,
+    "project": "We try to infer usability attributes from people’s conversations with LLM without them knowing about it",
+    "meetings": [
+      {
+        "date": "2025-10-17",
+        "main_topics": [
+          "We decided on some critical designs related to the project. I liked that so much. Our project got concretized a lot. \n\nSpecially Jordan found a new paper and suggested to do pilot study. Taylor also narrowed down the topic. We also clarified on experiment direction.",
+          "We decided on the experiment setting, how we will frame the existing research agenda to security/privacy angle. We also decided on who will present what for the mid-term presentation.",
+          "중요한 결정을 했다기 보다는, 앞으로 남은 학기 동안 진행할 프로젝트를 구체화하는 시간을 가졌습니다.",
+          "When we decided to frame our project as a security and privacy study instead of just personalization."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Forming"
+      },
+      {
+        "date": "2025-10-21",
+        "main_topics": [
+          "오늘 미팅에서는 발표 자료를 수정하고, 누가 어떤 파트를 발표할 것인지 결정하였음.",
+          "We made the final slides today. Some small decisions regarding experiment designing and slide designing was made",
+          "프로젝트 중간 발표를 위한 presentation을 함께 수정하고, 발표 파트를 분배했습니다.",
+          "We decided who was going to present what and mainly went through each slide of the presentation, to give comments on each other's work and edit where needed."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Storming"
+      },
+      {
+        "date": "2025-10-23",
+        "main_topics": [
+          "Not much. We just practiced.",
+          "It was us deciding to shorten our parts for the presentation",
+          "중간 proposal 발표 연습을 했다.",
+          "10/23에 중간 발표가 있었고, 이를 위해서 중간 발표 전에 만나서 발표 연습하는 시간을 가졌습니다."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-10-30",
+        "main_topics": [
+          "오늘은 중간 발표에 대한 피드백을 살펴보고 개선점을 논의하고 리포트로 적었다.",
+          "It was us deciding to split the task and save time!",
+          "There were not many important decisions taken today. We just submitted a necessary document for the proposal and there are a lot of small chats, nothing too serious about today.",
+          "중간 발표 이후, 교수님과 학생들에게 받은 피드백에 대한 report를 작성해야 했습니다. 이를 위한 회의를 진행했습니다."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-11-07",
+        "main_topics": [
+          "Well, there were several turning points:\n1. Jordan pointed out that we need to follow the template.\n2. Then we were making the project according to the template.\n3. I interjected that maybe we should make a little bit more of descriptive elements in the advertisement so that it's easy to read.\n4. At the end Taylor suggested putting the bulleted points up top. \n\nTaylor joined the meeting late because she was somewhere else. She didn't communicate by voice. She only communicated via text in the video-call chat and also in the Messaging App, so she doesn't appear in the audio recording. However, I attached the video-call chat log for this meeting in the the shared folder.",
+          "It was us deciding to split the roles and doing our work.",
+          "human study를 위한 공고문을 작성함",
+          "지금까지 프로젝트 계획을 세웠다면, 이제 실제로 참가자를 모집하고 실험을 진행하기 위한 첫 미팅이었습니다. 참가자 모집 글을 작성하고, 모집 구글폼을 작성했습니다."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-11-18",
+        "main_topics": [
+          "Today we brainstormed very hard about which parts are important and figured out that we are kind of running late, so we need to go fast. We also distributed several tasks around among us.",
+          "Pilot study를 하기로 결정, 미팅 스케줄을 조정함",
+          "There were many things discussed, but it was probably when we decided we would do the pilot study by the end of this week.",
+          "실제로 실험을 진행하기 위해 구체화하는 시간을 가졌습니다."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-11-22",
+        "main_topics": [
+          "실제 human study에서 쓸 annotation guideline과 query set 확정했고, next step을 결정함",
+          "We decided on the our survey quesiton choices and what to do next!",
+          "돌아오는 주부터 실험을 시작하기 위해 마지막으로 준비하는 과정을 거쳤습니다.",
+          "We decided about the final approach: how we will send them the accounts. Then we decided about how do we send them emails. Morgan had some questions related to that. Other than that, we also made some small decisions about the annotation guideline. Then we also decided on who will go on to what part. And what are the next deadlines."
+        ],
+        "participants": [
+          "PERSON_C",
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-11-28",
+        "main_topics": [
+          "The most important decisions are related to who will do which part, and we are kind of slacking off, especially me. Critical decisions were made using about what kind of analysis to do and analyzing some initial results. My other teammates have analyzed some initial results, and we are talking about that. We also talked a little bit about the future analysis and future things to do, and what are the things we'll do.",
+          "다음 to do item을 결정함 (모델 inference하기 등)",
+          "실험 진행 후 분석에 대한 계획을 세웠습니다."
+        ],
+        "participants": [
+          "PERSON_A",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Norming"
+      },
+      {
+        "date": "2025-12-07",
+        "main_topics": [
+          "In this meeting, we looked at the final results together and talked about what to do about the data and the next steps for the final presentation.",
+          "마지막 최종 발표를 위해 준비하고 계획하는 시간을 가졌습니다.",
+          "It was us decidign on when to whgat to do before our next meeting"
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-09",
+        "main_topics": [
+          "It was us deciding how to move forward with our analysis.",
+          "I think the key turning points were related to:\n- What main results will go into the paper\n- Who presents what in the presentation\n- The next meetings in which we will perhaps analyze the results together, looking at the results together\nThese clarified a lot of things for us.",
+          "마지막 프로젝트 최종 발표를 위해 할 일을 정리하는 시간을 가졌습니다."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-10",
+        "main_topics": [
+          "Final presentation slide를 다듬고, 발표자를 정했음",
+          "마지막 프로젝트 발표를 위해 결과를 정리하고 슬라이드를 마무리하는 작업을 했습니다.",
+          "The important decisions made during the meeting were to restructure the slide deck by simplifying the results section and reordering slides based on Jordan's feedback and to assign specific presentation time slots to each member.",
+          "There are not many turning points. We were just discussing our results, changing the slides appropriately, debating over things like what to be included and what to be excluded, who will take which part etc. In this meeting, Morgan attended late, so the meeting starts with at first 3 of us, then Morgan joins."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_A",
+          "PERSON_D",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-11",
+        "main_topics": [
+          "마지막 최종 발표를 위해 발표 리허설하는 시간을 가졌습니다."
+        ],
+        "participants": [
+          "PERSON_D",
+          "PERSON_A",
+          "PERSON_C"
+        ],
+        "team_development_stage": "Performing"
+      },
+      {
+        "date": "2025-12-18",
+        "main_topics": [
+          "We decided to finish the final report today instead of afterwards to get it done with. It had been a long journey.",
+          "마지막 final report 제출을 위해 준비하는 시간을 가졌습니다."
+        ],
+        "participants": [
+          "PERSON_B",
+          "PERSON_D",
+          "PERSON_C",
+          "PERSON_A"
+        ],
+        "team_development_stage": "Adjourning"
+      }
+    ],
+    "speaker_id_to_pseudonym": {
+      "PERSON_A": "Alex",
+      "PERSON_B": "Morgan",
+      "PERSON_C": "Taylor",
+      "PERSON_D": "Jordan"
+    }
+  }
+}
