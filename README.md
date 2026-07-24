@@ -1,12 +1,12 @@
 # 🌊 TIDES: Longitudinal Bilingual Dataset for Modeling Multi-Party Social Dynamics (COLM 2026)
 
 [![Paper](https://img.shields.io/badge/Paper-Coming%20soon-blue)](#)
-[![Website](https://img.shields.io/badge/Website-red?logo=googlechrome&logoColor=white)](https://tides.cstlab.org)
+[![Website](https://img.shields.io/badge/%F0%9F%8C%90%20Website-red)](https://tides.cstlab.org)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-yellow)](https://huggingface.co/datasets/hclee99/TIDES)
 
-[Heechan Lee](https://heechanlee.com)<sup>*,1</sup>, Jeonggyu Kang<sup>*,1</sup>, [Junho Myung](https://junhomyung.github.io/)<sup>1</sup>, [Jaywoong Jeong](https://www.jaywoong.me/)<sup>1</sup>, [Juho Kim](https://juhokim.com/)<sup>1,2</sup>, [Joseph Seering](https://joseph.seering.org/)<sup>1</sup>
+[Heechan Lee](https://heechanlee.com)<sup>†,1</sup>, Jeonggyu Kang<sup>†,1</sup>, [Junho Myung](https://junhomyung.github.io/)<sup>1</sup>, [Jaywoong Jeong](https://www.jaywoong.me/)<sup>1</sup>, [Juho Kim](https://juhokim.com/)<sup>1,2</sup>, [Joseph Seering](https://joseph.seering.org/)<sup>1</sup>
 
-<sup>1</sup> KAIST · <sup>2</sup> SkillBench · <sup>*</sup> Equal contribution
+<sup>1</sup> KAIST · <sup>2</sup> SkillBench · <sup>†</sup> Equal contribution
 
 🌊 TIDES is an **in-the-wild**, **longitudinal**, **multi-party** collaboration dialogue dataset collected by tracking Korean university student teams over the course of a semester. TIDES includes transcripts and chat logs from meetings conducted by participants as they worked on real course projects throughout the semester, along with satisfaction surveys. Rather than simply providing raw dialogue, we offer **emergent role, utterance type, and team development** annotation layers to capture **the development of social dynamics** in multi-party collaboration settings.
 
@@ -206,4 +206,4 @@ Asynchronous team messaging exports (KakaoTalk-style), with participant names re
 
 ## Citation
 
-Add citation / license / paper link here before publishing to arXiv.
+Will be updated after publishing the paper to arXiv.
